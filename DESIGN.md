@@ -354,3 +354,30 @@ data/
 - 輸入列 `pack()` 排在頁尾 → 改成 `before=feedback`。
 - 純假名詞在揭示區重複顯示（ruby canvas + meta）→ 沒有漢字讀音時不畫 ruby。
 - 目標達成提示把紅色錯誤訊息改成綠色 → 只追加文字，不改顏色。
+
+---
+
+## 17. 手機版網頁與發佈（v1.6）
+
+### 手機版
+
+- `web/app.template.html` 是模板，`tools/build_web.py` 把詞表內嵌後輸出 `docs/index.html`（單檔 156 KB，979 詞）。
+- 響應式：`viewport-fit=cover`、max-width 560、觸控目標 ≥ 52 px、支援深色模式、`380px` 以下縮小字級。
+- 功能：N5/N4 切換、日→中／中→日四選一、單字簿即時搜尋、localStorage 記錄今日與正確率。
+- 深連結：`#n4` 直接開 N4、`#book` 直接開單字簿。
+
+### 本輪修的 bug
+
+| 現象 | 原因 | 修法 |
+|---|---|---|
+| 切到 N4 首頁仍顯示「N5 860 詞」 | 標題文字在建構時寫死 | 改成 `self.home_sub` / `self.level_badge`，切級別時更新 |
+| 視窗變窄時模式按鈕被切掉 | 標題與 5 顆按鈕同一列 | 模式按鈕移到第二列，可換行 |
+| 深色模式下選中的 tab 白底白字 | `.tab.on` 用 `--ink` 當背景 | 改用 `--accent` |
+| 背景執行緒直接呼叫 Tk（`after`） | 探測完成回呼在 worker thread | 改成主執行緒每 400 ms 輪詢 `tts.voice()` |
+| 手機版 `#book` 進頁面被 header 擋住 | 瀏覽器自動捲到 anchor | 切換後 `scrollTo(0,0)` |
+
+### 發佈
+
+- GitHub：`https://github.com/alanchan20121201-prog/kotoba-dojo`
+- 手機版（GitHub Pages）：`https://alanchan20121201-prog.github.io/kotoba-dojo/`
+- Release（Windows zip）：`https://github.com/alanchan20121201-prog/kotoba-dojo/releases/tag/v1.5.0`
