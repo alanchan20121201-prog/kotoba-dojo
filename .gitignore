@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build*/
+dist/
+*.spec
+
+# 發佈產物（走 GitHub Releases）
+release/
+
+# 使用者資料
+data/*/progress.json
+data/*/reports.log
+
+# 編輯器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

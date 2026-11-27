@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f5f7">
+<title>ことば道場 · 單字練習</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --card: #fff; --ink: #1f2328; --muted: #8a9199;
+    --line: #e3e6ea; --accent: #2f6fed; --ok: #1a7f37; --ok-bg: #e8f5ec;
+    --ng: #cf222e; --ng-bg: #fdecec;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Yu Gothic UI", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif;
+    font-size: 16px; line-height: 1.5;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 18px 16px 28px; }
+  header { display: flex; align-items: baseline; gap: 10px; }
+  h1 { font-size: 24px; margin: 0; letter-spacing: .02em; }
+  .badge { color: var(--muted); font-size: 13px; }
+  .tabs { display: flex; gap: 8px; margin: 14px 0 10px; }
+  .tab {
+    flex: 1; padding: 10px 0; text-align: center; border-radius: 10px;
+    background: var(--card); border: 1px solid var(--line); color: var(--muted);
+    font-size: 14px; cursor: pointer; user-select: none;
+  }
+  .tab.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .chips { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+  .chip {
+    padding: 7px 14px; border-radius: 999px; background: var(--card);
+    border: 1px solid var(--line); font-size: 13px; color: var(--muted); cursor: pointer;
+  }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .stats { display: flex; gap: 10px; margin-bottom: 12px; font-size: 12px; color: var(--muted); }
+  .bar { flex: 1; height: 6px; background: var(--line); border-radius: 999px; overflow: hidden; align-self: center; }
+  .bar > i { display: block; height: 100%; background: var(--accent); width: 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 16px; margin-bottom: 12px;
+  }
+  .hint { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  .word { font-size: 40px; line-height: 1.35; text-align: center; padding: 10px 0 14px; }
+  .word ruby { ruby-position: over; }
+  .word rt { font-size: 15px; color: var(--muted); }
+  .prompt { font-size: 30px; text-align: center; padding: 16px 0 18px; }
+  .opts { display: grid; gap: 10px; }
+  .opt {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 15px 16px; font-size: 17px; text-align: left; cursor: pointer;
+    min-height: 52px; display: flex; align-items: center; gap: 10px;
+  }
+  .opt .k { color: var(--muted); font-size: 12px; width: 16px; }
+  .opt.ok { background: var(--ok-bg); border-color: var(--ok-bg); color: var(--ok); }
+  .opt.ng { background: var(--ng-bg); border-color: var(--ng-bg); color: var(--ng); }
+  .opt[disabled] { cursor: default; }
+  .fb { min-height: 22px; font-size: 14px; font-weight: 600; margin: 10px 2px 0; }
+  .fb.ok { color: var(--ok); } .fb.ng { color: var(--ng); } .fb.muted { color: var(--muted); font-weight: 400; }
+  .reveal { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+  .reveal .meta { font-size: 13px; color: var(--muted); text-align: center; }
+  .reveal .ex { font-size: 13px; color: #4b5563; text-align: center; margin-top: 4px; }
+  .reveal .ex i { color: var(--muted); font-style: normal; display: block; font-size: 12px; }
+  .primary {
+    width: 100%; margin-top: 12px; padding: 14px; border: 0; border-radius: 12px;
+    background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer;
+  }
+  .search {
+    width: 100%; padding: 13px 14px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--card); font-size: 16px; color: var(--ink); margin-bottom: 10px;
+  }
+  .search:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .row {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 14px; margin-bottom: 8px;
+  }
+  .row .top { display: flex; align-items: baseline; gap: 12px; }
+  .row .jp { font-size: 24px; }
+  .row .jp rt { font-size: 11px; color: var(--muted); }
+  .row .mean { font-size: 15px; }
+  .row .pos { margin-left: auto; font-size: 11px; color: var(--muted); }
+  .row .ex { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; font-size: 14px; }
+  footer { text-align: center; color: var(--muted); font-size: 11px; margin-top: 18px; }
+  @media (max-width: 380px) {
+    .word { font-size: 34px; } .prompt { font-size: 26px; } .opt { font-size: 16px; }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16181d; --card:#1e2127; --ink:#e8eaee; --muted:#8b929c; --line:#2b2f37;
+            --ok-bg:#17301f; --ng-bg:#331a1c; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>ことば道場</h1>
+    <span class="badge" id="badge">N5</span>
+  </header>
+
+  <div class="tabs">
+    <div class="tab on" data-tab="quiz">練習</div>
+    <div class="tab" data-tab="book">單字簿</div>
+  </div>
+
+  <section id="quiz">
+    <div class="chips" id="levelChips"></div>
+    <div class="chips" id="modeChips">
+      <div class="chip on" data-mode="jp2zh">日 → 中</div>
+      <div class="chip" data-mode="zh2jp">中 → 日</div>
+    </div>
+    <div class="stats">
+      <span id="today">今日 0 / 30</span>
+      <span class="bar"><i id="todayBar"></i></span>
+      <span id="rate">正確率 —</span>
+    </div>
+
+    <div class="card">
+      <div class="hint" id="hint">這個日文詞的中文意思是？</div>
+      <div class="word" id="prompt"></div>
+      <div class="reveal" id="reveal" hidden>
+        <div class="meta" id="meta"></div>
+        <div class="ex" id="ex"></div>
+      </div>
+    </div>
+
+    <div class="opts" id="opts"></div>
+    <div class="fb muted" id="fb">選一個答案</div>
+    <button class="primary" id="next">下一題</button>
+  </section>
+
+  <section id="book" hidden>
+    <input class="search" id="search" type="search" placeholder="輸入漢字、假名或中文搜尋" autocomplete="off">
+    <div id="list"></div>
+  </section>
+
+  <footer>資料存在這台裝置的瀏覽器裡，不會上傳</footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/{};
+
+const $ = (id) => document.getElementById(id);
+const state = { level: "n5", mode: "jp2zh", tab: "quiz", q: null, locked: true, filtered: [] };
+
+function store() {
+  try { return JSON.parse(localStorage.getItem("kotoba") || "{}"); } catch (e) { return {}; }
+}
+function save(data) {
+  try { localStorage.setItem("kotoba", JSON.stringify(data)); } catch (e) {}
+}
+function todayKey() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function progress() {
+  const all = store();
+  if (!all[state.level]) all[state.level] = { answered: 0, correct: 0, daily: {} };
+  return all;
+}
+function bump(correct) {
+  const all = progress();
+  const p = all[state.level];
+  p.answered += 1;
+  if (correct) p.correct += 1;
+  const k = todayKey();
+  p.daily[k] = (p.daily[k] || 0) + 1;
+  save(all);
+  renderStats();
+}
+function renderStats() {
+  const p = progress()[state.level];
+  const today = p.daily[todayKey()] || 0;
+  const goal = 30;
+  $("today").textContent = "今日 " + today + " / " + goal;
+  $("todayBar").style.width = Math.min(100, (today / goal) * 100) + "%";
+  $("rate").textContent = p.answered ? "正確率 " + Math.round((p.correct / p.answered) * 100) + "%" : "正確率 —";
+}
+
+function ruby(segments) {
+  return segments.map(([text, reading]) =>
+    reading ? `<ruby>${text}<rt>${reading}</rt></ruby>` : text
+  ).join("");
+}
+function words() { return DATA[state.level].words; }
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function makeQuestion() {
+  const pool = words();
+  const target = pool[Math.floor(Math.random() * pool.length)];
+  const keys = new Set(target.keys);
+  const others = pool.filter((w) => w.id !== target.id && !w.keys.some((k) => keys.has(k)));
+  const seen = new Set();
+  const picks = [];
+  const shuffled = others.sort(() => Math.random() - 0.5);
+  for (const w of shuffled) {
+    const text = state.mode === "jp2zh" ? w.meaning : w.written;
+    if (seen.has(text)) continue;
+    seen.add(text);
+    picks.push(w);
+    if (picks.length === 3) break;
+  }
+  const answer = state.mode === "jp2zh" ? target.meaning : target.written;
+  const options = [answer, ...picks.map((w) => (state.mode === "jp2zh" ? w.meaning : w.written))]
+    .sort(() => Math.random() - 0.5);
+  return { word: target, options, answer };
+}
+
+function renderQuestion() {
+  const q = makeQuestion();
+  state.q = q;
+  state.locked = false;
+
+  $("hint").textContent = state.mode === "jp2zh" ? "這個日文詞的中文意思是？" : "對應的日文是哪一個？";
+  if (state.mode === "jp2zh") {
+    $("prompt").innerHTML = ruby(q.word.segments);
+  } else {
+    $("prompt").textContent = q.word.meaning;
+    $("prompt").style.fontSize = "30px";
+  }
+  if (state.mode === "jp2zh") $("prompt").style.fontSize = "";
+
+  $("reveal").hidden = true;
+  $("meta").textContent = "";
+  $("ex").innerHTML = "";
+  $("fb").className = "fb muted";
+  $("fb").textContent = "選一個答案";
+
+  const box = $("opts");
+  box.innerHTML = "";
+  q.options.forEach((text, i) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.innerHTML = `<span class="k">${i + 1}</span><span>${esc(text)}</span>`;
+    b.onclick = () => answer(i, b);
+    box.appendChild(b);
+  });
+  $("next").textContent = "跳過";
+}
+
+function answer(index, button) {
+  if (state.locked) return;
+  state.locked = true;
+  const q = state.q;
+  const correct = q.options[index] === q.answer;
+
+  [...$("opts").children].forEach((el, i) => {
+    el.disabled = true;
+    if (q.options[i] === q.answer) el.classList.add("ok");
+    else if (i === index) el.classList.add("ng");
+  });
+
+  const w = q.word;
+  $("meta").textContent = w.kana + " · " + w.meaning;
+  $("ex").innerHTML = esc(w.ex) + "<i>" + esc(w.exZh) + "</i>";
+  $("reveal").hidden = false;
+
+  $("fb").className = "fb " + (correct ? "ok" : "ng");
+  $("fb").textContent = correct ? "正確" : "錯了，正確答案是「" + q.answer + "」";
+  $("next").textContent = "下一題";
+  bump(correct);
+}
+
+function renderLevelChips() {
+  const box = $("levelChips");
+  box.innerHTML = "";
+  Object.keys(DATA).forEach((key) => {
+    const chip = document.createElement("div");
+    chip.className = "chip" + (key === state.level ? " on" : "");
+    chip.textContent = DATA[key].name;
+    chip.onclick = () => {
+      state.level = key;
+      $("badge").textContent = DATA[key].name;
+      renderLevelChips();
+      renderStats();
+      renderQuestion();
+      if (state.tab === "book") renderBook();
+    };
+    box.appendChild(chip);
+  });
+}
+
+function renderBook() {
+  const query = $("search").value.trim().toLowerCase();
+  const all = words();
+  const matched = query
+    ? all.filter((w) => w.written.toLowerCase().includes(query) || w.kana.includes(query) || w.meaning.toLowerCase().includes(query))
+    : all;
+  const list = matched.slice(0, 120);
+  const box = $("list");
+  box.innerHTML = matched.length
+    ? list.map((w) => `
+      <div class="row">
+        <div class="top">
+          <span class="jp">${ruby(w.segments)}</span>
+          <span class="mean">${esc(w.meaning)}</span>
+          <span class="pos">${esc(w.pos)}</span>
+        </div>
+        <div class="ex">${esc(w.ex)}　${esc(w.exZh)}</div>
+      </div>`).join("")
+    : `<div class="empty">找不到符合的單字</div>`;
+  if (matched.length > list.length) {
+    box.insertAdjacentHTML("beforeend", `<div class="empty">共 ${matched.length} 筆，顯示前 ${list.length} 筆，請再輸入關鍵字</div>`);
+  }
+}
+
+document.querySelectorAll(".tab").forEach((tab) => {
+  tab.onclick = () => {
+    document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("on", t === tab));
+    state.tab = tab.dataset.tab;
+    $("quiz").hidden = state.tab !== "quiz";
+    $("book").hidden = state.tab !== "book";
+    if (state.tab === "book") renderBook();
+  };
+});
+document.querySelectorAll("#modeChips .chip").forEach((chip) => {
+  chip.onclick = () => {
+    document.querySelectorAll("#modeChips .chip").forEach((c) => c.classList.toggle("on", c === chip));
+    state.mode = chip.dataset.mode;
+    renderQuestion();
+  };
+});
+$("next").onclick = renderQuestion;
+$("search").oninput = renderBook;
+
+const hash = decodeURIComponent(location.hash.replace("#", ""));
+if (DATA[hash]) state.level = hash;
+
+renderLevelChips();
+$("badge").textContent = DATA[state.level].name;
+renderStats();
+renderQuestion();
+
+if (hash === "book") {
+  document.querySelector('.tab[data-tab="book"]').click();
+  renderBook();
+  window.scrollTo(0, 0);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+"""实时出题：每次点下一题才生成，选项顺序每次都不同。"""
+
+from __future__ import annotations
+
+import random
+from collections import Counter, deque
+from dataclasses import dataclass
+
+from .words import Word
+
+DIRECTIONS = ("jp2zh", "zh2jp")
+
+
+@dataclass(frozen=True)
+class Question:
+    direction: str
+    word: Word
+    options: tuple[str, ...]
+    answer_index: int
+
+    @property
+    def answer_text(self) -> str:
+        return self.options[self.answer_index]
+
+
+class QuestionFactory:
+    """保证：恰好 4 个互不相同的选项、有且仅有一个正确答案、最近不重复。"""
+
+    def __init__(self, words: list[Word], recent_window: int = 15, rng: random.Random | None = None):
+        if len(words) < 4:
+            raise ValueError("词表至少需要 4 个词")
+        self.words = list(words)
+        self.rng = rng or random.Random()
+        self.recent: deque[str] = deque(maxlen=recent_window)
+
+        # 「中 → 日」時，若某個中文義項對應多個日文詞，題目本身就沒有唯一答案，
+        # 因此這類詞只出現在「日 → 中」方向。
+        key_count = Counter()
+        for word in self.words:
+            key_count.update(word.meaning_keys)
+        self.shared_keys = {k for k, c in key_count.items() if c > 1}
+
+    def next(self, direction: str | None = None, only_ids: set[str] | None = None) -> Question:
+        for _ in range(40):
+            q = self._try(direction or self.rng.choice(DIRECTIONS), only_ids)
+            if q is not None:
+                self.recent.append(q.word.id)
+                return q
+        raise RuntimeError("无法生成合法题目：词表中同义词或同形词过多，请检查 meaningKeys")
+
+    def pick_word(self, only_ids: set[str] | None = None):
+        """給打字 / 挖空模式抽一個目標詞（不含選項）。"""
+        source = self.words if only_ids is None else [w for w in self.words if w.id in only_ids]
+        if not source:
+            source = self.words
+        candidates = [w for w in source if w.id not in self.recent] or source
+        word = self.rng.choice(candidates)
+        self.recent.append(word.id)
+        return word
+
+    def _try(self, direction: str, only_ids: set[str] | None = None) -> Question | None:
+        source = self.words if only_ids is None else [w for w in self.words if w.id in only_ids]
+        if direction == "zh2jp":
+            unambiguous = [w for w in source if not (w.meaning_keys & self.shared_keys)]
+            if unambiguous:
+                source = unambiguous
+        if not source:
+            return None
+        candidates = [w for w in source if w.id not in self.recent] or source
+        target = self.rng.choice(candidates)
+
+        # 同义词绝不能当干扰项，否则会出现两个正确答案
+        pool = [
+            w
+            for w in self.words
+            if w.id != target.id and not (w.meaning_keys & target.meaning_keys)
+        ]
+        if direction == "zh2jp":
+            pool = [w for w in pool if w.written != target.written]
+        if len(pool) < 3:
+            return None
+
+        same_pos = [w for w in pool if w.pos == target.pos]
+        picks = self.rng.sample(same_pos, 3) if len(same_pos) >= 3 else self.rng.sample(pool, 3)
+
+        text = (lambda w: w.meaning) if direction == "jp2zh" else (lambda w: w.written)
+        options = [text(target)] + [text(w) for w in picks]
+        if len(set(options)) != 4:
+            return None
+
+        self.rng.shuffle(options)
+        return Question(direction, target, tuple(options), options.index(text(target)))

@@ -1,0 +1,8607 @@
+{
+  "version": 3,
+  "level": "N5",
+  "lang": "zh-TW",
+  "words": [
+    {
+      "id": "w0001",
+      "display": "私[わたし]",
+      "kana": "わたし",
+      "meaning": "我",
+      "meaningKeys": [
+        "我"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0002",
+      "display": "僕[ぼく]",
+      "kana": "ぼく",
+      "meaning": "我（男性用）",
+      "meaningKeys": [
+        "我"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0003",
+      "display": "俺[おれ]",
+      "kana": "おれ",
+      "meaning": "我（男性粗俗）",
+      "meaningKeys": [
+        "我"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0004",
+      "display": "あなた",
+      "kana": "あなた",
+      "meaning": "你",
+      "meaningKeys": [
+        "你"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0005",
+      "display": "君[きみ]",
+      "kana": "きみ",
+      "meaning": "你（親近）",
+      "meaningKeys": [
+        "你"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0006",
+      "display": "彼[かれ]",
+      "kana": "かれ",
+      "meaning": "他",
+      "meaningKeys": [
+        "他"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0007",
+      "display": "彼女[かのじょ]",
+      "kana": "かのじょ",
+      "meaning": "她",
+      "meaningKeys": [
+        "她"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0008",
+      "display": "皆[みんな]",
+      "kana": "みんな",
+      "meaning": "大家",
+      "meaningKeys": [
+        "大家"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0009",
+      "display": "皆[みな]さん",
+      "kana": "みなさん",
+      "meaning": "各位",
+      "meaningKeys": [
+        "各位"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0010",
+      "display": "誰[だれ]",
+      "kana": "だれ",
+      "meaning": "誰",
+      "meaningKeys": [
+        "誰"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0011",
+      "display": "どなた",
+      "kana": "どなた",
+      "meaning": "哪位",
+      "meaningKeys": [
+        "哪位"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0012",
+      "display": "何[なに]",
+      "kana": "なに",
+      "meaning": "什麼",
+      "meaningKeys": [
+        "什麼"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0013",
+      "display": "これ",
+      "kana": "これ",
+      "meaning": "這個",
+      "meaningKeys": [
+        "這個"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0014",
+      "display": "それ",
+      "kana": "それ",
+      "meaning": "那個",
+      "meaningKeys": [
+        "那個"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0015",
+      "display": "あれ",
+      "kana": "あれ",
+      "meaning": "那個（遠處）",
+      "meaningKeys": [
+        "那個（遠處）"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0016",
+      "display": "ここ",
+      "kana": "ここ",
+      "meaning": "這裡",
+      "meaningKeys": [
+        "這裡"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0017",
+      "display": "そこ",
+      "kana": "そこ",
+      "meaning": "那裡",
+      "meaningKeys": [
+        "那裡"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0018",
+      "display": "あそこ",
+      "kana": "あそこ",
+      "meaning": "那裡（遠處）",
+      "meaningKeys": [
+        "那裡（遠處）"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0019",
+      "display": "こちら",
+      "kana": "こちら",
+      "meaning": "這邊",
+      "meaningKeys": [
+        "這邊"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0020",
+      "display": "そちら",
+      "kana": "そちら",
+      "meaning": "那邊",
+      "meaningKeys": [
+        "那邊"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0021",
+      "display": "あちら",
+      "kana": "あちら",
+      "meaning": "那邊（遠處）",
+      "meaningKeys": [
+        "那邊（遠處）"
+      ],
+      "pos": "代名詞"
+    },
+    {
+      "id": "w0022",
+      "display": "こんな",
+      "kana": "こんな",
+      "meaning": "這樣的",
+      "meaningKeys": [
+        "這樣的"
+      ],
+      "pos": "連體詞"
+    },
+    {
+      "id": "w0023",
+      "display": "そんな",
+      "kana": "そんな",
+      "meaning": "那樣的",
+      "meaningKeys": [
+        "那樣的"
+      ],
+      "pos": "連體詞"
+    },
+    {
+      "id": "w0024",
+      "display": "あんな",
+      "kana": "あんな",
+      "meaning": "那樣的（遠處）",
+      "meaningKeys": [
+        "那樣的（遠處）"
+      ],
+      "pos": "連體詞"
+    },
+    {
+      "id": "w0025",
+      "display": "どんな",
+      "kana": "どんな",
+      "meaning": "什麼樣的",
+      "meaningKeys": [
+        "什麼樣的"
+      ],
+      "pos": "連體詞"
+    },
+    {
+      "id": "w0026",
+      "display": "どの",
+      "kana": "どの",
+      "meaning": "哪個（接名詞）",
+      "meaningKeys": [
+        "哪個（接名詞）"
+      ],
+      "pos": "連體詞"
+    },
+    {
+      "id": "w0027",
+      "display": "どれ",
+      "kana": "どれ",
+      "meaning": "哪個",
+      "meaningKeys": [
+        "哪個"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0028",
+      "display": "どこ",
+      "kana": "どこ",
+      "meaning": "哪裡",
+      "meaningKeys": [
+        "哪裡"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0029",
+      "display": "どう",
+      "kana": "どう",
+      "meaning": "如何",
+      "meaningKeys": [
+        "如何"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0030",
+      "display": "いくら",
+      "kana": "いくら",
+      "meaning": "多少錢",
+      "meaningKeys": [
+        "多少錢"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0031",
+      "display": "いくつ",
+      "kana": "いくつ",
+      "meaning": "幾個",
+      "meaningKeys": [
+        "幾個"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0032",
+      "display": "いつ",
+      "kana": "いつ",
+      "meaning": "什麼時候",
+      "meaningKeys": [
+        "什麼時候"
+      ],
+      "pos": "疑問詞"
+    },
+    {
+      "id": "w0033",
+      "display": "家族[かぞく]",
+      "kana": "かぞく",
+      "meaning": "家人",
+      "meaningKeys": [
+        "家人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0034",
+      "display": "父[ちち]",
+      "kana": "ちち",
+      "meaning": "父親（謙稱）",
+      "meaningKeys": [
+        "父親"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0035",
+      "display": "お父[とう]さん",
+      "kana": "おとうさん",
+      "meaning": "父親",
+      "meaningKeys": [
+        "父親"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0036",
+      "display": "母[はは]",
+      "kana": "はは",
+      "meaning": "母親（謙稱）",
+      "meaningKeys": [
+        "母親"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0037",
+      "display": "お母[かあ]さん",
+      "kana": "おかあさん",
+      "meaning": "母親",
+      "meaningKeys": [
+        "母親"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0038",
+      "display": "兄[あに]",
+      "kana": "あに",
+      "meaning": "哥哥（謙稱）",
+      "meaningKeys": [
+        "哥哥"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0039",
+      "display": "お兄[にい]さん",
+      "kana": "おにいさん",
+      "meaning": "哥哥",
+      "meaningKeys": [
+        "哥哥"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0040",
+      "display": "弟[おとうと]",
+      "kana": "おとうと",
+      "meaning": "弟弟",
+      "meaningKeys": [
+        "弟弟"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0041",
+      "display": "弟[おとうと]さん",
+      "kana": "おとうとさん",
+      "meaning": "弟弟（敬稱）",
+      "meaningKeys": [
+        "弟弟"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0042",
+      "display": "姉[あね]",
+      "kana": "あね",
+      "meaning": "姊姊（謙稱）",
+      "meaningKeys": [
+        "姊姊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0043",
+      "display": "お姉[ねえ]さん",
+      "kana": "おねえさん",
+      "meaning": "姊姊",
+      "meaningKeys": [
+        "姊姊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0044",
+      "display": "妹[いもうと]",
+      "kana": "いもうと",
+      "meaning": "妹妹",
+      "meaningKeys": [
+        "妹妹"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0045",
+      "display": "妹[いもうと]さん",
+      "kana": "いもうとさん",
+      "meaning": "妹妹（敬稱）",
+      "meaningKeys": [
+        "妹妹"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0046",
+      "display": "祖父[そふ]",
+      "kana": "そふ",
+      "meaning": "祖父（謙稱）",
+      "meaningKeys": [
+        "祖父"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0047",
+      "display": "おじいさん",
+      "kana": "おじいさん",
+      "meaning": "祖父",
+      "meaningKeys": [
+        "祖父"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0048",
+      "display": "祖母[そぼ]",
+      "kana": "そぼ",
+      "meaning": "祖母（謙稱）",
+      "meaningKeys": [
+        "祖母"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0049",
+      "display": "おばあさん",
+      "kana": "おばあさん",
+      "meaning": "祖母",
+      "meaningKeys": [
+        "祖母"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0050",
+      "display": "おじさん",
+      "kana": "おじさん",
+      "meaning": "叔叔",
+      "meaningKeys": [
+        "叔叔"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0051",
+      "display": "おばさん",
+      "kana": "おばさん",
+      "meaning": "阿姨",
+      "meaningKeys": [
+        "阿姨"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0052",
+      "display": "夫[おっと]",
+      "kana": "おっと",
+      "meaning": "丈夫",
+      "meaningKeys": [
+        "丈夫"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0053",
+      "display": "妻[つま]",
+      "kana": "つま",
+      "meaning": "妻子",
+      "meaningKeys": [
+        "妻子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0054",
+      "display": "息子[むすこ]",
+      "kana": "むすこ",
+      "meaning": "兒子",
+      "meaningKeys": [
+        "兒子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0055",
+      "display": "娘[むすめ]",
+      "kana": "むすめ",
+      "meaning": "女兒",
+      "meaningKeys": [
+        "女兒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0056",
+      "display": "赤[あか]ちゃん",
+      "kana": "あかちゃん",
+      "meaning": "嬰兒",
+      "meaningKeys": [
+        "嬰兒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0057",
+      "display": "子[こ]ども",
+      "kana": "こども",
+      "meaning": "小孩",
+      "meaningKeys": [
+        "小孩"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0058",
+      "display": "大人[おとな]",
+      "kana": "おとな",
+      "meaning": "大人",
+      "meaningKeys": [
+        "大人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0059",
+      "display": "男[おとこ]",
+      "kana": "おとこ",
+      "meaning": "男人",
+      "meaningKeys": [
+        "男人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0060",
+      "display": "女[おんな]",
+      "kana": "おんな",
+      "meaning": "女人",
+      "meaningKeys": [
+        "女人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0061",
+      "display": "男[おとこ]の子[こ]",
+      "kana": "おとこのこ",
+      "meaning": "男孩",
+      "meaningKeys": [
+        "男孩"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0062",
+      "display": "女[おんな]の子[こ]",
+      "kana": "おんなのこ",
+      "meaning": "女孩",
+      "meaningKeys": [
+        "女孩"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0063",
+      "display": "友達[ともだち]",
+      "kana": "ともだち",
+      "meaning": "朋友",
+      "meaningKeys": [
+        "朋友"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0064",
+      "display": "人[ひと]",
+      "kana": "ひと",
+      "meaning": "人",
+      "meaningKeys": [
+        "人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0065",
+      "display": "方[かた]",
+      "kana": "かた",
+      "meaning": "人（敬稱）",
+      "meaningKeys": [
+        "人（敬稱）"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0066",
+      "display": "客[きゃく]",
+      "kana": "きゃく",
+      "meaning": "客人",
+      "meaningKeys": [
+        "客人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0067",
+      "display": "社員[しゃいん]",
+      "kana": "しゃいん",
+      "meaning": "職員",
+      "meaningKeys": [
+        "職員"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0068",
+      "display": "学生[がくせい]",
+      "kana": "がくせい",
+      "meaning": "學生",
+      "meaningKeys": [
+        "學生"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0069",
+      "display": "生徒[せいと]",
+      "kana": "せいと",
+      "meaning": "學生（中小學）",
+      "meaningKeys": [
+        "學生"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0070",
+      "display": "先生[せんせい]",
+      "kana": "せんせい",
+      "meaning": "老師",
+      "meaningKeys": [
+        "老師"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0071",
+      "display": "教師[きょうし]",
+      "kana": "きょうし",
+      "meaning": "教師",
+      "meaningKeys": [
+        "老師"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0072",
+      "display": "医者[いしゃ]",
+      "kana": "いしゃ",
+      "meaning": "醫生",
+      "meaningKeys": [
+        "醫生"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0073",
+      "display": "看護師[かんごし]",
+      "kana": "かんごし",
+      "meaning": "護理師",
+      "meaningKeys": [
+        "護理師"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0074",
+      "display": "警官[けいかん]",
+      "kana": "けいかん",
+      "meaning": "警察",
+      "meaningKeys": [
+        "警察"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0075",
+      "display": "会社員[かいしゃいん]",
+      "kana": "かいしゃいん",
+      "meaning": "公司職員",
+      "meaningKeys": [
+        "公司職員"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0076",
+      "display": "店員[てんいん]",
+      "kana": "てんいん",
+      "meaning": "店員",
+      "meaningKeys": [
+        "店員"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0077",
+      "display": "駅員[えきいん]",
+      "kana": "えきいん",
+      "meaning": "站務員",
+      "meaningKeys": [
+        "站務員"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0078",
+      "display": "運転手[うんてんしゅ]",
+      "kana": "うんてんしゅ",
+      "meaning": "司機",
+      "meaningKeys": [
+        "司機"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0079",
+      "display": "留学生[りゅうがくせい]",
+      "kana": "りゅうがくせい",
+      "meaning": "留學生",
+      "meaningKeys": [
+        "留學生"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0080",
+      "display": "外国人[がいこくじん]",
+      "kana": "がいこくじん",
+      "meaning": "外國人",
+      "meaningKeys": [
+        "外國人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0081",
+      "display": "日本人[にほんじん]",
+      "kana": "にほんじん",
+      "meaning": "日本人",
+      "meaningKeys": [
+        "日本人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0082",
+      "display": "中国人[ちゅうごくじん]",
+      "kana": "ちゅうごくじん",
+      "meaning": "中國人",
+      "meaningKeys": [
+        "中國人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0083",
+      "display": "主婦[しゅふ]",
+      "kana": "しゅふ",
+      "meaning": "家庭主婦",
+      "meaningKeys": [
+        "家庭主婦"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0084",
+      "display": "奥[おく]さん",
+      "kana": "おくさん",
+      "meaning": "太太（他人的）",
+      "meaningKeys": [
+        "太太"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0085",
+      "display": "名前[なまえ]",
+      "kana": "なまえ",
+      "meaning": "名字",
+      "meaningKeys": [
+        "名字"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0086",
+      "display": "体[からだ]",
+      "kana": "からだ",
+      "meaning": "身體",
+      "meaningKeys": [
+        "身體"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0087",
+      "display": "頭[あたま]",
+      "kana": "あたま",
+      "meaning": "頭",
+      "meaningKeys": [
+        "頭"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0088",
+      "display": "顔[かお]",
+      "kana": "かお",
+      "meaning": "臉",
+      "meaningKeys": [
+        "臉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0089",
+      "display": "目[め]",
+      "kana": "め",
+      "meaning": "眼睛",
+      "meaningKeys": [
+        "眼睛"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0090",
+      "display": "耳[みみ]",
+      "kana": "みみ",
+      "meaning": "耳朵",
+      "meaningKeys": [
+        "耳朵"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0091",
+      "display": "鼻[はな]",
+      "kana": "はな",
+      "meaning": "鼻子",
+      "meaningKeys": [
+        "鼻子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0092",
+      "display": "口[くち]",
+      "kana": "くち",
+      "meaning": "嘴巴",
+      "meaningKeys": [
+        "嘴巴"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0093",
+      "display": "歯[は]",
+      "kana": "は",
+      "meaning": "牙齒",
+      "meaningKeys": [
+        "牙齒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0094",
+      "display": "手[て]",
+      "kana": "て",
+      "meaning": "手",
+      "meaningKeys": [
+        "手"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0095",
+      "display": "足[あし]",
+      "kana": "あし",
+      "meaning": "腳",
+      "meaningKeys": [
+        "腳"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0096",
+      "display": "指[ゆび]",
+      "kana": "ゆび",
+      "meaning": "手指",
+      "meaningKeys": [
+        "手指"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0097",
+      "display": "髪[かみ]",
+      "kana": "かみ",
+      "meaning": "頭髮",
+      "meaningKeys": [
+        "頭髮"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0098",
+      "display": "首[くび]",
+      "kana": "くび",
+      "meaning": "脖子",
+      "meaningKeys": [
+        "脖子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0099",
+      "display": "背[せ]",
+      "kana": "せ",
+      "meaning": "背部",
+      "meaningKeys": [
+        "背部"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0100",
+      "display": "お腹[なか]",
+      "kana": "おなか",
+      "meaning": "肚子",
+      "meaningKeys": [
+        "肚子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0101",
+      "display": "心[こころ]",
+      "kana": "こころ",
+      "meaning": "心",
+      "meaningKeys": [
+        "心"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0102",
+      "display": "声[こえ]",
+      "kana": "こえ",
+      "meaning": "嗓音",
+      "meaningKeys": [
+        "嗓音"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0103",
+      "display": "力[ちから]",
+      "kana": "ちから",
+      "meaning": "力氣",
+      "meaningKeys": [
+        "力氣"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0104",
+      "display": "血[ち]",
+      "kana": "ち",
+      "meaning": "血",
+      "meaningKeys": [
+        "血"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0105",
+      "display": "今[いま]",
+      "kana": "いま",
+      "meaning": "現在",
+      "meaningKeys": [
+        "現在"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0106",
+      "display": "今日[きょう]",
+      "kana": "きょう",
+      "meaning": "今天",
+      "meaningKeys": [
+        "今天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0107",
+      "display": "明日[あした]",
+      "kana": "あした",
+      "meaning": "明天",
+      "meaningKeys": [
+        "明天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0108",
+      "display": "昨日[きのう]",
+      "kana": "きのう",
+      "meaning": "昨天",
+      "meaningKeys": [
+        "昨天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0109",
+      "display": "明後日[あさって]",
+      "kana": "あさって",
+      "meaning": "後天",
+      "meaningKeys": [
+        "後天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0110",
+      "display": "一昨日[おととい]",
+      "kana": "おととい",
+      "meaning": "前天",
+      "meaningKeys": [
+        "前天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0111",
+      "display": "毎日[まいにち]",
+      "kana": "まいにち",
+      "meaning": "每天",
+      "meaningKeys": [
+        "每天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0112",
+      "display": "毎朝[まいあさ]",
+      "kana": "まいあさ",
+      "meaning": "每天早上",
+      "meaningKeys": [
+        "每天早上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0113",
+      "display": "毎晩[まいばん]",
+      "kana": "まいばん",
+      "meaning": "每天晚上",
+      "meaningKeys": [
+        "每天晚上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0114",
+      "display": "毎週[まいしゅう]",
+      "kana": "まいしゅう",
+      "meaning": "每週",
+      "meaningKeys": [
+        "每週"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0115",
+      "display": "毎月[まいつき]",
+      "kana": "まいつき",
+      "meaning": "每月",
+      "meaningKeys": [
+        "每月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0116",
+      "display": "毎年[まいとし]",
+      "kana": "まいとし",
+      "meaning": "每年",
+      "meaningKeys": [
+        "每年"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0117",
+      "display": "朝[あさ]",
+      "kana": "あさ",
+      "meaning": "早上",
+      "meaningKeys": [
+        "早上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0118",
+      "display": "昼[ひる]",
+      "kana": "ひる",
+      "meaning": "中午",
+      "meaningKeys": [
+        "中午"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0119",
+      "display": "夜[よる]",
+      "kana": "よる",
+      "meaning": "晚上",
+      "meaningKeys": [
+        "晚上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0120",
+      "display": "夕方[ゆうがた]",
+      "kana": "ゆうがた",
+      "meaning": "傍晚",
+      "meaningKeys": [
+        "傍晚"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0121",
+      "display": "今朝[けさ]",
+      "kana": "けさ",
+      "meaning": "今天早上",
+      "meaningKeys": [
+        "今天早上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0122",
+      "display": "今晩[こんばん]",
+      "kana": "こんばん",
+      "meaning": "今天晚上",
+      "meaningKeys": [
+        "今天晚上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0123",
+      "display": "午前[ごぜん]",
+      "kana": "ごぜん",
+      "meaning": "上午",
+      "meaningKeys": [
+        "上午"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0124",
+      "display": "午後[ごご]",
+      "kana": "ごご",
+      "meaning": "下午",
+      "meaningKeys": [
+        "下午"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0125",
+      "display": "時間[じかん]",
+      "kana": "じかん",
+      "meaning": "時間",
+      "meaningKeys": [
+        "時間"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0126",
+      "display": "時[とき]",
+      "kana": "とき",
+      "meaning": "時候",
+      "meaningKeys": [
+        "時候"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0127",
+      "display": "分[ふん]",
+      "kana": "ふん",
+      "meaning": "分鐘",
+      "meaningKeys": [
+        "分鐘"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0128",
+      "display": "半[はん]",
+      "kana": "はん",
+      "meaning": "一半",
+      "meaningKeys": [
+        "一半"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0129",
+      "display": "週末[しゅうまつ]",
+      "kana": "しゅうまつ",
+      "meaning": "週末",
+      "meaningKeys": [
+        "週末"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0130",
+      "display": "月曜日[げつようび]",
+      "kana": "げつようび",
+      "meaning": "星期一",
+      "meaningKeys": [
+        "星期一"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0131",
+      "display": "火曜日[かようび]",
+      "kana": "かようび",
+      "meaning": "星期二",
+      "meaningKeys": [
+        "星期二"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0132",
+      "display": "水曜日[すいようび]",
+      "kana": "すいようび",
+      "meaning": "星期三",
+      "meaningKeys": [
+        "星期三"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0133",
+      "display": "木曜日[もくようび]",
+      "kana": "もくようび",
+      "meaning": "星期四",
+      "meaningKeys": [
+        "星期四"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0134",
+      "display": "金曜日[きんようび]",
+      "kana": "きんようび",
+      "meaning": "星期五",
+      "meaningKeys": [
+        "星期五"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0135",
+      "display": "土曜日[どようび]",
+      "kana": "どようび",
+      "meaning": "星期六",
+      "meaningKeys": [
+        "星期六"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0136",
+      "display": "日曜日[にちようび]",
+      "kana": "にちようび",
+      "meaning": "星期日",
+      "meaningKeys": [
+        "星期日"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0137",
+      "display": "一月[いちがつ]",
+      "kana": "いちがつ",
+      "meaning": "一月",
+      "meaningKeys": [
+        "一月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0138",
+      "display": "二月[にがつ]",
+      "kana": "にがつ",
+      "meaning": "二月",
+      "meaningKeys": [
+        "二月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0139",
+      "display": "三月[さんがつ]",
+      "kana": "さんがつ",
+      "meaning": "三月",
+      "meaningKeys": [
+        "三月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0140",
+      "display": "四月[しがつ]",
+      "kana": "しがつ",
+      "meaning": "四月",
+      "meaningKeys": [
+        "四月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0141",
+      "display": "五月[ごがつ]",
+      "kana": "ごがつ",
+      "meaning": "五月",
+      "meaningKeys": [
+        "五月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0142",
+      "display": "六月[ろくがつ]",
+      "kana": "ろくがつ",
+      "meaning": "六月",
+      "meaningKeys": [
+        "六月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0143",
+      "display": "七月[しちがつ]",
+      "kana": "しちがつ",
+      "meaning": "七月",
+      "meaningKeys": [
+        "七月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0144",
+      "display": "八月[はちがつ]",
+      "kana": "はちがつ",
+      "meaning": "八月",
+      "meaningKeys": [
+        "八月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0145",
+      "display": "九月[くがつ]",
+      "kana": "くがつ",
+      "meaning": "九月",
+      "meaningKeys": [
+        "九月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0146",
+      "display": "十月[じゅうがつ]",
+      "kana": "じゅうがつ",
+      "meaning": "十月",
+      "meaningKeys": [
+        "十月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0147",
+      "display": "十一月[じゅういちがつ]",
+      "kana": "じゅういちがつ",
+      "meaning": "十一月",
+      "meaningKeys": [
+        "十一月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0148",
+      "display": "十二月[じゅうにがつ]",
+      "kana": "じゅうにがつ",
+      "meaning": "十二月",
+      "meaningKeys": [
+        "十二月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0149",
+      "display": "去年[きょねん]",
+      "kana": "きょねん",
+      "meaning": "去年",
+      "meaningKeys": [
+        "去年"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0150",
+      "display": "今年[ことし]",
+      "kana": "ことし",
+      "meaning": "今年",
+      "meaningKeys": [
+        "今年"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0151",
+      "display": "来年[らいねん]",
+      "kana": "らいねん",
+      "meaning": "明年",
+      "meaningKeys": [
+        "明年"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0152",
+      "display": "先週[せんしゅう]",
+      "kana": "せんしゅう",
+      "meaning": "上週",
+      "meaningKeys": [
+        "上週"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0153",
+      "display": "今週[こんしゅう]",
+      "kana": "こんしゅう",
+      "meaning": "這週",
+      "meaningKeys": [
+        "這週"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0154",
+      "display": "来週[らいしゅう]",
+      "kana": "らいしゅう",
+      "meaning": "下週",
+      "meaningKeys": [
+        "下週"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0155",
+      "display": "先月[せんげつ]",
+      "kana": "せんげつ",
+      "meaning": "上個月",
+      "meaningKeys": [
+        "上個月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0156",
+      "display": "今月[こんげつ]",
+      "kana": "こんげつ",
+      "meaning": "這個月",
+      "meaningKeys": [
+        "這個月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0157",
+      "display": "来月[らいげつ]",
+      "kana": "らいげつ",
+      "meaning": "下個月",
+      "meaningKeys": [
+        "下個月"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0158",
+      "display": "誕生日[たんじょうび]",
+      "kana": "たんじょうび",
+      "meaning": "生日",
+      "meaningKeys": [
+        "生日"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0159",
+      "display": "休[やす]み",
+      "kana": "やすみ",
+      "meaning": "休假",
+      "meaningKeys": [
+        "休假"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0160",
+      "display": "暇[ひま]",
+      "kana": "ひま",
+      "meaning": "空閒",
+      "meaningKeys": [
+        "空閒"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0161",
+      "display": "最近[さいきん]",
+      "kana": "さいきん",
+      "meaning": "最近",
+      "meaningKeys": [
+        "最近"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0162",
+      "display": "ご飯[はん]",
+      "kana": "ごはん",
+      "meaning": "飯",
+      "meaningKeys": [
+        "飯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0163",
+      "display": "朝[あさ]ご飯[はん]",
+      "kana": "あさごはん",
+      "meaning": "早餐",
+      "meaningKeys": [
+        "早餐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0164",
+      "display": "昼[ひる]ご飯[はん]",
+      "kana": "ひるごはん",
+      "meaning": "午餐",
+      "meaningKeys": [
+        "午餐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0165",
+      "display": "晩[ばん]ご飯[はん]",
+      "kana": "ばんごはん",
+      "meaning": "晚餐",
+      "meaningKeys": [
+        "晚餐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0166",
+      "display": "朝食[ちょうしょく]",
+      "kana": "ちょうしょく",
+      "meaning": "早餐（書面）",
+      "meaningKeys": [
+        "早餐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0167",
+      "display": "昼食[ちゅうしょく]",
+      "kana": "ちゅうしょく",
+      "meaning": "午餐（書面）",
+      "meaningKeys": [
+        "午餐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0168",
+      "display": "夕食[ゆうしょく]",
+      "kana": "ゆうしょく",
+      "meaning": "晚餐（書面）",
+      "meaningKeys": [
+        "晚餐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0169",
+      "display": "食[た]べ物[もの]",
+      "kana": "たべもの",
+      "meaning": "食物",
+      "meaningKeys": [
+        "食物"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0170",
+      "display": "飲[の]み物[もの]",
+      "kana": "のみもの",
+      "meaning": "飲料",
+      "meaningKeys": [
+        "飲料"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0171",
+      "display": "水[みず]",
+      "kana": "みず",
+      "meaning": "水",
+      "meaningKeys": [
+        "水"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0172",
+      "display": "お茶[ちゃ]",
+      "kana": "おちゃ",
+      "meaning": "茶",
+      "meaningKeys": [
+        "茶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0173",
+      "display": "お湯[ゆ]",
+      "kana": "おゆ",
+      "meaning": "熱水",
+      "meaningKeys": [
+        "熱水"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0174",
+      "display": "牛乳[ぎゅうにゅう]",
+      "kana": "ぎゅうにゅう",
+      "meaning": "牛奶",
+      "meaningKeys": [
+        "牛奶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0175",
+      "display": "ジュース",
+      "kana": "ジュース",
+      "meaning": "果汁",
+      "meaningKeys": [
+        "果汁"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0176",
+      "display": "コーヒー",
+      "kana": "コーヒー",
+      "meaning": "咖啡",
+      "meaningKeys": [
+        "咖啡"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0177",
+      "display": "紅茶[こうちゃ]",
+      "kana": "こうちゃ",
+      "meaning": "紅茶",
+      "meaningKeys": [
+        "紅茶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0178",
+      "display": "ビール",
+      "kana": "ビール",
+      "meaning": "啤酒",
+      "meaningKeys": [
+        "啤酒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0179",
+      "display": "酒[さけ]",
+      "kana": "さけ",
+      "meaning": "酒",
+      "meaningKeys": [
+        "酒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0180",
+      "display": "肉[にく]",
+      "kana": "にく",
+      "meaning": "肉",
+      "meaningKeys": [
+        "肉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0181",
+      "display": "牛肉[ぎゅうにく]",
+      "kana": "ぎゅうにく",
+      "meaning": "牛肉",
+      "meaningKeys": [
+        "牛肉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0182",
+      "display": "豚肉[ぶたにく]",
+      "kana": "ぶたにく",
+      "meaning": "豬肉",
+      "meaningKeys": [
+        "豬肉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0183",
+      "display": "鶏肉[とりにく]",
+      "kana": "とりにく",
+      "meaning": "雞肉",
+      "meaningKeys": [
+        "雞肉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0184",
+      "display": "魚[さかな]",
+      "kana": "さかな",
+      "meaning": "魚",
+      "meaningKeys": [
+        "魚"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0185",
+      "display": "卵[たまご]",
+      "kana": "たまご",
+      "meaning": "蛋",
+      "meaningKeys": [
+        "蛋"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0186",
+      "display": "野菜[やさい]",
+      "kana": "やさい",
+      "meaning": "蔬菜",
+      "meaningKeys": [
+        "蔬菜"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0187",
+      "display": "果物[くだもの]",
+      "kana": "くだもの",
+      "meaning": "水果",
+      "meaningKeys": [
+        "水果"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0188",
+      "display": "りんご",
+      "kana": "りんご",
+      "meaning": "蘋果",
+      "meaningKeys": [
+        "蘋果"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0189",
+      "display": "みかん",
+      "kana": "みかん",
+      "meaning": "橘子",
+      "meaningKeys": [
+        "橘子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0190",
+      "display": "バナナ",
+      "kana": "バナナ",
+      "meaning": "香蕉",
+      "meaningKeys": [
+        "香蕉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0191",
+      "display": "パイナップル",
+      "kana": "パイナップル",
+      "meaning": "鳳梨",
+      "meaningKeys": [
+        "鳳梨"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0192",
+      "display": "ぶどう",
+      "kana": "ぶどう",
+      "meaning": "葡萄",
+      "meaningKeys": [
+        "葡萄"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0193",
+      "display": "もも",
+      "kana": "もも",
+      "meaning": "桃子",
+      "meaningKeys": [
+        "桃子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0194",
+      "display": "すいか",
+      "kana": "すいか",
+      "meaning": "西瓜",
+      "meaningKeys": [
+        "西瓜"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0195",
+      "display": "いちご",
+      "kana": "いちご",
+      "meaning": "草莓",
+      "meaningKeys": [
+        "草莓"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0196",
+      "display": "トマト",
+      "kana": "トマト",
+      "meaning": "番茄",
+      "meaningKeys": [
+        "番茄"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0197",
+      "display": "にんじん",
+      "kana": "にんじん",
+      "meaning": "紅蘿蔔",
+      "meaningKeys": [
+        "紅蘿蔔"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0198",
+      "display": "たまねぎ",
+      "kana": "たまねぎ",
+      "meaning": "洋蔥",
+      "meaningKeys": [
+        "洋蔥"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0199",
+      "display": "じゃがいも",
+      "kana": "じゃがいも",
+      "meaning": "馬鈴薯",
+      "meaningKeys": [
+        "馬鈴薯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0200",
+      "display": "キャベツ",
+      "kana": "キャベツ",
+      "meaning": "高麗菜",
+      "meaningKeys": [
+        "高麗菜"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0201",
+      "display": "きゅうり",
+      "kana": "きゅうり",
+      "meaning": "小黃瓜",
+      "meaningKeys": [
+        "小黃瓜"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0202",
+      "display": "だいこん",
+      "kana": "だいこん",
+      "meaning": "白蘿蔔",
+      "meaningKeys": [
+        "白蘿蔔"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0203",
+      "display": "なす",
+      "kana": "なす",
+      "meaning": "茄子",
+      "meaningKeys": [
+        "茄子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0204",
+      "display": "ピーマン",
+      "kana": "ピーマン",
+      "meaning": "青椒",
+      "meaningKeys": [
+        "青椒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0205",
+      "display": "きのこ",
+      "kana": "きのこ",
+      "meaning": "菇",
+      "meaningKeys": [
+        "菇"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0206",
+      "display": "豆[まめ]",
+      "kana": "まめ",
+      "meaning": "豆子",
+      "meaningKeys": [
+        "豆子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0207",
+      "display": "海苔[のり]",
+      "kana": "のり",
+      "meaning": "海苔",
+      "meaningKeys": [
+        "海苔"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0208",
+      "display": "パン",
+      "kana": "パン",
+      "meaning": "麵包",
+      "meaningKeys": [
+        "麵包"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0209",
+      "display": "おにぎり",
+      "kana": "おにぎり",
+      "meaning": "飯糰",
+      "meaningKeys": [
+        "飯糰"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0210",
+      "display": "寿司[すし]",
+      "kana": "すし",
+      "meaning": "壽司",
+      "meaningKeys": [
+        "壽司"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0211",
+      "display": "弁当[べんとう]",
+      "kana": "べんとう",
+      "meaning": "便當",
+      "meaningKeys": [
+        "便當"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0212",
+      "display": "ラーメン",
+      "kana": "ラーメン",
+      "meaning": "拉麵",
+      "meaningKeys": [
+        "拉麵"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0213",
+      "display": "うどん",
+      "kana": "うどん",
+      "meaning": "烏龍麵",
+      "meaningKeys": [
+        "烏龍麵"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0214",
+      "display": "そば",
+      "kana": "そば",
+      "meaning": "蕎麥麵",
+      "meaningKeys": [
+        "蕎麥麵"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0215",
+      "display": "カレー",
+      "kana": "カレー",
+      "meaning": "咖哩",
+      "meaningKeys": [
+        "咖哩"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0216",
+      "display": "ケーキ",
+      "kana": "ケーキ",
+      "meaning": "蛋糕",
+      "meaningKeys": [
+        "蛋糕"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0217",
+      "display": "お菓[か]子[し]",
+      "kana": "おかし",
+      "meaning": "零食",
+      "meaningKeys": [
+        "零食"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0218",
+      "display": "砂糖[さとう]",
+      "kana": "さとう",
+      "meaning": "砂糖",
+      "meaningKeys": [
+        "砂糖"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0219",
+      "display": "塩[しお]",
+      "kana": "しお",
+      "meaning": "鹽",
+      "meaningKeys": [
+        "鹽"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0220",
+      "display": "醤油[しょうゆ]",
+      "kana": "しょうゆ",
+      "meaning": "醬油",
+      "meaningKeys": [
+        "醬油"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0221",
+      "display": "胡椒[こしょう]",
+      "kana": "こしょう",
+      "meaning": "胡椒",
+      "meaningKeys": [
+        "胡椒"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0222",
+      "display": "バター",
+      "kana": "バター",
+      "meaning": "奶油",
+      "meaningKeys": [
+        "奶油"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0223",
+      "display": "チーズ",
+      "kana": "チーズ",
+      "meaning": "起司",
+      "meaningKeys": [
+        "起司"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0224",
+      "display": "アイスクリーム",
+      "kana": "アイスクリーム",
+      "meaning": "冰淇淋",
+      "meaningKeys": [
+        "冰淇淋"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0225",
+      "display": "チョコレート",
+      "kana": "チョコレート",
+      "meaning": "巧克力",
+      "meaningKeys": [
+        "巧克力"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0226",
+      "display": "飴[あめ]",
+      "kana": "あめ",
+      "meaning": "糖果",
+      "meaningKeys": [
+        "糖果"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0227",
+      "display": "ガム",
+      "kana": "ガム",
+      "meaning": "口香糖",
+      "meaningKeys": [
+        "口香糖"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0228",
+      "display": "ジャム",
+      "kana": "ジャム",
+      "meaning": "果醬",
+      "meaningKeys": [
+        "果醬"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0229",
+      "display": "スープ",
+      "kana": "スープ",
+      "meaning": "湯",
+      "meaningKeys": [
+        "湯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0230",
+      "display": "サラダ",
+      "kana": "サラダ",
+      "meaning": "沙拉",
+      "meaningKeys": [
+        "沙拉"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0231",
+      "display": "豆腐[とうふ]",
+      "kana": "とうふ",
+      "meaning": "豆腐",
+      "meaningKeys": [
+        "豆腐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0232",
+      "display": "味噌[みそ]",
+      "kana": "みそ",
+      "meaning": "味噌",
+      "meaningKeys": [
+        "味噌"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0233",
+      "display": "米[こめ]",
+      "kana": "こめ",
+      "meaning": "米",
+      "meaningKeys": [
+        "米"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0234",
+      "display": "麺[めん]",
+      "kana": "めん",
+      "meaning": "麵條",
+      "meaningKeys": [
+        "麵條"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0235",
+      "display": "料理[りょうり]",
+      "kana": "りょうり",
+      "meaning": "料理",
+      "meaningKeys": [
+        "料理"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0236",
+      "display": "味[あじ]",
+      "kana": "あじ",
+      "meaning": "味道",
+      "meaningKeys": [
+        "味道"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0237",
+      "display": "匂[にお]い",
+      "kana": "におい",
+      "meaning": "氣味",
+      "meaningKeys": [
+        "氣味"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0238",
+      "display": "家[いえ]",
+      "kana": "いえ",
+      "meaning": "家",
+      "meaningKeys": [
+        "家"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0239",
+      "display": "うち",
+      "kana": "うち",
+      "meaning": "我家",
+      "meaningKeys": [
+        "我家"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0240",
+      "display": "部屋[へや]",
+      "kana": "へや",
+      "meaning": "房間",
+      "meaningKeys": [
+        "房間"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0241",
+      "display": "台所[だいどころ]",
+      "kana": "だいどころ",
+      "meaning": "廚房",
+      "meaningKeys": [
+        "廚房"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0242",
+      "display": "お風呂[ふろ]",
+      "kana": "おふろ",
+      "meaning": "浴室",
+      "meaningKeys": [
+        "浴室"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0243",
+      "display": "トイレ",
+      "kana": "トイレ",
+      "meaning": "廁所",
+      "meaningKeys": [
+        "廁所"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0244",
+      "display": "玄関[げんかん]",
+      "kana": "げんかん",
+      "meaning": "玄關",
+      "meaningKeys": [
+        "玄關"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0245",
+      "display": "窓[まど]",
+      "kana": "まど",
+      "meaning": "窗戶",
+      "meaningKeys": [
+        "窗戶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0246",
+      "display": "ドア",
+      "kana": "ドア",
+      "meaning": "門",
+      "meaningKeys": [
+        "門"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0247",
+      "display": "鍵[かぎ]",
+      "kana": "かぎ",
+      "meaning": "鑰匙",
+      "meaningKeys": [
+        "鑰匙"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0248",
+      "display": "机[つくえ]",
+      "kana": "つくえ",
+      "meaning": "桌子",
+      "meaningKeys": [
+        "桌子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0249",
+      "display": "テーブル",
+      "kana": "テーブル",
+      "meaning": "餐桌",
+      "meaningKeys": [
+        "餐桌"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0250",
+      "display": "椅子[いす]",
+      "kana": "いす",
+      "meaning": "椅子",
+      "meaningKeys": [
+        "椅子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0251",
+      "display": "ベッド",
+      "kana": "ベッド",
+      "meaning": "床",
+      "meaningKeys": [
+        "床"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0252",
+      "display": "布団[ふとん]",
+      "kana": "ふとん",
+      "meaning": "棉被",
+      "meaningKeys": [
+        "棉被"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0253",
+      "display": "枕[まくら]",
+      "kana": "まくら",
+      "meaning": "枕頭",
+      "meaningKeys": [
+        "枕頭"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0254",
+      "display": "電気[でんき]",
+      "kana": "でんき",
+      "meaning": "電燈",
+      "meaningKeys": [
+        "電燈"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0255",
+      "display": "テレビ",
+      "kana": "テレビ",
+      "meaning": "電視",
+      "meaningKeys": [
+        "電視"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0256",
+      "display": "ラジオ",
+      "kana": "ラジオ",
+      "meaning": "收音機",
+      "meaningKeys": [
+        "收音機"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0257",
+      "display": "電話[でんわ]",
+      "kana": "でんわ",
+      "meaning": "電話",
+      "meaningKeys": [
+        "電話"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0258",
+      "display": "携帯[けいたい]",
+      "kana": "けいたい",
+      "meaning": "手機",
+      "meaningKeys": [
+        "手機"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0259",
+      "display": "パソコン",
+      "kana": "パソコン",
+      "meaning": "個人電腦",
+      "meaningKeys": [
+        "個人電腦"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0260",
+      "display": "カメラ",
+      "kana": "カメラ",
+      "meaning": "相機",
+      "meaningKeys": [
+        "相機"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0261",
+      "display": "時計[とけい]",
+      "kana": "とけい",
+      "meaning": "手錶",
+      "meaningKeys": [
+        "手錶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0262",
+      "display": "傘[かさ]",
+      "kana": "かさ",
+      "meaning": "傘",
+      "meaningKeys": [
+        "傘"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0263",
+      "display": "鞄[かばん]",
+      "kana": "かばん",
+      "meaning": "包包",
+      "meaningKeys": [
+        "包包"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0264",
+      "display": "財布[さいふ]",
+      "kana": "さいふ",
+      "meaning": "錢包",
+      "meaningKeys": [
+        "錢包"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0265",
+      "display": "眼鏡[めがね]",
+      "kana": "めがね",
+      "meaning": "眼鏡",
+      "meaningKeys": [
+        "眼鏡"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0266",
+      "display": "帽子[ぼうし]",
+      "kana": "ぼうし",
+      "meaning": "帽子",
+      "meaningKeys": [
+        "帽子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0267",
+      "display": "服[ふく]",
+      "kana": "ふく",
+      "meaning": "衣服",
+      "meaningKeys": [
+        "衣服"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0268",
+      "display": "洋服[ようふく]",
+      "kana": "ようふく",
+      "meaning": "西式服裝",
+      "meaningKeys": [
+        "西式服裝"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0269",
+      "display": "シャツ",
+      "kana": "シャツ",
+      "meaning": "襯衫",
+      "meaningKeys": [
+        "襯衫"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0270",
+      "display": "ズボン",
+      "kana": "ズボン",
+      "meaning": "褲子",
+      "meaningKeys": [
+        "褲子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0271",
+      "display": "スカート",
+      "kana": "スカート",
+      "meaning": "裙子",
+      "meaningKeys": [
+        "裙子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0272",
+      "display": "コート",
+      "kana": "コート",
+      "meaning": "大衣",
+      "meaningKeys": [
+        "大衣"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0273",
+      "display": "セーター",
+      "kana": "セーター",
+      "meaning": "毛衣",
+      "meaningKeys": [
+        "毛衣"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0274",
+      "display": "上着[うわぎ]",
+      "kana": "うわぎ",
+      "meaning": "外套",
+      "meaningKeys": [
+        "外套"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0275",
+      "display": "靴[くつ]",
+      "kana": "くつ",
+      "meaning": "鞋子",
+      "meaningKeys": [
+        "鞋子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0276",
+      "display": "靴下[くつした]",
+      "kana": "くつした",
+      "meaning": "襪子",
+      "meaningKeys": [
+        "襪子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0277",
+      "display": "ネクタイ",
+      "kana": "ネクタイ",
+      "meaning": "領帶",
+      "meaningKeys": [
+        "領帶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0278",
+      "display": "ハンカチ",
+      "kana": "ハンカチ",
+      "meaning": "手帕",
+      "meaningKeys": [
+        "手帕"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0279",
+      "display": "タオル",
+      "kana": "タオル",
+      "meaning": "毛巾",
+      "meaningKeys": [
+        "毛巾"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0280",
+      "display": "石鹸[せっけん]",
+      "kana": "せっけん",
+      "meaning": "肥皂",
+      "meaningKeys": [
+        "肥皂"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0281",
+      "display": "歯[は]ブラシ",
+      "kana": "はブラシ",
+      "meaning": "牙刷",
+      "meaningKeys": [
+        "牙刷"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0282",
+      "display": "シャンプー",
+      "kana": "シャンプー",
+      "meaning": "洗髮精",
+      "meaningKeys": [
+        "洗髮精"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0283",
+      "display": "鏡[かがみ]",
+      "kana": "かがみ",
+      "meaning": "鏡子",
+      "meaningKeys": [
+        "鏡子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0284",
+      "display": "はさみ",
+      "kana": "はさみ",
+      "meaning": "剪刀",
+      "meaningKeys": [
+        "剪刀"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0285",
+      "display": "鉛筆[えんぴつ]",
+      "kana": "えんぴつ",
+      "meaning": "鉛筆",
+      "meaningKeys": [
+        "鉛筆"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0286",
+      "display": "ペン",
+      "kana": "ペン",
+      "meaning": "筆",
+      "meaningKeys": [
+        "筆"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0287",
+      "display": "ボールペン",
+      "kana": "ボールペン",
+      "meaning": "原子筆",
+      "meaningKeys": [
+        "原子筆"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0288",
+      "display": "万年筆[まんねんひつ]",
+      "kana": "まんねんひつ",
+      "meaning": "鋼筆",
+      "meaningKeys": [
+        "鋼筆"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0289",
+      "display": "消[け]しゴム",
+      "kana": "けしゴム",
+      "meaning": "橡皮擦",
+      "meaningKeys": [
+        "橡皮擦"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0290",
+      "display": "ノート",
+      "kana": "ノート",
+      "meaning": "筆記本",
+      "meaningKeys": [
+        "筆記本"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0291",
+      "display": "紙[かみ]",
+      "kana": "かみ",
+      "meaning": "紙",
+      "meaningKeys": [
+        "紙"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0292",
+      "display": "本[ほん]",
+      "kana": "ほん",
+      "meaning": "書",
+      "meaningKeys": [
+        "書"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0293",
+      "display": "辞書[じしょ]",
+      "kana": "じしょ",
+      "meaning": "辭典",
+      "meaningKeys": [
+        "辭典"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0294",
+      "display": "雑誌[ざっし]",
+      "kana": "ざっし",
+      "meaning": "雜誌",
+      "meaningKeys": [
+        "雜誌"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0295",
+      "display": "新聞[しんぶん]",
+      "kana": "しんぶん",
+      "meaning": "報紙",
+      "meaningKeys": [
+        "報紙"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0296",
+      "display": "手紙[てがみ]",
+      "kana": "てがみ",
+      "meaning": "信",
+      "meaningKeys": [
+        "信"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0297",
+      "display": "葉書[はがき]",
+      "kana": "はがき",
+      "meaning": "明信片",
+      "meaningKeys": [
+        "明信片"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0298",
+      "display": "切手[きって]",
+      "kana": "きって",
+      "meaning": "郵票",
+      "meaningKeys": [
+        "郵票"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0299",
+      "display": "封筒[ふうとう]",
+      "kana": "ふうとう",
+      "meaning": "信封",
+      "meaningKeys": [
+        "信封"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0300",
+      "display": "箱[はこ]",
+      "kana": "はこ",
+      "meaning": "盒子",
+      "meaningKeys": [
+        "盒子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0301",
+      "display": "袋[ふくろ]",
+      "kana": "ふくろ",
+      "meaning": "袋子",
+      "meaningKeys": [
+        "袋子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0302",
+      "display": "地図[ちず]",
+      "kana": "ちず",
+      "meaning": "地圖",
+      "meaningKeys": [
+        "地圖"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0303",
+      "display": "写真[しゃしん]",
+      "kana": "しゃしん",
+      "meaning": "照片",
+      "meaningKeys": [
+        "照片"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0304",
+      "display": "絵[え]",
+      "kana": "え",
+      "meaning": "畫",
+      "meaningKeys": [
+        "畫"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0305",
+      "display": "花瓶[かびん]",
+      "kana": "かびん",
+      "meaning": "花瓶",
+      "meaningKeys": [
+        "花瓶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0306",
+      "display": "電池[でんち]",
+      "kana": "でんち",
+      "meaning": "電池",
+      "meaningKeys": [
+        "電池"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0307",
+      "display": "ストーブ",
+      "kana": "ストーブ",
+      "meaning": "暖爐",
+      "meaningKeys": [
+        "暖爐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0308",
+      "display": "エアコン",
+      "kana": "エアコン",
+      "meaning": "冷氣",
+      "meaningKeys": [
+        "冷氣"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0309",
+      "display": "扇風機[せんぷうき]",
+      "kana": "せんぷうき",
+      "meaning": "電風扇",
+      "meaningKeys": [
+        "電風扇"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0310",
+      "display": "洗濯機[せんたくき]",
+      "kana": "せんたくき",
+      "meaning": "洗衣機",
+      "meaningKeys": [
+        "洗衣機"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0311",
+      "display": "掃除機[そうじき]",
+      "kana": "そうじき",
+      "meaning": "吸塵器",
+      "meaningKeys": [
+        "吸塵器"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0312",
+      "display": "電子[でんし]レンジ",
+      "kana": "でんしレンジ",
+      "meaning": "微波爐",
+      "meaningKeys": [
+        "微波爐"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0313",
+      "display": "炊飯器[すいはんき]",
+      "kana": "すいはんき",
+      "meaning": "電子鍋",
+      "meaningKeys": [
+        "電子鍋"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0314",
+      "display": "鍋[なべ]",
+      "kana": "なべ",
+      "meaning": "鍋子",
+      "meaningKeys": [
+        "鍋子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0315",
+      "display": "フライパン",
+      "kana": "フライパン",
+      "meaning": "平底鍋",
+      "meaningKeys": [
+        "平底鍋"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0316",
+      "display": "包丁[ほうちょう]",
+      "kana": "ほうちょう",
+      "meaning": "菜刀",
+      "meaningKeys": [
+        "菜刀"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0317",
+      "display": "フォーク",
+      "kana": "フォーク",
+      "meaning": "叉子",
+      "meaningKeys": [
+        "叉子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0318",
+      "display": "ナイフ",
+      "kana": "ナイフ",
+      "meaning": "刀子",
+      "meaningKeys": [
+        "刀子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0319",
+      "display": "スプーン",
+      "kana": "スプーン",
+      "meaning": "湯匙",
+      "meaningKeys": [
+        "湯匙"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0320",
+      "display": "箸[はし]",
+      "kana": "はし",
+      "meaning": "筷子",
+      "meaningKeys": [
+        "筷子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0321",
+      "display": "茶碗[ちゃわん]",
+      "kana": "ちゃわん",
+      "meaning": "碗",
+      "meaningKeys": [
+        "碗"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0322",
+      "display": "皿[さら]",
+      "kana": "さら",
+      "meaning": "盤子",
+      "meaningKeys": [
+        "盤子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0323",
+      "display": "コップ",
+      "kana": "コップ",
+      "meaning": "杯子",
+      "meaningKeys": [
+        "杯子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0324",
+      "display": "グラス",
+      "kana": "グラス",
+      "meaning": "玻璃杯",
+      "meaningKeys": [
+        "玻璃杯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0325",
+      "display": "食器[しょっき]",
+      "kana": "しょっき",
+      "meaning": "餐具",
+      "meaningKeys": [
+        "餐具"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0326",
+      "display": "冷蔵庫[れいぞうこ]",
+      "kana": "れいぞうこ",
+      "meaning": "冰箱",
+      "meaningKeys": [
+        "冰箱"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0327",
+      "display": "エレベーター",
+      "kana": "エレベーター",
+      "meaning": "電梯",
+      "meaningKeys": [
+        "電梯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0328",
+      "display": "エスカレーター",
+      "kana": "エスカレーター",
+      "meaning": "手扶梯",
+      "meaningKeys": [
+        "手扶梯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0329",
+      "display": "学校[がっこう]",
+      "kana": "がっこう",
+      "meaning": "學校",
+      "meaningKeys": [
+        "學校"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0330",
+      "display": "大学[だいがく]",
+      "kana": "だいがく",
+      "meaning": "大學",
+      "meaningKeys": [
+        "大學"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0331",
+      "display": "高校[こうこう]",
+      "kana": "こうこう",
+      "meaning": "高中",
+      "meaningKeys": [
+        "高中"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0332",
+      "display": "中学校[ちゅうがっこう]",
+      "kana": "ちゅうがっこう",
+      "meaning": "國中",
+      "meaningKeys": [
+        "國中"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0333",
+      "display": "小学校[しょうがっこう]",
+      "kana": "しょうがっこう",
+      "meaning": "小學",
+      "meaningKeys": [
+        "小學"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0334",
+      "display": "幼稚園[ようちえん]",
+      "kana": "ようちえん",
+      "meaning": "幼兒園",
+      "meaningKeys": [
+        "幼兒園"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0335",
+      "display": "教室[きょうしつ]",
+      "kana": "きょうしつ",
+      "meaning": "教室",
+      "meaningKeys": [
+        "教室"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0336",
+      "display": "図書館[としょかん]",
+      "kana": "としょかん",
+      "meaning": "圖書館",
+      "meaningKeys": [
+        "圖書館"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0337",
+      "display": "体育館[たいいくかん]",
+      "kana": "たいいくかん",
+      "meaning": "體育館",
+      "meaningKeys": [
+        "體育館"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0338",
+      "display": "公園[こうえん]",
+      "kana": "こうえん",
+      "meaning": "公園",
+      "meaningKeys": [
+        "公園"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0339",
+      "display": "病院[びょういん]",
+      "kana": "びょういん",
+      "meaning": "醫院",
+      "meaningKeys": [
+        "醫院"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0340",
+      "display": "銀行[ぎんこう]",
+      "kana": "ぎんこう",
+      "meaning": "銀行",
+      "meaningKeys": [
+        "銀行"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0341",
+      "display": "郵便局[ゆうびんきょく]",
+      "kana": "ゆうびんきょく",
+      "meaning": "郵局",
+      "meaningKeys": [
+        "郵局"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0342",
+      "display": "警察署[けいさつしょ]",
+      "kana": "けいさつしょ",
+      "meaning": "警察局",
+      "meaningKeys": [
+        "警察局"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0343",
+      "display": "交番[こうばん]",
+      "kana": "こうばん",
+      "meaning": "派出所",
+      "meaningKeys": [
+        "派出所"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0344",
+      "display": "駅[えき]",
+      "kana": "えき",
+      "meaning": "車站",
+      "meaningKeys": [
+        "車站"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0345",
+      "display": "空港[くうこう]",
+      "kana": "くうこう",
+      "meaning": "機場",
+      "meaningKeys": [
+        "機場"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0346",
+      "display": "港[みなと]",
+      "kana": "みなと",
+      "meaning": "港口",
+      "meaningKeys": [
+        "港口"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0347",
+      "display": "店[みせ]",
+      "kana": "みせ",
+      "meaning": "店",
+      "meaningKeys": [
+        "店"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0348",
+      "display": "喫茶店[きっさてん]",
+      "kana": "きっさてん",
+      "meaning": "咖啡廳",
+      "meaningKeys": [
+        "咖啡廳"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0349",
+      "display": "レストラン",
+      "kana": "レストラン",
+      "meaning": "餐廳",
+      "meaningKeys": [
+        "餐廳"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0350",
+      "display": "食堂[しょくどう]",
+      "kana": "しょくどう",
+      "meaning": "食堂",
+      "meaningKeys": [
+        "食堂"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0351",
+      "display": "ホテル",
+      "kana": "ホテル",
+      "meaning": "飯店",
+      "meaningKeys": [
+        "飯店"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0352",
+      "display": "旅館[りょかん]",
+      "kana": "りょかん",
+      "meaning": "日式旅館",
+      "meaningKeys": [
+        "日式旅館"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0353",
+      "display": "映画館[えいがかん]",
+      "kana": "えいがかん",
+      "meaning": "電影院",
+      "meaningKeys": [
+        "電影院"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0354",
+      "display": "動物園[どうぶつえん]",
+      "kana": "どうぶつえん",
+      "meaning": "動物園",
+      "meaningKeys": [
+        "動物園"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0355",
+      "display": "博物館[はくぶつかん]",
+      "kana": "はくぶつかん",
+      "meaning": "博物館",
+      "meaningKeys": [
+        "博物館"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0356",
+      "display": "美術館[びじゅつかん]",
+      "kana": "びじゅつかん",
+      "meaning": "美術館",
+      "meaningKeys": [
+        "美術館"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0357",
+      "display": "デパート",
+      "kana": "デパート",
+      "meaning": "百貨公司",
+      "meaningKeys": [
+        "百貨公司"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0358",
+      "display": "スーパー",
+      "kana": "スーパー",
+      "meaning": "超市",
+      "meaningKeys": [
+        "超市"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0359",
+      "display": "コンビニ",
+      "kana": "コンビニ",
+      "meaning": "便利商店",
+      "meaningKeys": [
+        "便利商店"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0360",
+      "display": "市場[いちば]",
+      "kana": "いちば",
+      "meaning": "市場",
+      "meaningKeys": [
+        "市場"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0361",
+      "display": "会社[かいしゃ]",
+      "kana": "かいしゃ",
+      "meaning": "公司",
+      "meaningKeys": [
+        "公司"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0362",
+      "display": "工場[こうじょう]",
+      "kana": "こうじょう",
+      "meaning": "工廠",
+      "meaningKeys": [
+        "工廠"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0363",
+      "display": "事務所[じむしょ]",
+      "kana": "じむしょ",
+      "meaning": "辦公室",
+      "meaningKeys": [
+        "辦公室"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0364",
+      "display": "会議室[かいぎしつ]",
+      "kana": "かいぎしつ",
+      "meaning": "會議室",
+      "meaningKeys": [
+        "會議室"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0365",
+      "display": "受付[うけつけ]",
+      "kana": "うけつけ",
+      "meaning": "櫃檯",
+      "meaningKeys": [
+        "櫃檯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0366",
+      "display": "入口[いりぐち]",
+      "kana": "いりぐち",
+      "meaning": "入口",
+      "meaningKeys": [
+        "入口"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0367",
+      "display": "出口[でぐち]",
+      "kana": "でぐち",
+      "meaning": "出口",
+      "meaningKeys": [
+        "出口"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0368",
+      "display": "階段[かいだん]",
+      "kana": "かいだん",
+      "meaning": "樓梯",
+      "meaningKeys": [
+        "樓梯"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0369",
+      "display": "建物[たてもの]",
+      "kana": "たてもの",
+      "meaning": "建築物",
+      "meaningKeys": [
+        "建築物"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0370",
+      "display": "ビル",
+      "kana": "ビル",
+      "meaning": "大樓",
+      "meaningKeys": [
+        "大樓"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0371",
+      "display": "庭[にわ]",
+      "kana": "にわ",
+      "meaning": "庭院",
+      "meaningKeys": [
+        "庭院"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0372",
+      "display": "門[もん]",
+      "kana": "もん",
+      "meaning": "大門",
+      "meaningKeys": [
+        "大門"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0373",
+      "display": "壁[かべ]",
+      "kana": "かべ",
+      "meaning": "牆壁",
+      "meaningKeys": [
+        "牆壁"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0374",
+      "display": "床[ゆか]",
+      "kana": "ゆか",
+      "meaning": "地板",
+      "meaningKeys": [
+        "地板"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0375",
+      "display": "天井[てんじょう]",
+      "kana": "てんじょう",
+      "meaning": "天花板",
+      "meaningKeys": [
+        "天花板"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0376",
+      "display": "屋根[やね]",
+      "kana": "やね",
+      "meaning": "屋頂",
+      "meaningKeys": [
+        "屋頂"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0377",
+      "display": "居間[いま]",
+      "kana": "いま",
+      "meaning": "客廳",
+      "meaningKeys": [
+        "客廳"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0378",
+      "display": "駐車場[ちゅうしゃじょう]",
+      "kana": "ちゅうしゃじょう",
+      "meaning": "停車場",
+      "meaningKeys": [
+        "停車場"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0379",
+      "display": "信号[しんごう]",
+      "kana": "しんごう",
+      "meaning": "紅綠燈",
+      "meaningKeys": [
+        "紅綠燈"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0380",
+      "display": "道[みち]",
+      "kana": "みち",
+      "meaning": "道路",
+      "meaningKeys": [
+        "道路"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0381",
+      "display": "橋[はし]",
+      "kana": "はし",
+      "meaning": "橋",
+      "meaningKeys": [
+        "橋"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0382",
+      "display": "角[かど]",
+      "kana": "かど",
+      "meaning": "轉角",
+      "meaningKeys": [
+        "轉角"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0383",
+      "display": "近[ちか]く",
+      "kana": "ちかく",
+      "meaning": "附近",
+      "meaningKeys": [
+        "附近"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0384",
+      "display": "隣[となり]",
+      "kana": "となり",
+      "meaning": "隔壁",
+      "meaningKeys": [
+        "隔壁"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0385",
+      "display": "前[まえ]",
+      "kana": "まえ",
+      "meaning": "前面",
+      "meaningKeys": [
+        "前面"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0386",
+      "display": "後[うし]ろ",
+      "kana": "うしろ",
+      "meaning": "後面",
+      "meaningKeys": [
+        "後面"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0387",
+      "display": "上[うえ]",
+      "kana": "うえ",
+      "meaning": "上面",
+      "meaningKeys": [
+        "上面"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0388",
+      "display": "下[した]",
+      "kana": "した",
+      "meaning": "下面",
+      "meaningKeys": [
+        "下面"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0389",
+      "display": "中[なか]",
+      "kana": "なか",
+      "meaning": "裡面",
+      "meaningKeys": [
+        "裡面"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0390",
+      "display": "外[そと]",
+      "kana": "そと",
+      "meaning": "外面",
+      "meaningKeys": [
+        "外面"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0391",
+      "display": "右[みぎ]",
+      "kana": "みぎ",
+      "meaning": "右邊",
+      "meaningKeys": [
+        "右邊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0392",
+      "display": "左[ひだり]",
+      "kana": "ひだり",
+      "meaning": "左邊",
+      "meaningKeys": [
+        "左邊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0393",
+      "display": "東[ひがし]",
+      "kana": "ひがし",
+      "meaning": "東邊",
+      "meaningKeys": [
+        "東邊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0394",
+      "display": "西[にし]",
+      "kana": "にし",
+      "meaning": "西邊",
+      "meaningKeys": [
+        "西邊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0395",
+      "display": "南[みなみ]",
+      "kana": "みなみ",
+      "meaning": "南邊",
+      "meaningKeys": [
+        "南邊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0396",
+      "display": "北[きた]",
+      "kana": "きた",
+      "meaning": "北邊",
+      "meaningKeys": [
+        "北邊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0397",
+      "display": "電車[でんしゃ]",
+      "kana": "でんしゃ",
+      "meaning": "電車",
+      "meaningKeys": [
+        "電車"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0398",
+      "display": "地下鉄[ちかてつ]",
+      "kana": "ちかてつ",
+      "meaning": "捷運",
+      "meaningKeys": [
+        "捷運"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0399",
+      "display": "バス",
+      "kana": "バス",
+      "meaning": "公車",
+      "meaningKeys": [
+        "公車"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0400",
+      "display": "タクシー",
+      "kana": "タクシー",
+      "meaning": "計程車",
+      "meaningKeys": [
+        "計程車"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0401",
+      "display": "車[くるま]",
+      "kana": "くるま",
+      "meaning": "車子",
+      "meaningKeys": [
+        "車子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0402",
+      "display": "自転車[じてんしゃ]",
+      "kana": "じてんしゃ",
+      "meaning": "腳踏車",
+      "meaningKeys": [
+        "腳踏車"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0403",
+      "display": "バイク",
+      "kana": "バイク",
+      "meaning": "機車",
+      "meaningKeys": [
+        "機車"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0404",
+      "display": "飛行機[ひこうき]",
+      "kana": "ひこうき",
+      "meaning": "飛機",
+      "meaningKeys": [
+        "飛機"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0405",
+      "display": "船[ふね]",
+      "kana": "ふね",
+      "meaning": "船",
+      "meaningKeys": [
+        "船"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0406",
+      "display": "切符[きっぷ]",
+      "kana": "きっぷ",
+      "meaning": "車票",
+      "meaningKeys": [
+        "車票"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0407",
+      "display": "定期券[ていきけん]",
+      "kana": "ていきけん",
+      "meaning": "月票",
+      "meaningKeys": [
+        "月票"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0408",
+      "display": "乗[の]り換[か]え",
+      "kana": "のりかえ",
+      "meaning": "轉乘",
+      "meaningKeys": [
+        "轉乘"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0409",
+      "display": "旅行[りょこう]",
+      "kana": "りょこう",
+      "meaning": "旅行",
+      "meaningKeys": [
+        "旅行"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0410",
+      "display": "観光[かんこう]",
+      "kana": "かんこう",
+      "meaning": "觀光",
+      "meaningKeys": [
+        "觀光"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0411",
+      "display": "荷物[にもつ]",
+      "kana": "にもつ",
+      "meaning": "行李",
+      "meaningKeys": [
+        "行李"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0412",
+      "display": "天気[てんき]",
+      "kana": "てんき",
+      "meaning": "天氣",
+      "meaningKeys": [
+        "天氣"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0413",
+      "display": "晴[は]れ",
+      "kana": "はれ",
+      "meaning": "晴天",
+      "meaningKeys": [
+        "晴天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0414",
+      "display": "雨[あめ]",
+      "kana": "あめ",
+      "meaning": "雨",
+      "meaningKeys": [
+        "雨"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0415",
+      "display": "雪[ゆき]",
+      "kana": "ゆき",
+      "meaning": "雪",
+      "meaningKeys": [
+        "雪"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0416",
+      "display": "曇[くも]り",
+      "kana": "くもり",
+      "meaning": "陰天",
+      "meaningKeys": [
+        "陰天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0417",
+      "display": "風[かぜ]",
+      "kana": "かぜ",
+      "meaning": "風",
+      "meaningKeys": [
+        "風"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0418",
+      "display": "台風[たいふう]",
+      "kana": "たいふう",
+      "meaning": "颱風",
+      "meaningKeys": [
+        "颱風"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0419",
+      "display": "空[そら]",
+      "kana": "そら",
+      "meaning": "天空",
+      "meaningKeys": [
+        "天空"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0420",
+      "display": "雲[くも]",
+      "kana": "くも",
+      "meaning": "雲",
+      "meaningKeys": [
+        "雲"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0421",
+      "display": "太陽[たいよう]",
+      "kana": "たいよう",
+      "meaning": "太陽",
+      "meaningKeys": [
+        "太陽"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0422",
+      "display": "月[つき]",
+      "kana": "つき",
+      "meaning": "月亮",
+      "meaningKeys": [
+        "月亮"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0423",
+      "display": "星[ほし]",
+      "kana": "ほし",
+      "meaning": "星星",
+      "meaningKeys": [
+        "星星"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0424",
+      "display": "海[うみ]",
+      "kana": "うみ",
+      "meaning": "海",
+      "meaningKeys": [
+        "海"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0425",
+      "display": "山[やま]",
+      "kana": "やま",
+      "meaning": "山",
+      "meaningKeys": [
+        "山"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0426",
+      "display": "川[かわ]",
+      "kana": "かわ",
+      "meaning": "河",
+      "meaningKeys": [
+        "河"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0427",
+      "display": "湖[みずうみ]",
+      "kana": "みずうみ",
+      "meaning": "湖",
+      "meaningKeys": [
+        "湖"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0428",
+      "display": "池[いけ]",
+      "kana": "いけ",
+      "meaning": "池塘",
+      "meaningKeys": [
+        "池塘"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0429",
+      "display": "森[もり]",
+      "kana": "もり",
+      "meaning": "森林",
+      "meaningKeys": [
+        "森林"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0430",
+      "display": "林[はやし]",
+      "kana": "はやし",
+      "meaning": "樹林",
+      "meaningKeys": [
+        "樹林"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0431",
+      "display": "木[き]",
+      "kana": "き",
+      "meaning": "樹",
+      "meaningKeys": [
+        "樹"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0432",
+      "display": "花[はな]",
+      "kana": "はな",
+      "meaning": "花",
+      "meaningKeys": [
+        "花"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0433",
+      "display": "草[くさ]",
+      "kana": "くさ",
+      "meaning": "草",
+      "meaningKeys": [
+        "草"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0434",
+      "display": "葉[は]",
+      "kana": "は",
+      "meaning": "葉子",
+      "meaningKeys": [
+        "葉子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0435",
+      "display": "石[いし]",
+      "kana": "いし",
+      "meaning": "石頭",
+      "meaningKeys": [
+        "石頭"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0436",
+      "display": "土[つち]",
+      "kana": "つち",
+      "meaning": "土",
+      "meaningKeys": [
+        "土"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0437",
+      "display": "砂[すな]",
+      "kana": "すな",
+      "meaning": "沙子",
+      "meaningKeys": [
+        "沙子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0438",
+      "display": "火[ひ]",
+      "kana": "ひ",
+      "meaning": "火",
+      "meaningKeys": [
+        "火"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0439",
+      "display": "氷[こおり]",
+      "kana": "こおり",
+      "meaning": "冰",
+      "meaningKeys": [
+        "冰"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0440",
+      "display": "光[ひかり]",
+      "kana": "ひかり",
+      "meaning": "光",
+      "meaningKeys": [
+        "光"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0441",
+      "display": "影[かげ]",
+      "kana": "かげ",
+      "meaning": "影子",
+      "meaningKeys": [
+        "影子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0442",
+      "display": "色[いろ]",
+      "kana": "いろ",
+      "meaning": "顏色",
+      "meaningKeys": [
+        "顏色"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0443",
+      "display": "音[おと]",
+      "kana": "おと",
+      "meaning": "聲音",
+      "meaningKeys": [
+        "聲音"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0444",
+      "display": "気温[きおん]",
+      "kana": "きおん",
+      "meaning": "氣溫",
+      "meaningKeys": [
+        "氣溫"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0445",
+      "display": "季節[きせつ]",
+      "kana": "きせつ",
+      "meaning": "季節",
+      "meaningKeys": [
+        "季節"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0446",
+      "display": "春[はる]",
+      "kana": "はる",
+      "meaning": "春天",
+      "meaningKeys": [
+        "春天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0447",
+      "display": "夏[なつ]",
+      "kana": "なつ",
+      "meaning": "夏天",
+      "meaningKeys": [
+        "夏天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0448",
+      "display": "秋[あき]",
+      "kana": "あき",
+      "meaning": "秋天",
+      "meaningKeys": [
+        "秋天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0449",
+      "display": "冬[ふゆ]",
+      "kana": "ふゆ",
+      "meaning": "冬天",
+      "meaningKeys": [
+        "冬天"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0450",
+      "display": "景色[けしき]",
+      "kana": "けしき",
+      "meaning": "景色",
+      "meaningKeys": [
+        "景色"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0451",
+      "display": "自然[しぜん]",
+      "kana": "しぜん",
+      "meaning": "自然",
+      "meaningKeys": [
+        "自然"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0452",
+      "display": "動物[どうぶつ]",
+      "kana": "どうぶつ",
+      "meaning": "動物",
+      "meaningKeys": [
+        "動物"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0453",
+      "display": "犬[いぬ]",
+      "kana": "いぬ",
+      "meaning": "狗",
+      "meaningKeys": [
+        "狗"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0454",
+      "display": "猫[ねこ]",
+      "kana": "ねこ",
+      "meaning": "貓",
+      "meaningKeys": [
+        "貓"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0455",
+      "display": "鳥[とり]",
+      "kana": "とり",
+      "meaning": "鳥",
+      "meaningKeys": [
+        "鳥"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0456",
+      "display": "馬[うま]",
+      "kana": "うま",
+      "meaning": "馬",
+      "meaningKeys": [
+        "馬"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0457",
+      "display": "牛[うし]",
+      "kana": "うし",
+      "meaning": "牛",
+      "meaningKeys": [
+        "牛"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0458",
+      "display": "豚[ぶた]",
+      "kana": "ぶた",
+      "meaning": "豬",
+      "meaningKeys": [
+        "豬"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0459",
+      "display": "羊[ひつじ]",
+      "kana": "ひつじ",
+      "meaning": "羊",
+      "meaningKeys": [
+        "羊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0460",
+      "display": "鶏[にわとり]",
+      "kana": "にわとり",
+      "meaning": "雞",
+      "meaningKeys": [
+        "雞"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0461",
+      "display": "虫[むし]",
+      "kana": "むし",
+      "meaning": "蟲",
+      "meaningKeys": [
+        "蟲"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0462",
+      "display": "蝶[ちょう]",
+      "kana": "ちょう",
+      "meaning": "蝴蝶",
+      "meaningKeys": [
+        "蝴蝶"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0463",
+      "display": "象[ぞう]",
+      "kana": "ぞう",
+      "meaning": "大象",
+      "meaningKeys": [
+        "大象"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0464",
+      "display": "熊[くま]",
+      "kana": "くま",
+      "meaning": "熊",
+      "meaningKeys": [
+        "熊"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0465",
+      "display": "猿[さる]",
+      "kana": "さる",
+      "meaning": "猴子",
+      "meaningKeys": [
+        "猴子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0466",
+      "display": "兎[うさぎ]",
+      "kana": "うさぎ",
+      "meaning": "兔子",
+      "meaningKeys": [
+        "兔子"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0467",
+      "display": "鼠[ねずみ]",
+      "kana": "ねずみ",
+      "meaning": "老鼠",
+      "meaningKeys": [
+        "老鼠"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0468",
+      "display": "蛇[へび]",
+      "kana": "へび",
+      "meaning": "蛇",
+      "meaningKeys": [
+        "蛇"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0469",
+      "display": "鹿[しか]",
+      "kana": "しか",
+      "meaning": "鹿",
+      "meaningKeys": [
+        "鹿"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0470",
+      "display": "狐[きつね]",
+      "kana": "きつね",
+      "meaning": "狐狸",
+      "meaningKeys": [
+        "狐狸"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0471",
+      "display": "勉強[べんきょう]",
+      "kana": "べんきょう",
+      "meaning": "讀書",
+      "meaningKeys": [
+        "讀書"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0472",
+      "display": "宿題[しゅくだい]",
+      "kana": "しゅくだい",
+      "meaning": "作業",
+      "meaningKeys": [
+        "作業"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0473",
+      "display": "授業[じゅぎょう]",
+      "kana": "じゅぎょう",
+      "meaning": "上課",
+      "meaningKeys": [
+        "上課"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0474",
+      "display": "試験[しけん]",
+      "kana": "しけん",
+      "meaning": "考試",
+      "meaningKeys": [
+        "考試"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0475",
+      "display": "テスト",
+      "kana": "テスト",
+      "meaning": "測驗",
+      "meaningKeys": [
+        "測驗"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0476",
+      "display": "問題[もんだい]",
+      "kana": "もんだい",
+      "meaning": "問題",
+      "meaningKeys": [
+        "問題"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0477",
+      "display": "答[こた]え",
+      "kana": "こたえ",
+      "meaning": "答案",
+      "meaningKeys": [
+        "答案"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0478",
+      "display": "質問[しつもん]",
+      "kana": "しつもん",
+      "meaning": "提問",
+      "meaningKeys": [
+        "提問"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0479",
+      "display": "黒板[こくばん]",
+      "kana": "こくばん",
+      "meaning": "黑板",
+      "meaningKeys": [
+        "黑板"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0480",
+      "display": "教科書[きょうかしょ]",
+      "kana": "きょうかしょ",
+      "meaning": "教科書",
+      "meaningKeys": [
+        "教科書"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0481",
+      "display": "クラス",
+      "kana": "クラス",
+      "meaning": "班級",
+      "meaningKeys": [
+        "班級"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0482",
+      "display": "研究[けんきゅう]",
+      "kana": "けんきゅう",
+      "meaning": "研究",
+      "meaningKeys": [
+        "研究"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0483",
+      "display": "言葉[ことば]",
+      "kana": "ことば",
+      "meaning": "詞語",
+      "meaningKeys": [
+        "詞語"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0484",
+      "display": "意味[いみ]",
+      "kana": "いみ",
+      "meaning": "意思",
+      "meaningKeys": [
+        "意思"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0485",
+      "display": "文法[ぶんぽう]",
+      "kana": "ぶんぽう",
+      "meaning": "文法",
+      "meaningKeys": [
+        "文法"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0486",
+      "display": "発音[はつおん]",
+      "kana": "はつおん",
+      "meaning": "發音",
+      "meaningKeys": [
+        "發音"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0487",
+      "display": "漢字[かんじ]",
+      "kana": "かんじ",
+      "meaning": "漢字",
+      "meaningKeys": [
+        "漢字"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0488",
+      "display": "平仮名[ひらがな]",
+      "kana": "ひらがな",
+      "meaning": "平假名",
+      "meaningKeys": [
+        "平假名"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0489",
+      "display": "片仮名[かたかな]",
+      "kana": "かたかな",
+      "meaning": "片假名",
+      "meaningKeys": [
+        "片假名"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0490",
+      "display": "日本語[にほんご]",
+      "kana": "にほんご",
+      "meaning": "日文",
+      "meaningKeys": [
+        "日文"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0491",
+      "display": "英語[えいご]",
+      "kana": "えいご",
+      "meaning": "英文",
+      "meaningKeys": [
+        "英文"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0492",
+      "display": "中国語[ちゅうごくご]",
+      "kana": "ちゅうごくご",
+      "meaning": "中文",
+      "meaningKeys": [
+        "中文"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0493",
+      "display": "国[くに]",
+      "kana": "くに",
+      "meaning": "國家",
+      "meaningKeys": [
+        "國家"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0494",
+      "display": "文化[ぶんか]",
+      "kana": "ぶんか",
+      "meaning": "文化",
+      "meaningKeys": [
+        "文化"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0495",
+      "display": "歴史[れきし]",
+      "kana": "れきし",
+      "meaning": "歷史",
+      "meaningKeys": [
+        "歷史"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0496",
+      "display": "音楽[おんがく]",
+      "kana": "おんがく",
+      "meaning": "音樂",
+      "meaningKeys": [
+        "音樂"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0497",
+      "display": "映画[えいが]",
+      "kana": "えいが",
+      "meaning": "電影",
+      "meaningKeys": [
+        "電影"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0498",
+      "display": "歌[うた]",
+      "kana": "うた",
+      "meaning": "歌",
+      "meaningKeys": [
+        "歌"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0499",
+      "display": "スポーツ",
+      "kana": "スポーツ",
+      "meaning": "運動",
+      "meaningKeys": [
+        "運動"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0500",
+      "display": "運動[うんどう]",
+      "kana": "うんどう",
+      "meaning": "運動（活動）",
+      "meaningKeys": [
+        "運動"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0501",
+      "display": "テニス",
+      "kana": "テニス",
+      "meaning": "網球",
+      "meaningKeys": [
+        "網球"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0502",
+      "display": "サッカー",
+      "kana": "サッカー",
+      "meaning": "足球",
+      "meaningKeys": [
+        "足球"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0503",
+      "display": "野球[やきゅう]",
+      "kana": "やきゅう",
+      "meaning": "棒球",
+      "meaningKeys": [
+        "棒球"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0504",
+      "display": "水泳[すいえい]",
+      "kana": "すいえい",
+      "meaning": "游泳",
+      "meaningKeys": [
+        "游泳"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0505",
+      "display": "ゲーム",
+      "kana": "ゲーム",
+      "meaning": "遊戲",
+      "meaningKeys": [
+        "遊戲"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0506",
+      "display": "遊[あそ]び",
+      "kana": "あそび",
+      "meaning": "玩樂",
+      "meaningKeys": [
+        "玩樂"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0507",
+      "display": "パーティー",
+      "kana": "パーティー",
+      "meaning": "派對",
+      "meaningKeys": [
+        "派對"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0508",
+      "display": "仕事[しごと]",
+      "kana": "しごと",
+      "meaning": "工作",
+      "meaningKeys": [
+        "工作"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0509",
+      "display": "会議[かいぎ]",
+      "kana": "かいぎ",
+      "meaning": "會議",
+      "meaningKeys": [
+        "會議"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0510",
+      "display": "約束[やくそく]",
+      "kana": "やくそく",
+      "meaning": "約定",
+      "meaningKeys": [
+        "約定"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0511",
+      "display": "用事[ようじ]",
+      "kana": "ようじ",
+      "meaning": "事情",
+      "meaningKeys": [
+        "事情"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0512",
+      "display": "予定[よてい]",
+      "kana": "よてい",
+      "meaning": "預定",
+      "meaningKeys": [
+        "預定"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0513",
+      "display": "準備[じゅんび]",
+      "kana": "じゅんび",
+      "meaning": "準備",
+      "meaningKeys": [
+        "準備"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0514",
+      "display": "関係[かんけい]",
+      "kana": "かんけい",
+      "meaning": "關係",
+      "meaningKeys": [
+        "關係"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0515",
+      "display": "理由[りゆう]",
+      "kana": "りゆう",
+      "meaning": "理由",
+      "meaningKeys": [
+        "理由"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0516",
+      "display": "方法[ほうほう]",
+      "kana": "ほうほう",
+      "meaning": "方法",
+      "meaningKeys": [
+        "方法"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0517",
+      "display": "機会[きかい]",
+      "kana": "きかい",
+      "meaning": "機會",
+      "meaningKeys": [
+        "機會"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0518",
+      "display": "機械[きかい]",
+      "kana": "きかい",
+      "meaning": "機械",
+      "meaningKeys": [
+        "機械"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0519",
+      "display": "道具[どうぐ]",
+      "kana": "どうぐ",
+      "meaning": "工具",
+      "meaningKeys": [
+        "工具"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0520",
+      "display": "お金[かね]",
+      "kana": "おかね",
+      "meaning": "錢",
+      "meaningKeys": [
+        "錢"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0521",
+      "display": "値段[ねだん]",
+      "kana": "ねだん",
+      "meaning": "價格",
+      "meaningKeys": [
+        "價格"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0522",
+      "display": "買[か]い物[もの]",
+      "kana": "かいもの",
+      "meaning": "購物",
+      "meaningKeys": [
+        "購物"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0523",
+      "display": "ニュース",
+      "kana": "ニュース",
+      "meaning": "新聞報導",
+      "meaningKeys": [
+        "新聞報導"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0524",
+      "display": "天気予報[てんきよほう]",
+      "kana": "てんきよほう",
+      "meaning": "天氣預報",
+      "meaningKeys": [
+        "天氣預報"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0525",
+      "display": "連絡[れんらく]",
+      "kana": "れんらく",
+      "meaning": "聯絡",
+      "meaningKeys": [
+        "聯絡"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0526",
+      "display": "メール",
+      "kana": "メール",
+      "meaning": "電子郵件",
+      "meaningKeys": [
+        "電子郵件"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0527",
+      "display": "インターネット",
+      "kana": "インターネット",
+      "meaning": "網路",
+      "meaningKeys": [
+        "網路"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0528",
+      "display": "コンピューター",
+      "kana": "コンピューター",
+      "meaning": "電腦",
+      "meaningKeys": [
+        "電腦"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0529",
+      "display": "ページ",
+      "kana": "ページ",
+      "meaning": "頁",
+      "meaningKeys": [
+        "頁"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0530",
+      "display": "グループ",
+      "kana": "グループ",
+      "meaning": "團體",
+      "meaningKeys": [
+        "團體"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0531",
+      "display": "一人[ひとり]",
+      "kana": "ひとり",
+      "meaning": "一個人",
+      "meaningKeys": [
+        "一個人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0532",
+      "display": "二人[ふたり]",
+      "kana": "ふたり",
+      "meaning": "兩個人",
+      "meaningKeys": [
+        "兩個人"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0533",
+      "display": "自分[じぶん]",
+      "kana": "じぶん",
+      "meaning": "自己",
+      "meaningKeys": [
+        "自己"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0534",
+      "display": "行[い]く",
+      "kana": "いく",
+      "meaning": "去",
+      "meaningKeys": [
+        "去"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0535",
+      "display": "来[く]る",
+      "kana": "くる",
+      "meaning": "來",
+      "meaningKeys": [
+        "來"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0536",
+      "display": "帰[かえ]る",
+      "kana": "かえる",
+      "meaning": "回去",
+      "meaningKeys": [
+        "回去"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0537",
+      "display": "食[た]べる",
+      "kana": "たべる",
+      "meaning": "吃",
+      "meaningKeys": [
+        "吃"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0538",
+      "display": "飲[の]む",
+      "kana": "のむ",
+      "meaning": "喝",
+      "meaningKeys": [
+        "喝"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0539",
+      "display": "見[み]る",
+      "kana": "みる",
+      "meaning": "看",
+      "meaningKeys": [
+        "看"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0540",
+      "display": "聞[き]く",
+      "kana": "きく",
+      "meaning": "聽",
+      "meaningKeys": [
+        "聽"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0541",
+      "display": "話[はな]す",
+      "kana": "はなす",
+      "meaning": "說話",
+      "meaningKeys": [
+        "說話"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0542",
+      "display": "言[い]う",
+      "kana": "いう",
+      "meaning": "說",
+      "meaningKeys": [
+        "說"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0543",
+      "display": "読[よ]む",
+      "kana": "よむ",
+      "meaning": "讀",
+      "meaningKeys": [
+        "讀"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0544",
+      "display": "書[か]く",
+      "kana": "かく",
+      "meaning": "寫",
+      "meaningKeys": [
+        "寫"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0545",
+      "display": "買[か]う",
+      "kana": "かう",
+      "meaning": "買",
+      "meaningKeys": [
+        "買"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0546",
+      "display": "売[う]る",
+      "kana": "うる",
+      "meaning": "賣",
+      "meaningKeys": [
+        "賣"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0547",
+      "display": "貸[か]す",
+      "kana": "かす",
+      "meaning": "借出",
+      "meaningKeys": [
+        "借出"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0548",
+      "display": "借[か]りる",
+      "kana": "かりる",
+      "meaning": "借入",
+      "meaningKeys": [
+        "借入"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0549",
+      "display": "教[おし]える",
+      "kana": "おしえる",
+      "meaning": "教",
+      "meaningKeys": [
+        "教"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0550",
+      "display": "習[なら]う",
+      "kana": "ならう",
+      "meaning": "學習",
+      "meaningKeys": [
+        "學習"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0551",
+      "display": "覚[おぼ]える",
+      "kana": "おぼえる",
+      "meaning": "記住",
+      "meaningKeys": [
+        "記住"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0552",
+      "display": "忘[わす]れる",
+      "kana": "わすれる",
+      "meaning": "忘記",
+      "meaningKeys": [
+        "忘記"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0553",
+      "display": "分[わ]かる",
+      "kana": "わかる",
+      "meaning": "明白",
+      "meaningKeys": [
+        "明白"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0554",
+      "display": "知[し]る",
+      "kana": "しる",
+      "meaning": "知道",
+      "meaningKeys": [
+        "知道"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0555",
+      "display": "思[おも]う",
+      "kana": "おもう",
+      "meaning": "想",
+      "meaningKeys": [
+        "想"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0556",
+      "display": "考[かんが]える",
+      "kana": "かんがえる",
+      "meaning": "思考",
+      "meaningKeys": [
+        "思考"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0557",
+      "display": "住[す]む",
+      "kana": "すむ",
+      "meaning": "住",
+      "meaningKeys": [
+        "住"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0558",
+      "display": "働[はたら]く",
+      "kana": "はたらく",
+      "meaning": "工作",
+      "meaningKeys": [
+        "工作"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0559",
+      "display": "休[やす]む",
+      "kana": "やすむ",
+      "meaning": "休息",
+      "meaningKeys": [
+        "休息"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0560",
+      "display": "起[お]きる",
+      "kana": "おきる",
+      "meaning": "起床",
+      "meaningKeys": [
+        "起床"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0561",
+      "display": "寝[ね]る",
+      "kana": "ねる",
+      "meaning": "睡覺",
+      "meaningKeys": [
+        "睡覺"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0562",
+      "display": "座[すわ]る",
+      "kana": "すわる",
+      "meaning": "坐",
+      "meaningKeys": [
+        "坐"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0563",
+      "display": "立[た]つ",
+      "kana": "たつ",
+      "meaning": "站",
+      "meaningKeys": [
+        "站"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0564",
+      "display": "歩[ある]く",
+      "kana": "あるく",
+      "meaning": "走路",
+      "meaningKeys": [
+        "走路"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0565",
+      "display": "走[はし]る",
+      "kana": "はしる",
+      "meaning": "跑",
+      "meaningKeys": [
+        "跑"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0566",
+      "display": "飛[と]ぶ",
+      "kana": "とぶ",
+      "meaning": "飛",
+      "meaningKeys": [
+        "飛"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0567",
+      "display": "泳[およ]ぐ",
+      "kana": "およぐ",
+      "meaning": "游泳",
+      "meaningKeys": [
+        "游泳"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0568",
+      "display": "遊[あそ]ぶ",
+      "kana": "あそぶ",
+      "meaning": "玩",
+      "meaningKeys": [
+        "玩"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0569",
+      "display": "笑[わら]う",
+      "kana": "わらう",
+      "meaning": "笑",
+      "meaningKeys": [
+        "笑"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0570",
+      "display": "泣[な]く",
+      "kana": "なく",
+      "meaning": "哭",
+      "meaningKeys": [
+        "哭"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0571",
+      "display": "歌[うた]う",
+      "kana": "うたう",
+      "meaning": "唱歌",
+      "meaningKeys": [
+        "唱歌"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0572",
+      "display": "踊[おど]る",
+      "kana": "おどる",
+      "meaning": "跳舞",
+      "meaningKeys": [
+        "跳舞"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0573",
+      "display": "待[ま]つ",
+      "kana": "まつ",
+      "meaning": "等",
+      "meaningKeys": [
+        "等"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0574",
+      "display": "会[あ]う",
+      "kana": "あう",
+      "meaning": "見面",
+      "meaningKeys": [
+        "見面"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0575",
+      "display": "開[あ]ける",
+      "kana": "あける",
+      "meaning": "打開",
+      "meaningKeys": [
+        "打開"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0576",
+      "display": "閉[し]める",
+      "kana": "しめる",
+      "meaning": "關上",
+      "meaningKeys": [
+        "關上"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0577",
+      "display": "開[あ]く",
+      "kana": "あく",
+      "meaning": "開（自動）",
+      "meaningKeys": [
+        "開（自動）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0578",
+      "display": "閉[し]まる",
+      "kana": "しまる",
+      "meaning": "關（自動）",
+      "meaningKeys": [
+        "關（自動）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0579",
+      "display": "入[はい]る",
+      "kana": "はいる",
+      "meaning": "進入",
+      "meaningKeys": [
+        "進入"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0580",
+      "display": "出[で]る",
+      "kana": "でる",
+      "meaning": "出去",
+      "meaningKeys": [
+        "出去"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0581",
+      "display": "持[も]つ",
+      "kana": "もつ",
+      "meaning": "持有",
+      "meaningKeys": [
+        "持有"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0582",
+      "display": "取[と]る",
+      "kana": "とる",
+      "meaning": "拿取",
+      "meaningKeys": [
+        "拿取"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0583",
+      "display": "置[お]く",
+      "kana": "おく",
+      "meaning": "放置",
+      "meaningKeys": [
+        "放置"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0584",
+      "display": "使[つか]う",
+      "kana": "つかう",
+      "meaning": "使用",
+      "meaningKeys": [
+        "使用"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0585",
+      "display": "作[つく]る",
+      "kana": "つくる",
+      "meaning": "做",
+      "meaningKeys": [
+        "做"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0586",
+      "display": "洗[あら]う",
+      "kana": "あらう",
+      "meaning": "洗",
+      "meaningKeys": [
+        "洗"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0587",
+      "display": "切[き]る",
+      "kana": "きる",
+      "meaning": "切",
+      "meaningKeys": [
+        "切"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0588",
+      "display": "貼[は]る",
+      "kana": "はる",
+      "meaning": "貼",
+      "meaningKeys": [
+        "貼"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0589",
+      "display": "送[おく]る",
+      "kana": "おくる",
+      "meaning": "寄送",
+      "meaningKeys": [
+        "寄送"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0590",
+      "display": "届[とど]ける",
+      "kana": "とどける",
+      "meaning": "送達",
+      "meaningKeys": [
+        "送達"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0591",
+      "display": "受[う]ける",
+      "kana": "うける",
+      "meaning": "接受",
+      "meaningKeys": [
+        "接受"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0592",
+      "display": "渡[わた]す",
+      "kana": "わたす",
+      "meaning": "交給",
+      "meaningKeys": [
+        "交給"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0593",
+      "display": "もらう",
+      "kana": "もらう",
+      "meaning": "收到",
+      "meaningKeys": [
+        "收到"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0594",
+      "display": "あげる",
+      "kana": "あげる",
+      "meaning": "給（別人）",
+      "meaningKeys": [
+        "給（別人）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0595",
+      "display": "くれる",
+      "kana": "くれる",
+      "meaning": "給（我）",
+      "meaningKeys": [
+        "給（我）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0596",
+      "display": "返[かえ]す",
+      "kana": "かえす",
+      "meaning": "歸還",
+      "meaningKeys": [
+        "歸還"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0597",
+      "display": "払[はら]う",
+      "kana": "はらう",
+      "meaning": "支付",
+      "meaningKeys": [
+        "支付"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0598",
+      "display": "選[えら]ぶ",
+      "kana": "えらぶ",
+      "meaning": "選擇",
+      "meaningKeys": [
+        "選擇"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0599",
+      "display": "決[き]める",
+      "kana": "きめる",
+      "meaning": "決定",
+      "meaningKeys": [
+        "決定"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0600",
+      "display": "始[はじ]める",
+      "kana": "はじめる",
+      "meaning": "開始",
+      "meaningKeys": [
+        "開始"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0601",
+      "display": "始[はじ]まる",
+      "kana": "はじまる",
+      "meaning": "開始（自動）",
+      "meaningKeys": [
+        "開始"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0602",
+      "display": "終[お]わる",
+      "kana": "おわる",
+      "meaning": "結束",
+      "meaningKeys": [
+        "結束"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0603",
+      "display": "続[つづ]ける",
+      "kana": "つづける",
+      "meaning": "繼續",
+      "meaningKeys": [
+        "繼續"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0604",
+      "display": "止[や]める",
+      "kana": "やめる",
+      "meaning": "停止",
+      "meaningKeys": [
+        "停止"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0605",
+      "display": "止[と]まる",
+      "kana": "とまる",
+      "meaning": "停下",
+      "meaningKeys": [
+        "停下"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0606",
+      "display": "動[うご]く",
+      "kana": "うごく",
+      "meaning": "動",
+      "meaningKeys": [
+        "動"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0607",
+      "display": "急[いそ]ぐ",
+      "kana": "いそぐ",
+      "meaning": "趕快",
+      "meaningKeys": [
+        "趕快"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0608",
+      "display": "曲[ま]がる",
+      "kana": "まがる",
+      "meaning": "轉彎",
+      "meaningKeys": [
+        "轉彎"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0609",
+      "display": "渡[わた]る",
+      "kana": "わたる",
+      "meaning": "渡過",
+      "meaningKeys": [
+        "渡過"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0610",
+      "display": "通[とお]る",
+      "kana": "とおる",
+      "meaning": "通過",
+      "meaningKeys": [
+        "通過"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0611",
+      "display": "乗[の]る",
+      "kana": "のる",
+      "meaning": "搭乘",
+      "meaningKeys": [
+        "搭乘"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0612",
+      "display": "降[お]りる",
+      "kana": "おりる",
+      "meaning": "下車",
+      "meaningKeys": [
+        "下車"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0613",
+      "display": "着[つ]く",
+      "kana": "つく",
+      "meaning": "抵達",
+      "meaningKeys": [
+        "抵達"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0614",
+      "display": "出発[しゅっぱつ]する",
+      "kana": "しゅっぱつする",
+      "meaning": "出發",
+      "meaningKeys": [
+        "出發"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0615",
+      "display": "掃除[そうじ]する",
+      "kana": "そうじする",
+      "meaning": "打掃",
+      "meaningKeys": [
+        "打掃"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0616",
+      "display": "洗濯[せんたく]する",
+      "kana": "せんたくする",
+      "meaning": "洗衣服",
+      "meaningKeys": [
+        "洗衣服"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0617",
+      "display": "料理[りょうり]する",
+      "kana": "りょうりする",
+      "meaning": "做菜",
+      "meaningKeys": [
+        "做菜"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0618",
+      "display": "電話[でんわ]する",
+      "kana": "でんわする",
+      "meaning": "打電話",
+      "meaningKeys": [
+        "打電話"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0619",
+      "display": "説明[せつめい]する",
+      "kana": "せつめいする",
+      "meaning": "說明",
+      "meaningKeys": [
+        "說明"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0620",
+      "display": "紹介[しょうかい]する",
+      "kana": "しょうかいする",
+      "meaning": "介紹",
+      "meaningKeys": [
+        "介紹"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0621",
+      "display": "案内[あんない]する",
+      "kana": "あんないする",
+      "meaning": "導覽",
+      "meaningKeys": [
+        "導覽"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0622",
+      "display": "招待[しょうたい]する",
+      "kana": "しょうたいする",
+      "meaning": "招待",
+      "meaningKeys": [
+        "招待"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0623",
+      "display": "心配[しんぱい]する",
+      "kana": "しんぱいする",
+      "meaning": "擔心",
+      "meaningKeys": [
+        "擔心"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0624",
+      "display": "練習[れんしゅう]する",
+      "kana": "れんしゅうする",
+      "meaning": "練習",
+      "meaningKeys": [
+        "練習"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0625",
+      "display": "予約[よやく]する",
+      "kana": "よやくする",
+      "meaning": "預約",
+      "meaningKeys": [
+        "預約"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0626",
+      "display": "確認[かくにん]する",
+      "kana": "かくにんする",
+      "meaning": "確認",
+      "meaningKeys": [
+        "確認"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0627",
+      "display": "答[こた]える",
+      "kana": "こたえる",
+      "meaning": "回答",
+      "meaningKeys": [
+        "回答"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0628",
+      "display": "尋[たず]ねる",
+      "kana": "たずねる",
+      "meaning": "詢問",
+      "meaningKeys": [
+        "詢問"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0629",
+      "display": "呼[よ]ぶ",
+      "kana": "よぶ",
+      "meaning": "呼叫",
+      "meaningKeys": [
+        "呼叫"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0630",
+      "display": "叫[さけ]ぶ",
+      "kana": "さけぶ",
+      "meaning": "喊叫",
+      "meaningKeys": [
+        "喊叫"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0631",
+      "display": "鳴[な]く",
+      "kana": "なく",
+      "meaning": "叫（動物）",
+      "meaningKeys": [
+        "叫（動物）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0632",
+      "display": "生[う]まれる",
+      "kana": "うまれる",
+      "meaning": "出生",
+      "meaningKeys": [
+        "出生"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0633",
+      "display": "育[そだ]つ",
+      "kana": "そだつ",
+      "meaning": "成長",
+      "meaningKeys": [
+        "成長"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0634",
+      "display": "死[し]ぬ",
+      "kana": "しぬ",
+      "meaning": "死",
+      "meaningKeys": [
+        "死"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0635",
+      "display": "生[い]きる",
+      "kana": "いきる",
+      "meaning": "活著",
+      "meaningKeys": [
+        "活著"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0636",
+      "display": "泊[と]まる",
+      "kana": "とまる",
+      "meaning": "住宿",
+      "meaningKeys": [
+        "住宿"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0637",
+      "display": "比[くら]べる",
+      "kana": "くらべる",
+      "meaning": "比較",
+      "meaningKeys": [
+        "比較"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0638",
+      "display": "違[ちが]う",
+      "kana": "ちがう",
+      "meaning": "不同",
+      "meaningKeys": [
+        "不同"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0639",
+      "display": "合[あ]う",
+      "kana": "あう",
+      "meaning": "合適",
+      "meaningKeys": [
+        "合適"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0640",
+      "display": "似[に]る",
+      "kana": "にる",
+      "meaning": "相似",
+      "meaningKeys": [
+        "相似"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0641",
+      "display": "慣[な]れる",
+      "kana": "なれる",
+      "meaning": "習慣",
+      "meaningKeys": [
+        "習慣"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0642",
+      "display": "頑張[がんば]る",
+      "kana": "がんばる",
+      "meaning": "努力",
+      "meaningKeys": [
+        "努力"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0643",
+      "display": "助[たす]ける",
+      "kana": "たすける",
+      "meaning": "救助",
+      "meaningKeys": [
+        "救助"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0644",
+      "display": "手伝[てつだ]う",
+      "kana": "てつだう",
+      "meaning": "幫忙",
+      "meaningKeys": [
+        "幫忙"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0645",
+      "display": "教[おそ]わる",
+      "kana": "おそわる",
+      "meaning": "受教",
+      "meaningKeys": [
+        "受教"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0646",
+      "display": "頼[たの]む",
+      "kana": "たのむ",
+      "meaning": "拜託",
+      "meaningKeys": [
+        "拜託"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0647",
+      "display": "断[ことわ]る",
+      "kana": "ことわる",
+      "meaning": "拒絕",
+      "meaningKeys": [
+        "拒絕"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0648",
+      "display": "許[ゆる]す",
+      "kana": "ゆるす",
+      "meaning": "原諒",
+      "meaningKeys": [
+        "原諒"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0649",
+      "display": "謝[あやま]る",
+      "kana": "あやまる",
+      "meaning": "道歉",
+      "meaningKeys": [
+        "道歉"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0650",
+      "display": "褒[ほ]める",
+      "kana": "ほめる",
+      "meaning": "稱讚",
+      "meaningKeys": [
+        "稱讚"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0651",
+      "display": "叱[しか]る",
+      "kana": "しかる",
+      "meaning": "責罵",
+      "meaningKeys": [
+        "責罵"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0652",
+      "display": "怒[おこ]る",
+      "kana": "おこる",
+      "meaning": "生氣",
+      "meaningKeys": [
+        "生氣"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0653",
+      "display": "驚[おどろ]く",
+      "kana": "おどろく",
+      "meaning": "驚訝",
+      "meaningKeys": [
+        "驚訝"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0654",
+      "display": "喜[よろこ]ぶ",
+      "kana": "よろこぶ",
+      "meaning": "高興",
+      "meaningKeys": [
+        "高興"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0655",
+      "display": "悲[かな]しむ",
+      "kana": "かなしむ",
+      "meaning": "悲傷",
+      "meaningKeys": [
+        "悲傷"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0656",
+      "display": "困[こま]る",
+      "kana": "こまる",
+      "meaning": "困擾",
+      "meaningKeys": [
+        "困擾"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0657",
+      "display": "疲[つか]れる",
+      "kana": "つかれる",
+      "meaning": "疲累",
+      "meaningKeys": [
+        "疲累"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0658",
+      "display": "見[み]せる",
+      "kana": "みせる",
+      "meaning": "展示",
+      "meaningKeys": [
+        "展示"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0659",
+      "display": "聞[き]こえる",
+      "kana": "きこえる",
+      "meaning": "聽得見",
+      "meaningKeys": [
+        "聽得見"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0660",
+      "display": "見[み]える",
+      "kana": "みえる",
+      "meaning": "看得見",
+      "meaningKeys": [
+        "看得見"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0661",
+      "display": "できる",
+      "kana": "できる",
+      "meaning": "會（能力）",
+      "meaningKeys": [
+        "會（能力）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0662",
+      "display": "ある",
+      "kana": "ある",
+      "meaning": "有（事物）",
+      "meaningKeys": [
+        "有（事物）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0663",
+      "display": "いる",
+      "kana": "いる",
+      "meaning": "有（人動物）",
+      "meaningKeys": [
+        "有（人動物）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0664",
+      "display": "なる",
+      "kana": "なる",
+      "meaning": "變成",
+      "meaningKeys": [
+        "變成"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0665",
+      "display": "する",
+      "kana": "する",
+      "meaning": "做（動作）",
+      "meaningKeys": [
+        "做（動作）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0666",
+      "display": "降[ふ]る",
+      "kana": "ふる",
+      "meaning": "下（雨雪）",
+      "meaningKeys": [
+        "下（雨雪）"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0667",
+      "display": "晴[は]れる",
+      "kana": "はれる",
+      "meaning": "放晴",
+      "meaningKeys": [
+        "放晴"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0668",
+      "display": "曇[くも]る",
+      "kana": "くもる",
+      "meaning": "變陰",
+      "meaningKeys": [
+        "變陰"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0669",
+      "display": "吹[ふ]く",
+      "kana": "ふく",
+      "meaning": "吹",
+      "meaningKeys": [
+        "吹"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0670",
+      "display": "光[ひか]る",
+      "kana": "ひかる",
+      "meaning": "發光",
+      "meaningKeys": [
+        "發光"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0671",
+      "display": "咲[さ]く",
+      "kana": "さく",
+      "meaning": "開花",
+      "meaningKeys": [
+        "開花"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0672",
+      "display": "鳴[な]る",
+      "kana": "なる",
+      "meaning": "響",
+      "meaningKeys": [
+        "響"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0673",
+      "display": "壊[こわ]れる",
+      "kana": "こわれる",
+      "meaning": "壞掉",
+      "meaningKeys": [
+        "壞掉"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0674",
+      "display": "汚[よご]れる",
+      "kana": "よごれる",
+      "meaning": "變髒",
+      "meaningKeys": [
+        "變髒"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0675",
+      "display": "入[い]れる",
+      "kana": "いれる",
+      "meaning": "放入",
+      "meaningKeys": [
+        "放入"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0676",
+      "display": "出[だ]す",
+      "kana": "だす",
+      "meaning": "拿出",
+      "meaningKeys": [
+        "拿出"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0677",
+      "display": "並[なら]ぶ",
+      "kana": "ならぶ",
+      "meaning": "排隊",
+      "meaningKeys": [
+        "排隊"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0678",
+      "display": "並[なら]べる",
+      "kana": "ならべる",
+      "meaning": "排列",
+      "meaningKeys": [
+        "排列"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0679",
+      "display": "拾[ひろ]う",
+      "kana": "ひろう",
+      "meaning": "撿",
+      "meaningKeys": [
+        "撿"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0680",
+      "display": "捨[す]てる",
+      "kana": "すてる",
+      "meaning": "丟棄",
+      "meaningKeys": [
+        "丟棄"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0681",
+      "display": "落[お]とす",
+      "kana": "おとす",
+      "meaning": "弄掉",
+      "meaningKeys": [
+        "弄掉"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0682",
+      "display": "落[お]ちる",
+      "kana": "おちる",
+      "meaning": "掉落",
+      "meaningKeys": [
+        "掉落"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0683",
+      "display": "転[ころ]ぶ",
+      "kana": "ころぶ",
+      "meaning": "跌倒",
+      "meaningKeys": [
+        "跌倒"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0684",
+      "display": "治[なお]る",
+      "kana": "なおる",
+      "meaning": "痊癒",
+      "meaningKeys": [
+        "痊癒"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0685",
+      "display": "太[ふと]る",
+      "kana": "ふとる",
+      "meaning": "變胖",
+      "meaningKeys": [
+        "變胖"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0686",
+      "display": "痩[や]せる",
+      "kana": "やせる",
+      "meaning": "變瘦",
+      "meaningKeys": [
+        "變瘦"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0687",
+      "display": "出[で]かける",
+      "kana": "でかける",
+      "meaning": "外出",
+      "meaningKeys": [
+        "外出"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0688",
+      "display": "引[ひ]っ越[こ]す",
+      "kana": "ひっこす",
+      "meaning": "搬家",
+      "meaningKeys": [
+        "搬家"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0689",
+      "display": "思[おも]い出[だ]す",
+      "kana": "おもいだす",
+      "meaning": "想起",
+      "meaningKeys": [
+        "想起"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0690",
+      "display": "調[しら]べる",
+      "kana": "しらべる",
+      "meaning": "調查",
+      "meaningKeys": [
+        "調查"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0691",
+      "display": "集[あつ]める",
+      "kana": "あつめる",
+      "meaning": "收集",
+      "meaningKeys": [
+        "收集"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0692",
+      "display": "集[あつ]まる",
+      "kana": "あつまる",
+      "meaning": "聚集",
+      "meaningKeys": [
+        "聚集"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0693",
+      "display": "変[か]わる",
+      "kana": "かわる",
+      "meaning": "改變",
+      "meaningKeys": [
+        "改變"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0694",
+      "display": "変[か]える",
+      "kana": "かえる",
+      "meaning": "更改",
+      "meaningKeys": [
+        "更改"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0695",
+      "display": "増[ふ]える",
+      "kana": "ふえる",
+      "meaning": "增加",
+      "meaningKeys": [
+        "增加"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0696",
+      "display": "減[へ]る",
+      "kana": "へる",
+      "meaning": "減少",
+      "meaningKeys": [
+        "減少"
+      ],
+      "pos": "動詞"
+    },
+    {
+      "id": "w0697",
+      "display": "大[おお]きい",
+      "kana": "おおきい",
+      "meaning": "大的",
+      "meaningKeys": [
+        "大的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0698",
+      "display": "小[ちい]さい",
+      "kana": "ちいさい",
+      "meaning": "小的",
+      "meaningKeys": [
+        "小的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0699",
+      "display": "高[たか]い",
+      "kana": "たかい",
+      "meaning": "高的",
+      "meaningKeys": [
+        "高的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0700",
+      "display": "低[ひく]い",
+      "kana": "ひくい",
+      "meaning": "低的",
+      "meaningKeys": [
+        "低的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0701",
+      "display": "安[やす]い",
+      "kana": "やすい",
+      "meaning": "便宜的",
+      "meaningKeys": [
+        "便宜的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0702",
+      "display": "長[なが]い",
+      "kana": "ながい",
+      "meaning": "長的",
+      "meaningKeys": [
+        "長的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0703",
+      "display": "短[みじか]い",
+      "kana": "みじかい",
+      "meaning": "短的",
+      "meaningKeys": [
+        "短的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0704",
+      "display": "新[あたら]しい",
+      "kana": "あたらしい",
+      "meaning": "新的",
+      "meaningKeys": [
+        "新的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0705",
+      "display": "古[ふる]い",
+      "kana": "ふるい",
+      "meaning": "舊的",
+      "meaningKeys": [
+        "舊的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0706",
+      "display": "若[わか]い",
+      "kana": "わかい",
+      "meaning": "年輕的",
+      "meaningKeys": [
+        "年輕的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0707",
+      "display": "暑[あつ]い",
+      "kana": "あつい",
+      "meaning": "熱的（天氣）",
+      "meaningKeys": [
+        "熱的（天氣）"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0708",
+      "display": "熱[あつ]い",
+      "kana": "あつい",
+      "meaning": "燙的",
+      "meaningKeys": [
+        "燙的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0709",
+      "display": "寒[さむ]い",
+      "kana": "さむい",
+      "meaning": "冷的",
+      "meaningKeys": [
+        "冷的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0710",
+      "display": "冷[つめ]たい",
+      "kana": "つめたい",
+      "meaning": "冰冷的",
+      "meaningKeys": [
+        "冰冷的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0711",
+      "display": "暖[あたた]かい",
+      "kana": "あたたかい",
+      "meaning": "溫暖的",
+      "meaningKeys": [
+        "溫暖的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0712",
+      "display": "涼[すず]しい",
+      "kana": "すずしい",
+      "meaning": "涼爽的",
+      "meaningKeys": [
+        "涼爽的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0713",
+      "display": "多[おお]い",
+      "kana": "おおい",
+      "meaning": "多的",
+      "meaningKeys": [
+        "多的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0714",
+      "display": "少[すく]ない",
+      "kana": "すくない",
+      "meaning": "少的",
+      "meaningKeys": [
+        "少的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0715",
+      "display": "早[はや]い",
+      "kana": "はやい",
+      "meaning": "早的",
+      "meaningKeys": [
+        "早的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0716",
+      "display": "速[はや]い",
+      "kana": "はやい",
+      "meaning": "快的",
+      "meaningKeys": [
+        "快的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0717",
+      "display": "遅[おそ]い",
+      "kana": "おそい",
+      "meaning": "慢的",
+      "meaningKeys": [
+        "慢的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0718",
+      "display": "近[ちか]い",
+      "kana": "ちかい",
+      "meaning": "近的",
+      "meaningKeys": [
+        "近的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0719",
+      "display": "遠[とお]い",
+      "kana": "とおい",
+      "meaning": "遠的",
+      "meaningKeys": [
+        "遠的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0720",
+      "display": "明[あか]るい",
+      "kana": "あかるい",
+      "meaning": "明亮的",
+      "meaningKeys": [
+        "明亮的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0721",
+      "display": "暗[くら]い",
+      "kana": "くらい",
+      "meaning": "暗的",
+      "meaningKeys": [
+        "暗的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0722",
+      "display": "強[つよ]い",
+      "kana": "つよい",
+      "meaning": "強的",
+      "meaningKeys": [
+        "強的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0723",
+      "display": "弱[よわ]い",
+      "kana": "よわい",
+      "meaning": "弱的",
+      "meaningKeys": [
+        "弱的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0724",
+      "display": "重[おも]い",
+      "kana": "おもい",
+      "meaning": "重的",
+      "meaningKeys": [
+        "重的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0725",
+      "display": "軽[かる]い",
+      "kana": "かるい",
+      "meaning": "輕的",
+      "meaningKeys": [
+        "輕的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0726",
+      "display": "広[ひろ]い",
+      "kana": "ひろい",
+      "meaning": "寬敞的",
+      "meaningKeys": [
+        "寬敞的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0727",
+      "display": "狭[せま]い",
+      "kana": "せまい",
+      "meaning": "窄的",
+      "meaningKeys": [
+        "窄的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0728",
+      "display": "太[ふと]い",
+      "kana": "ふとい",
+      "meaning": "粗的",
+      "meaningKeys": [
+        "粗的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0729",
+      "display": "細[ほそ]い",
+      "kana": "ほそい",
+      "meaning": "細的",
+      "meaningKeys": [
+        "細的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0730",
+      "display": "丸[まる]い",
+      "kana": "まるい",
+      "meaning": "圓的",
+      "meaningKeys": [
+        "圓的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0731",
+      "display": "細[こま]かい",
+      "kana": "こまかい",
+      "meaning": "細小的",
+      "meaningKeys": [
+        "細小的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0732",
+      "display": "正[ただ]しい",
+      "kana": "ただしい",
+      "meaning": "正確的",
+      "meaningKeys": [
+        "正確的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0733",
+      "display": "可愛[かわい]い",
+      "kana": "かわいい",
+      "meaning": "可愛的",
+      "meaningKeys": [
+        "可愛的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0734",
+      "display": "美[うつく]しい",
+      "kana": "うつくしい",
+      "meaning": "美麗的",
+      "meaningKeys": [
+        "美麗的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0735",
+      "display": "楽[たの]しい",
+      "kana": "たのしい",
+      "meaning": "快樂的",
+      "meaningKeys": [
+        "快樂的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0736",
+      "display": "嬉[うれ]しい",
+      "kana": "うれしい",
+      "meaning": "開心的",
+      "meaningKeys": [
+        "開心的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0737",
+      "display": "悲[かな]しい",
+      "kana": "かなしい",
+      "meaning": "悲傷的",
+      "meaningKeys": [
+        "悲傷的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0738",
+      "display": "寂[さび]しい",
+      "kana": "さびしい",
+      "meaning": "寂寞的",
+      "meaningKeys": [
+        "寂寞的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0739",
+      "display": "怖[こわ]い",
+      "kana": "こわい",
+      "meaning": "可怕的",
+      "meaningKeys": [
+        "可怕的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0740",
+      "display": "痛[いた]い",
+      "kana": "いたい",
+      "meaning": "痛的",
+      "meaningKeys": [
+        "痛的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0741",
+      "display": "苦[にが]い",
+      "kana": "にがい",
+      "meaning": "苦的",
+      "meaningKeys": [
+        "苦的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0742",
+      "display": "甘[あま]い",
+      "kana": "あまい",
+      "meaning": "甜的",
+      "meaningKeys": [
+        "甜的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0743",
+      "display": "辛[から]い",
+      "kana": "からい",
+      "meaning": "辣的",
+      "meaningKeys": [
+        "辣的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0744",
+      "display": "酸[す]っぱい",
+      "kana": "すっぱい",
+      "meaning": "酸的",
+      "meaningKeys": [
+        "酸的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0745",
+      "display": "おいしい",
+      "kana": "おいしい",
+      "meaning": "好吃的",
+      "meaningKeys": [
+        "好吃的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0746",
+      "display": "まずい",
+      "kana": "まずい",
+      "meaning": "難吃的",
+      "meaningKeys": [
+        "難吃的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0747",
+      "display": "忙[いそが]しい",
+      "kana": "いそがしい",
+      "meaning": "忙的",
+      "meaningKeys": [
+        "忙的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0748",
+      "display": "面白[おもしろ]い",
+      "kana": "おもしろい",
+      "meaning": "有趣的",
+      "meaningKeys": [
+        "有趣的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0749",
+      "display": "つまらない",
+      "kana": "つまらない",
+      "meaning": "無聊的",
+      "meaningKeys": [
+        "無聊的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0750",
+      "display": "優[やさ]しい",
+      "kana": "やさしい",
+      "meaning": "溫柔的",
+      "meaningKeys": [
+        "溫柔的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0751",
+      "display": "易[やさ]しい",
+      "kana": "やさしい",
+      "meaning": "容易的",
+      "meaningKeys": [
+        "容易的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0752",
+      "display": "難[むずか]しい",
+      "kana": "むずかしい",
+      "meaning": "難的",
+      "meaningKeys": [
+        "難的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0753",
+      "display": "汚[きたな]い",
+      "kana": "きたない",
+      "meaning": "髒的",
+      "meaningKeys": [
+        "髒的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0754",
+      "display": "白[しろ]い",
+      "kana": "しろい",
+      "meaning": "白色的",
+      "meaningKeys": [
+        "白色的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0755",
+      "display": "黒[くろ]い",
+      "kana": "くろい",
+      "meaning": "黑色的",
+      "meaningKeys": [
+        "黑色的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0756",
+      "display": "赤[あか]い",
+      "kana": "あかい",
+      "meaning": "紅色的",
+      "meaningKeys": [
+        "紅色的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0757",
+      "display": "青[あお]い",
+      "kana": "あおい",
+      "meaning": "藍色的",
+      "meaningKeys": [
+        "藍色的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0758",
+      "display": "黄色[きいろ]い",
+      "kana": "きいろい",
+      "meaning": "黃色的",
+      "meaningKeys": [
+        "黃色的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0759",
+      "display": "欲[ほ]しい",
+      "kana": "ほしい",
+      "meaning": "想要的",
+      "meaningKeys": [
+        "想要的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0760",
+      "display": "危[あぶ]ない",
+      "kana": "あぶない",
+      "meaning": "危險的",
+      "meaningKeys": [
+        "危險的"
+      ],
+      "pos": "い形容詞"
+    },
+    {
+      "id": "w0761",
+      "display": "静[しず]か",
+      "kana": "しずか",
+      "meaning": "安靜的",
+      "meaningKeys": [
+        "安靜的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0762",
+      "display": "賑[にぎ]やか",
+      "kana": "にぎやか",
+      "meaning": "熱鬧的",
+      "meaningKeys": [
+        "熱鬧的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0763",
+      "display": "有名[ゆうめい]",
+      "kana": "ゆうめい",
+      "meaning": "有名的",
+      "meaningKeys": [
+        "有名的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0764",
+      "display": "元気[げんき]",
+      "kana": "げんき",
+      "meaning": "有精神的",
+      "meaningKeys": [
+        "有精神的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0765",
+      "display": "大切[たいせつ]",
+      "kana": "たいせつ",
+      "meaning": "重要的",
+      "meaningKeys": [
+        "重要的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0766",
+      "display": "大事[だいじ]",
+      "kana": "だいじ",
+      "meaning": "重要（口語）",
+      "meaningKeys": [
+        "重要的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0767",
+      "display": "便利[べんり]",
+      "kana": "べんり",
+      "meaning": "方便的",
+      "meaningKeys": [
+        "方便的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0768",
+      "display": "不便[ふべん]",
+      "kana": "ふべん",
+      "meaning": "不方便的",
+      "meaningKeys": [
+        "不方便的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0769",
+      "display": "簡単[かんたん]",
+      "kana": "かんたん",
+      "meaning": "簡單的",
+      "meaningKeys": [
+        "簡單的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0770",
+      "display": "上手[じょうず]",
+      "kana": "じょうず",
+      "meaning": "擅長的",
+      "meaningKeys": [
+        "擅長的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0771",
+      "display": "下手[へた]",
+      "kana": "へた",
+      "meaning": "不擅長的",
+      "meaningKeys": [
+        "不擅長的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0772",
+      "display": "好[す]き",
+      "kana": "すき",
+      "meaning": "喜歡的",
+      "meaningKeys": [
+        "喜歡的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0773",
+      "display": "嫌[きら]い",
+      "kana": "きらい",
+      "meaning": "討厭的",
+      "meaningKeys": [
+        "討厭的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0774",
+      "display": "大丈夫[だいじょうぶ]",
+      "kana": "だいじょうぶ",
+      "meaning": "沒問題",
+      "meaningKeys": [
+        "沒問題"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0775",
+      "display": "大変[たいへん]",
+      "kana": "たいへん",
+      "meaning": "辛苦的",
+      "meaningKeys": [
+        "辛苦的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0776",
+      "display": "立派[りっぱ]",
+      "kana": "りっぱ",
+      "meaning": "傑出的",
+      "meaningKeys": [
+        "傑出的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0777",
+      "display": "親切[しんせつ]",
+      "kana": "しんせつ",
+      "meaning": "親切的",
+      "meaningKeys": [
+        "親切的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0778",
+      "display": "丁寧[ていねい]",
+      "kana": "ていねい",
+      "meaning": "有禮貌的",
+      "meaningKeys": [
+        "有禮貌的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0779",
+      "display": "失礼[しつれい]",
+      "kana": "しつれい",
+      "meaning": "失禮的",
+      "meaningKeys": [
+        "失禮的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0780",
+      "display": "残念[ざんねん]",
+      "kana": "ざんねん",
+      "meaning": "可惜的",
+      "meaningKeys": [
+        "可惜的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0781",
+      "display": "必要[ひつよう]",
+      "kana": "ひつよう",
+      "meaning": "必要的",
+      "meaningKeys": [
+        "必要的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0782",
+      "display": "安全[あんぜん]",
+      "kana": "あんぜん",
+      "meaning": "安全的",
+      "meaningKeys": [
+        "安全的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0783",
+      "display": "同[おな]じ",
+      "kana": "おなじ",
+      "meaning": "相同的",
+      "meaningKeys": [
+        "相同的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0784",
+      "display": "無理[むり]",
+      "kana": "むり",
+      "meaning": "不可能的",
+      "meaningKeys": [
+        "不可能的"
+      ],
+      "pos": "な形容詞"
+    },
+    {
+      "id": "w0785",
+      "display": "たくさん",
+      "kana": "たくさん",
+      "meaning": "很多",
+      "meaningKeys": [
+        "很多"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0786",
+      "display": "少[すこ]し",
+      "kana": "すこし",
+      "meaning": "一點點",
+      "meaningKeys": [
+        "一點點"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0787",
+      "display": "ちょっと",
+      "kana": "ちょっと",
+      "meaning": "稍微",
+      "meaningKeys": [
+        "稍微"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0788",
+      "display": "とても",
+      "kana": "とても",
+      "meaning": "非常",
+      "meaningKeys": [
+        "非常"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0789",
+      "display": "あまり",
+      "kana": "あまり",
+      "meaning": "不太（接否定）",
+      "meaningKeys": [
+        "不太"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0790",
+      "display": "全然[ぜんぜん]",
+      "kana": "ぜんぜん",
+      "meaning": "完全不",
+      "meaningKeys": [
+        "完全不"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0791",
+      "display": "もっと",
+      "kana": "もっと",
+      "meaning": "更加",
+      "meaningKeys": [
+        "更加"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0792",
+      "display": "いつも",
+      "kana": "いつも",
+      "meaning": "總是",
+      "meaningKeys": [
+        "總是"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0793",
+      "display": "よく",
+      "kana": "よく",
+      "meaning": "經常",
+      "meaningKeys": [
+        "經常"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0794",
+      "display": "時々[ときどき]",
+      "kana": "ときどき",
+      "meaning": "有時",
+      "meaningKeys": [
+        "有時"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0795",
+      "display": "たまに",
+      "kana": "たまに",
+      "meaning": "偶爾",
+      "meaningKeys": [
+        "偶爾"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0796",
+      "display": "また",
+      "kana": "また",
+      "meaning": "再",
+      "meaningKeys": [
+        "再"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0797",
+      "display": "もう",
+      "kana": "もう",
+      "meaning": "已經",
+      "meaningKeys": [
+        "已經"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0798",
+      "display": "まだ",
+      "kana": "まだ",
+      "meaning": "還沒",
+      "meaningKeys": [
+        "還沒"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0799",
+      "display": "すぐ",
+      "kana": "すぐ",
+      "meaning": "馬上",
+      "meaningKeys": [
+        "馬上"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0800",
+      "display": "ゆっくり",
+      "kana": "ゆっくり",
+      "meaning": "慢慢地",
+      "meaningKeys": [
+        "慢慢地"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0801",
+      "display": "はっきり",
+      "kana": "はっきり",
+      "meaning": "清楚地",
+      "meaningKeys": [
+        "清楚地"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0802",
+      "display": "しっかり",
+      "kana": "しっかり",
+      "meaning": "好好地",
+      "meaningKeys": [
+        "好好地"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0803",
+      "display": "きっと",
+      "kana": "きっと",
+      "meaning": "一定",
+      "meaningKeys": [
+        "一定"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0804",
+      "display": "たぶん",
+      "kana": "たぶん",
+      "meaning": "大概",
+      "meaningKeys": [
+        "大概"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0805",
+      "display": "ぜひ",
+      "kana": "ぜひ",
+      "meaning": "務必",
+      "meaningKeys": [
+        "務必"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0806",
+      "display": "それぞれ",
+      "kana": "それぞれ",
+      "meaning": "各自",
+      "meaningKeys": [
+        "各自"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0807",
+      "display": "全部[ぜんぶ]",
+      "kana": "ぜんぶ",
+      "meaning": "全部",
+      "meaningKeys": [
+        "全部"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0808",
+      "display": "たいてい",
+      "kana": "たいてい",
+      "meaning": "大多",
+      "meaningKeys": [
+        "大多"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0809",
+      "display": "ほとんど",
+      "kana": "ほとんど",
+      "meaning": "幾乎",
+      "meaningKeys": [
+        "幾乎"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0810",
+      "display": "必[かなら]ず",
+      "kana": "かならず",
+      "meaning": "必定",
+      "meaningKeys": [
+        "必定"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0811",
+      "display": "絶対[ぜったい]",
+      "kana": "ぜったい",
+      "meaning": "絕對",
+      "meaningKeys": [
+        "絕對"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0812",
+      "display": "本当[ほんとう]に",
+      "kana": "ほんとうに",
+      "meaning": "真的",
+      "meaningKeys": [
+        "真的"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0813",
+      "display": "一番[いちばん]",
+      "kana": "いちばん",
+      "meaning": "最",
+      "meaningKeys": [
+        "最"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0814",
+      "display": "初[はじ]めて",
+      "kana": "はじめて",
+      "meaning": "第一次",
+      "meaningKeys": [
+        "第一次"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0815",
+      "display": "一緒[いっしょ]に",
+      "kana": "いっしょに",
+      "meaning": "一起",
+      "meaningKeys": [
+        "一起"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0816",
+      "display": "先[さき]に",
+      "kana": "さきに",
+      "meaning": "先",
+      "meaningKeys": [
+        "先"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0817",
+      "display": "後[あと]で",
+      "kana": "あとで",
+      "meaning": "之後",
+      "meaningKeys": [
+        "之後"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0818",
+      "display": "だんだん",
+      "kana": "だんだん",
+      "meaning": "漸漸",
+      "meaningKeys": [
+        "漸漸"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0819",
+      "display": "そろそろ",
+      "kana": "そろそろ",
+      "meaning": "差不多該",
+      "meaningKeys": [
+        "差不多該"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0820",
+      "display": "いろいろ",
+      "kana": "いろいろ",
+      "meaning": "各式各樣",
+      "meaningKeys": [
+        "各式各樣"
+      ],
+      "pos": "副詞"
+    },
+    {
+      "id": "w0821",
+      "display": "そして",
+      "kana": "そして",
+      "meaning": "然後",
+      "meaningKeys": [
+        "然後"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0822",
+      "display": "それから",
+      "kana": "それから",
+      "meaning": "接著",
+      "meaningKeys": [
+        "接著"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0823",
+      "display": "でも",
+      "kana": "でも",
+      "meaning": "但是",
+      "meaningKeys": [
+        "但是"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0824",
+      "display": "しかし",
+      "kana": "しかし",
+      "meaning": "然而",
+      "meaningKeys": [
+        "然而"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0825",
+      "display": "だから",
+      "kana": "だから",
+      "meaning": "所以",
+      "meaningKeys": [
+        "所以"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0826",
+      "display": "ですから",
+      "kana": "ですから",
+      "meaning": "因此（禮貌）",
+      "meaningKeys": [
+        "因此"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0827",
+      "display": "または",
+      "kana": "または",
+      "meaning": "或者",
+      "meaningKeys": [
+        "或者"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0828",
+      "display": "じゃあ",
+      "kana": "じゃあ",
+      "meaning": "那麼",
+      "meaningKeys": [
+        "那麼"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0829",
+      "display": "それでは",
+      "kana": "それでは",
+      "meaning": "那麼（正式）",
+      "meaningKeys": [
+        "那麼"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0830",
+      "display": "つまり",
+      "kana": "つまり",
+      "meaning": "也就是說",
+      "meaningKeys": [
+        "也就是說"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0831",
+      "display": "例[たと]えば",
+      "kana": "たとえば",
+      "meaning": "例如",
+      "meaningKeys": [
+        "例如"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0832",
+      "display": "それに",
+      "kana": "それに",
+      "meaning": "而且",
+      "meaningKeys": [
+        "而且"
+      ],
+      "pos": "接續詞"
+    },
+    {
+      "id": "w0833",
+      "display": "一[ひと]つ",
+      "kana": "ひとつ",
+      "meaning": "一個",
+      "meaningKeys": [
+        "一個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0834",
+      "display": "二[ふた]つ",
+      "kana": "ふたつ",
+      "meaning": "兩個",
+      "meaningKeys": [
+        "兩個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0835",
+      "display": "三[みっ]つ",
+      "kana": "みっつ",
+      "meaning": "三個",
+      "meaningKeys": [
+        "三個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0836",
+      "display": "四[よっ]つ",
+      "kana": "よっつ",
+      "meaning": "四個",
+      "meaningKeys": [
+        "四個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0837",
+      "display": "五[いつ]つ",
+      "kana": "いつつ",
+      "meaning": "五個",
+      "meaningKeys": [
+        "五個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0838",
+      "display": "六[むっ]つ",
+      "kana": "むっつ",
+      "meaning": "六個",
+      "meaningKeys": [
+        "六個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0839",
+      "display": "七[なな]つ",
+      "kana": "ななつ",
+      "meaning": "七個",
+      "meaningKeys": [
+        "七個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0840",
+      "display": "八[やっ]つ",
+      "kana": "やっつ",
+      "meaning": "八個",
+      "meaningKeys": [
+        "八個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0841",
+      "display": "九[ここの]つ",
+      "kana": "ここのつ",
+      "meaning": "九個",
+      "meaningKeys": [
+        "九個"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0842",
+      "display": "十[じゅう]",
+      "kana": "じゅう",
+      "meaning": "十",
+      "meaningKeys": [
+        "十"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0843",
+      "display": "百[ひゃく]",
+      "kana": "ひゃく",
+      "meaning": "百",
+      "meaningKeys": [
+        "百"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0844",
+      "display": "千[せん]",
+      "kana": "せん",
+      "meaning": "千",
+      "meaningKeys": [
+        "千"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0845",
+      "display": "万[まん]",
+      "kana": "まん",
+      "meaning": "萬",
+      "meaningKeys": [
+        "萬"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0846",
+      "display": "円[えん]",
+      "kana": "えん",
+      "meaning": "日圓",
+      "meaningKeys": [
+        "日圓"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0847",
+      "display": "歳[さい]",
+      "kana": "さい",
+      "meaning": "歲",
+      "meaningKeys": [
+        "歲"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0848",
+      "display": "回[かい]",
+      "kana": "かい",
+      "meaning": "次",
+      "meaningKeys": [
+        "次"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0849",
+      "display": "度[ど]",
+      "kana": "ど",
+      "meaning": "度",
+      "meaningKeys": [
+        "度"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0850",
+      "display": "枚[まい]",
+      "kana": "まい",
+      "meaning": "張（扁平物）",
+      "meaningKeys": [
+        "張"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0851",
+      "display": "台[だい]",
+      "kana": "だい",
+      "meaning": "台（機器）",
+      "meaningKeys": [
+        "台"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0852",
+      "display": "匹[ひき]",
+      "kana": "ひき",
+      "meaning": "隻（動物）",
+      "meaningKeys": [
+        "隻"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0853",
+      "display": "杯[はい]",
+      "kana": "はい",
+      "meaning": "杯",
+      "meaningKeys": [
+        "杯"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0854",
+      "display": "軒[けん]",
+      "kana": "けん",
+      "meaning": "間（房屋）",
+      "meaningKeys": [
+        "間"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0855",
+      "display": "階[かい]",
+      "kana": "かい",
+      "meaning": "樓",
+      "meaningKeys": [
+        "樓"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0856",
+      "display": "秒[びょう]",
+      "kana": "びょう",
+      "meaning": "秒",
+      "meaningKeys": [
+        "秒"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0857",
+      "display": "週間[しゅうかん]",
+      "kana": "しゅうかん",
+      "meaning": "週（期間）",
+      "meaningKeys": [
+        "週（期間）"
+      ],
+      "pos": "數量詞"
+    },
+    {
+      "id": "w0858",
+      "display": "以上[いじょう]",
+      "kana": "いじょう",
+      "meaning": "以上",
+      "meaningKeys": [
+        "以上"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0859",
+      "display": "以下[いか]",
+      "kana": "いか",
+      "meaning": "以下",
+      "meaningKeys": [
+        "以下"
+      ],
+      "pos": "名詞"
+    },
+    {
+      "id": "w0860",
+      "display": "他[ほか]",
+      "kana": "ほか",
+      "meaning": "其他",
+      "meaningKeys": [
+        "其他"
+      ],
+      "pos": "名詞"
+    }
+  ]
+}
