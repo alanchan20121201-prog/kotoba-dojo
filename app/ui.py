@@ -103,10 +103,11 @@ class App:
 
     def _paint_levels(self) -> None:
         for level_id, button in self.level_buttons.items():
-            if level_id == self.level["id"]:
-                button.configure(bg=INK, fg="white", activebackground=INK, activeforeground="white")
-            else:
-                button.configure(bg=CARD, fg=MUTED, activebackground=LINE, activeforeground=INK)
+            active = level_id == self.level["id"]
+            button.configure(
+                fg=INK if active else MUTED,
+                font=(zh_family(), 11, "bold" if active else "normal"),
+            )
 
     # ---------- 介面 ----------
 
@@ -623,79 +624,89 @@ class App:
     def _build_home(self) -> None:
         self.home = tk.Frame(self.root, bg=BG)
         box = tk.Frame(self.home, bg=BG)
-        box.place(relx=0.5, rely=0.5, anchor="center", relwidth=0.76)
+        box.place(relx=0.5, rely=0.5, anchor="center", relwidth=0.78)
 
-        tk.Label(box, text="ことば道場", font=(zh_family(), 32, "bold"), bg=BG, fg=INK).pack(anchor="w")
-        self.home_sub = tk.Label(
-            box, text="", font=(zh_family(), 11), bg=BG, fg=MUTED,
-        )
-        self.home_sub.pack(anchor="w", pady=(8, 0))
+        top = tk.Frame(box, bg=BG)
+        top.pack(fill="x")
+        tk.Label(
+            top, text="ことば道場", font=(zh_family(), 30, "bold"), bg=BG, fg=INK
+        ).pack(side="left")
 
-        level_row = tk.Frame(box, bg=BG)
-        level_row.pack(anchor="w", pady=(16, 0))
         self.level_buttons = {}
-        for level in self.levels:
+        for level in reversed(self.levels):
             button = tk.Button(
-                level_row, text=level["name"], font=(zh_family(), 10),
-                bg=CARD, fg=MUTED, activebackground=LINE, activeforeground=INK,
-                relief="flat", bd=0, padx=14, pady=5, cursor="hand2", takefocus=0,
-                highlightthickness=1, highlightbackground=LINE, highlightcolor=LINE,
+                top, text=level["name"], font=(zh_family(), 11),
+                bg=BG, fg=MUTED, activebackground=BG, activeforeground=INK,
+                relief="flat", bd=0, padx=10, pady=4, cursor="hand2", takefocus=0,
+                highlightthickness=0,
                 command=lambda lid=level["id"]: self.switch_level(lid),
             )
-            button.pack(side="left", padx=(0, 6))
+            button.pack(side="right", padx=(2, 0))
             self.level_buttons[level["id"]] = button
-        tk.Button(
-            level_row, text="單字簿", font=(zh_family(), 10),
-            bg=BG, fg=MUTED, activebackground=BG, activeforeground=INK,
-            relief="flat", bd=0, padx=10, pady=5, cursor="hand2", takefocus=0,
-            command=self.show_wordbook,
-        ).pack(side="right", padx=(18, 0))
         self._paint_levels()
 
-        cards = tk.Frame(box, bg=BG)
-        cards.pack(fill="x", pady=(24, 0))
-        specs = (("今日答題", "home_today"), ("連續天數", "home_streak"), ("待複習", "home_due"), ("錯題", "home_wrong"))
-        for i, (label, attr) in enumerate(specs):
-            cards.columnconfigure(i, weight=1, uniform="stats")
-            cell = tk.Frame(cards, bg=CARD, highlightbackground=LINE, highlightthickness=1)
-            cell.grid(row=0, column=i, sticky="nsew", padx=(0 if i == 0 else 10, 0))
-            value = tk.Label(cell, text="—", font=(zh_family(), 26, "bold"), bg=CARD, fg=INK)
-            value.pack(anchor="w", padx=18, pady=(16, 0))
-            tk.Label(cell, text=label, font=(zh_family(), 10), bg=CARD, fg=MUTED).pack(
-                anchor="w", padx=18, pady=(0, 16)
-            )
-            setattr(self, attr, value)
+        self.home_sub = tk.Label(box, text="", font=(zh_family(), 11), bg=BG, fg=MUTED)
+        self.home_sub.pack(anchor="w", pady=(6, 0))
 
-        acts = tk.Frame(box, bg=BG)
-        acts.pack(fill="x", pady=(28, 0))
+        stats_row = tk.Frame(box, bg=BG)
+        stats_row.pack(fill="x", pady=(26, 0))
+        for i, attr in enumerate(("home_today", "home_streak", "home_due")):
+            stats_row.columnconfigure(i, weight=1, uniform="stat")
+            cell = tk.Frame(stats_row, bg=BG)
+            cell.grid(row=0, column=i, sticky="w")
+            value = tk.Label(cell, text="–", font=(zh_family(), 34, "bold"), bg=BG, fg=INK)
+            value.pack(anchor="w")
+            caption = tk.Label(cell, text="", font=(zh_family(), 10), bg=BG, fg=MUTED)
+            caption.pack(anchor="w")
+            setattr(self, attr, value)
+            setattr(self, attr + "_cap", caption)
+
+        self.home_today.bind("<Button-1>", self.cycle_goal)
+        self.home_today_cap.bind("<Button-1>", self.cycle_goal)
+
         self.home_primary = tk.Button(
-            acts, text="開始練習", font=(zh_family(), 13, "bold"),
+            box, text="開始練習", font=(zh_family(), 14, "bold"),
             bg=ACCENT, fg="white", activebackground=ACCENT_DARK, activeforeground="white",
-            relief="flat", bd=0, pady=12, cursor="hand2", takefocus=0,
+            relief="flat", bd=0, pady=14, cursor="hand2", takefocus=0,
             command=self._start_primary,
         )
-        self.home_primary.pack(fill="x")
+        self.home_primary.pack(fill="x", pady=(26, 0))
 
-        rows = (
-            (("隨機練習", "mixed"), ("日 → 中", "jp2zh"), ("中 → 日", "zh2jp")),
-            (("打字練習", "typing"), ("例句挖空", "cloze"), ("錯題重做", "wrong")),
+        links = tk.Frame(box, bg=BG)
+        links.pack(fill="x", pady=(18, 0))
+        secondary = (
+            ("隨機練習", "mixed"), ("日 → 中", "jp2zh"), ("中 → 日", "zh2jp"),
+            ("打字", "typing"), ("例句挖空", "cloze"),
         )
-        for r, group in enumerate(rows):
-            row = tk.Frame(acts, bg=BG)
-            row.pack(fill="x", pady=(10 if r == 0 else 8, 0))
-            for i, (text, mode) in enumerate(group):
-                tk.Button(
-                    row, text=text, font=(zh_family(), 11), bg=CARD, fg=INK,
-                    activebackground="#eef2ff", relief="flat", bd=0, pady=10,
-                    highlightthickness=1, highlightbackground=LINE, highlightcolor=LINE,
-                    cursor="hand2", takefocus=0,
-                    command=lambda m=mode: self.start_mode(m),
-                ).pack(side="left", expand=True, fill="x", padx=(0 if i == 0 else 8, 0))
+        for i, (text, mode) in enumerate(secondary):
+            if i:
+                tk.Label(links, text="·", font=(zh_family(), 10), bg=BG, fg=LINE).pack(
+                    side="left", padx=4
+                )
+            tk.Button(
+                links, text=text, font=(zh_family(), 10), bg=BG, fg=MUTED,
+                activebackground=BG, activeforeground=INK, relief="flat", bd=0,
+                padx=2, pady=2, cursor="hand2", takefocus=0, highlightthickness=0,
+                command=lambda m=mode: self.start_mode(m),
+            ).pack(side="left")
 
-        tk.Label(
-            box, text="每天 30 題就夠。先清「複習」，再練新詞，錯題留到最後。",
-            font=(zh_family(), 10), bg=BG, fg=MUTED,
-        ).pack(anchor="w", pady=(26, 0))
+        tk.Label(links, text="·", font=(zh_family(), 10), bg=BG, fg=LINE).pack(
+            side="left", padx=4
+        )
+        self.home_wrong_link = tk.Button(
+            links, text="錯題", font=(zh_family(), 10), bg=BG, fg=MUTED,
+            activebackground=BG, activeforeground=INK, relief="flat", bd=0,
+            padx=2, pady=2, cursor="hand2", takefocus=0, highlightthickness=0,
+            command=lambda: self.start_mode("wrong"),
+        )
+        self.home_wrong_link.pack(side="left")
+
+        tk.Button(
+            box, text="單字簿　搜尋全部單字 →", font=(zh_family(), 10),
+            bg=BG, fg=MUTED, activebackground=BG, activeforeground=INK,
+            relief="flat", bd=0, pady=4, cursor="hand2", takefocus=0,
+            highlightthickness=0, anchor="w", command=self.show_wordbook,
+        ).pack(fill="x", pady=(22, 0))
 
     def _update_level_texts(self) -> None:
         name = self.level["name"]
@@ -709,10 +720,16 @@ class App:
         goal = stats.goal(self.prog)
         due = len(self._review_ids())
         wrong = len(self.prog.get("wrong", []))
-        self.home_today.configure(text=f"{today} / {goal}")
+        reached = today >= goal
+        self.home_today.configure(text=str(today), fg=OK_FG if reached else INK)
+        self.home_today_cap.configure(
+            text=f"今日 · 目標 {goal}" + ("　已達成" if reached else "")
+        )
         self.home_streak.configure(text=str(stats.streak(self.prog)))
-        self.home_due.configure(text=str(due))
-        self.home_wrong.configure(text=str(wrong))
+        self.home_streak_cap.configure(text="連續天數")
+        self.home_due.configure(text=str(due), fg=ACCENT if due else INK)
+        self.home_due_cap.configure(text="待複習")
+        self.home_wrong_link.configure(text=f"錯題 {wrong}" if wrong else "錯題")
         self.home_primary.configure(text=f"開始複習（{due}）" if due else "開始練習")
         self.book.place_forget()
         self._page = "home"
