@@ -22,14 +22,11 @@ class HomeMixin:
     def _build_home(self) -> None:  # type: ignore[name-defined]
         self: "App"
         self.home = tk.Frame(self.root, bg=BG)
-        # grid 三欄：左右 weight=1 平分留白，中間固定寬度內容 —— 即時生效且居中。
-        self.home.grid_rowconfigure(0, weight=1)
-        self.home.grid_columnconfigure(0, weight=1)
-        self.home.grid_columnconfigure(1, weight=0)
-        self.home.grid_columnconfigure(2, weight=1)
+        # pack 填滿視窗，靠 padx 控制邊距；寬度永遠 = 視窗 - 2×padx，不會溢出。
         box = tk.Frame(self.home, bg=BG)
         self._home_box = box
-        box.grid(row=0, column=1, sticky="ew", pady=30)
+        self._home_padx = 80
+        box.pack(fill="both", expand=True, padx=self._home_padx, pady=30)
         self._home_layout = None
         self._home_fonts: list[list] = []
 
@@ -165,9 +162,13 @@ class HomeMixin:
         for c in range(4):
             active = c < cols
             self._modes_frame.columnconfigure(c, weight=1 if active else 0)
-        # 內容寬度隨視窗縮放，限制 440–860（設定在 grid column 上才生效）
-        content_w = int(max(440, min(860, 640 * scale)))
-        self.home.grid_columnconfigure(1, minsize=content_w)
+        # 內容最大 1040，視窗更寬時左右加內邊距；窄視窗則貼齊邊距
+        width = self.home.winfo_width()
+        if width < 100:
+            width = self.root.winfo_width() or 1600
+        avail = width - 2 * self._home_padx
+        inner_pad = max(0, (avail - 1040) // 2)
+        self._home_content.pack_configure(padx=inner_pad)
 
     def _on_home_resize(self, event=None) -> None:
         width = event.width if event is not None else self.home.winfo_width()
