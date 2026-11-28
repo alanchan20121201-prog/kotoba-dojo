@@ -28,6 +28,14 @@ def copy_data(bundle: Path) -> tuple[int, float]:
             if source.exists():
                 shutil.copy2(source, target / name)
 
+    # 文法題庫（別漏，否則 EXE 內文法題會顯示「沒有題目」）
+    grammar_src = src / "grammar"
+    if grammar_src.exists():
+        grammar_dst = dst / "grammar"
+        grammar_dst.mkdir(parents=True, exist_ok=True)
+        for path in sorted(grammar_src.glob("*.json")):
+            shutil.copy2(path, grammar_dst / path.name)
+
     # 音檔：只放 mp3 與 manifest，不放暫存檔與使用者資料
     audio_src = src / "n5" / "audio"
     audio_dst = dst / "n5" / "audio"

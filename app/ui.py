@@ -83,7 +83,8 @@ class App(HomeMixin, QuizMixin, BookMixin):
         if self.grammar_quiz is None:
             messagebox.showinfo(
                 "文法題庫",
-                "這個級別還沒有文法題庫。\n目前提供 N5。",
+                f"{self.level['name']} 這個級別還沒有文法題庫。\n"
+                "目前提供 N5，請切換到 N5 再試。",
                 parent=self.root,
             )
             return

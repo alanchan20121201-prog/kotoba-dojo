@@ -22,13 +22,16 @@ class HomeMixin:
     def _build_home(self) -> None:  # type: ignore[name-defined]
         self: "App"
         self.home = tk.Frame(self.root, bg=BG)
-        # pack 填滿視窗，靠 padx 控制邊距；寬度永遠 = 視窗 - 2×padx，不會溢出。
+        # pack 填滿視窗；上下各放一個 expand spacer，讓內容垂直置中，
+        # 不會全部擠在上方留下大片空白。
         box = tk.Frame(self.home, bg=BG)
         self._home_box = box
         self._home_padx = 80
-        box.pack(fill="both", expand=True, padx=self._home_padx, pady=30)
+        box.pack(fill="both", expand=True, padx=self._home_padx, pady=20)
         self._home_layout = None
         self._home_fonts: list[list] = []
+        tk.Frame(box, bg=BG).pack(fill="both", expand=True)  # 上 spacer
+        self._home_bottom_spacer = tk.Frame(box, bg=BG)
 
         def label(parent, text, size, bold=False, **kwargs):
             font = (zh_family(), size, "bold" if bold else "normal")
@@ -48,6 +51,7 @@ class HomeMixin:
 
         content = tk.Frame(box, bg=BG)
         content.pack(fill="x")
+        self._home_bottom_spacer.pack(fill="both", expand=True)  # 下 spacer
         self._home_content = content
 
         # ---- 標題列 ----
@@ -178,10 +182,10 @@ class HomeMixin:
         wide = width >= height * 0.98
         if wide:
             cols = 4
-            scale = max(0.95, min(1.5, width / 1200))
+            scale = max(0.95, min(1.32, width / 1300))
         else:
             cols = 2
-            scale = max(0.9, min(1.35, width / 780))
+            scale = max(0.9, min(1.25, width / 800))
         key = (cols, round(scale, 2))
         if key == self._home_layout:
             return
