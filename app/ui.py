@@ -311,8 +311,8 @@ class App(HomeMixin, QuizMixin, BookMixin):
     def _fit_window(self) -> None:
         """依內容實際所需尺寸撐開視窗，相容 100%／125%／150% 系統縮放。"""
         self.root.update_idletasks()
-        width = max(840, self.root.winfo_reqwidth())
-        height = max(700, self.root.winfo_reqheight())
+        width = max(960, self.root.winfo_reqwidth())
+        height = max(760, self.root.winfo_reqheight())
         self.root.geometry(f"{width}x{height}")
 
     def _paint_modes(self) -> None:

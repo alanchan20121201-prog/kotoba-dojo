@@ -18,7 +18,8 @@ class HomeMixin:
         self: "App"
         self.home = tk.Frame(self.root, bg=BG)
         box = tk.Frame(self.home, bg=BG)
-        box.place(relx=0.5, rely=0.5, anchor="center", relwidth=0.78)
+        # 用 pack 而非固定 relwidth 的 place：打包版字型較大時內容也不會溢出視窗
+        box.pack(fill="both", expand=True, padx=40, pady=40)
 
         top = tk.Frame(box, bg=BG)
         top.pack(fill="x")
@@ -89,16 +90,15 @@ class HomeMixin:
                 )
             link(links, text, lambda m=mode: self.start_mode(m)).pack(side="left")
 
-        tk.Label(links, text="·", font=(zh_family(), 10), bg=BG, fg=LINE).pack(
-            side="left", padx=4
-        )
-        self.home_wrong_link = link(links, "錯題", lambda: self.start_mode("wrong"))
+        # 次要入口分兩列，窄視窗也不會被切掉
+        extra = tk.Frame(box, bg=BG)
+        extra.pack(fill="x", pady=(6, 0))
+        self.home_wrong_link = link(extra, "錯題", lambda: self.start_mode("wrong"))
         self.home_wrong_link.pack(side="left")
-
-        tk.Label(links, text="·", font=(zh_family(), 10), bg=BG, fg=LINE).pack(
+        tk.Label(extra, text="·", font=(zh_family(), 10), bg=BG, fg=LINE).pack(
             side="left", padx=4
         )
-        self.home_auto_link = link(links, "自動朗讀：開", self.toggle_auto_read)
+        self.home_auto_link = link(extra, "自動朗讀：開", self.toggle_auto_read)
         self.home_auto_link.pack(side="left")
 
         tk.Button(
