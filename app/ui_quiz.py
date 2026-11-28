@@ -32,6 +32,8 @@ class QuizMixin:
         self.input_frame.pack_forget()
         if not self.options_frame.winfo_ismapped():
             self.options_frame.pack(fill="x", pady=(10, 0))
+        # 還原題目區高度（文章題會臨時加高）
+        self.stage.configure(height=112)
 
         if self.mode == "wrong":
             wrong_ids = set(self.prog.get("wrong", []))
@@ -71,9 +73,23 @@ class QuizMixin:
         q = self.question
         self.zh_text.configure(font=(zh_family(), 32))
         if q.direction == "grammar":
-            self.hint.configure(text="選擇正確的詞填入（JLPT 文法）")
+            item = q.grammar
             self.ruby_big.pack_forget()
-            self.zh_text.configure(text=q.prompt, font=(jp_family(), 22))
+            if item.kind == "order":
+                self.hint.configure(
+                    text=f"排成正確句子，★ 該填哪個？　{item.meaning}"
+                )
+                self.zh_text.configure(text="＿＿　＿＿　★　＿＿", font=(jp_family(), 30))
+            elif item.kind == "passage":
+                self.hint.configure(text="讀短文，選出 ★ 該填的詞")
+                self.stage.configure(height=300)
+                self.zh_text.configure(
+                    text=item.sentence, font=(jp_family(), 16), wraplength=900,
+                    justify="left",
+                )
+            else:
+                self.hint.configure(text="選擇正確的詞填入（JLPT 文法）")
+                self.zh_text.configure(text=item.sentence, font=(jp_family(), 22))
             self.zh_text.pack(fill="both", expand=True)
         elif q.direction == "cloze_choice":
             self.hint.configure(text="选出填入空格的词（JLPT 文法填空）")

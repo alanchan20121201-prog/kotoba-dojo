@@ -217,6 +217,7 @@ class App(HomeMixin, QuizMixin, BookMixin):
         self.hint.pack(fill="x")
 
         stage = tk.Frame(inner, bg=CARD, height=112)
+        self.stage = stage
         stage.pack(fill="both", expand=True, pady=(4, 0))
         stage.pack_propagate(False)
 
