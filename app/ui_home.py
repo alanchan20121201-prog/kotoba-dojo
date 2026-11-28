@@ -18,8 +18,9 @@ class HomeMixin:
         self: "App"
         self.home = tk.Frame(self.root, bg=BG)
         box = tk.Frame(self.home, bg=BG)
-        # 用 pack 而非固定 relwidth 的 place：打包版字型較大時內容也不會溢出視窗
-        box.pack(fill="both", expand=True, padx=40, pady=40)
+        # 固定內容寬度並置中：打包版在 Windows DPI 縮放下，
+        # fill="x"/relwidth 會讓內容溢出可見範圍，固定寬度最穩定。
+        box.place(relx=0.5, rely=0.5, anchor="center", width=660)
 
         top = tk.Frame(box, bg=BG)
         top.pack(fill="x")
