@@ -311,8 +311,14 @@ class App(HomeMixin, QuizMixin, BookMixin):
     def _fit_window(self) -> None:
         """依內容實際所需尺寸撐開視窗，相容 100%／125%／150% 系統縮放。"""
         self.root.update_idletasks()
-        width = max(960, self.root.winfo_reqwidth())
-        height = max(760, self.root.winfo_reqheight())
+        if getattr(sys, "frozen", False):
+            # 打包版在部分 Windows DPI 設定下，tk 的邏輯座標會被縮放，
+            # 給足緩衝才不會把右側按鈕裁掉。
+            width = max(1200, self.root.winfo_reqwidth())
+            height = max(900, self.root.winfo_reqheight())
+        else:
+            width = max(960, self.root.winfo_reqwidth())
+            height = max(760, self.root.winfo_reqheight())
         self.root.geometry(f"{width}x{height}")
 
     def _paint_modes(self) -> None:

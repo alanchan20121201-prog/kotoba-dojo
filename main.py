@@ -9,16 +9,17 @@ from app.ui import App
 
 
 def enable_dpi_awareness() -> None:
-    """讓 tkinter 在高 DPI 縮放下不發虛。"""
-    for call in (
-        lambda: ctypes.windll.shcore.SetProcessDpiAwareness(1),
-        lambda: ctypes.windll.user32.SetProcessDPIAware(),
-    ):
-        try:
-            call()
+    """讓 tkinter 在高 DPI 縮放下不發虛；打包版另由 app.manifest 宣告。"""
+    try:
+        # 回傳值是 HRESULT，失敗時不會拋例外，必須明確檢查
+        if ctypes.windll.shcore.SetProcessDpiAwareness(2) >= 0:
             return
-        except Exception:
-            continue
+    except Exception:
+        pass
+    try:
+        ctypes.windll.user32.SetProcessDPIAware()
+    except Exception:
+        pass
 
 
 def main() -> None:
