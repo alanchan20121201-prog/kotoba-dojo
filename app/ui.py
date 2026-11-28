@@ -215,17 +215,17 @@ class App(HomeMixin, QuizMixin, BookMixin):
         )
         self.hint.pack(fill="x")
 
-        stage = tk.Frame(inner, bg=CARD, height=96)
+        stage = tk.Frame(inner, bg=CARD, height=112)
         stage.pack(fill="both", expand=True, pady=(4, 0))
         stage.pack_propagate(False)
 
         self.ruby_big = RubyCanvas(stage, base_size=36, ruby_size=15, bg=CARD, ink=INK)
         self.zh_text = tk.Label(
-            stage, text="", font=(zh_family(), 32), bg=CARD, fg=INK, wraplength=640
+            stage, text="", font=(zh_family(), 32), bg=CARD, fg=INK, wraplength=760
         )
 
         # 固定高度的揭示區：答題前後不改變版面，避免按鈕被擠出畫面
-        self.reveal = tk.Frame(inner, bg=CARD, height=140)
+        self.reveal = tk.Frame(inner, bg=CARD, height=172)
         self.reveal.pack(fill="x")
         self.reveal.pack_propagate(False)
         box = tk.Frame(self.reveal, bg=CARD)
@@ -238,7 +238,7 @@ class App(HomeMixin, QuizMixin, BookMixin):
         self.meta.pack(pady=(2, 0))
         self.example = tk.Label(
             box, text="", font=(zh_family(), 10), bg=CARD, fg="#8a9199",
-            wraplength=660, justify="center",
+            wraplength=760, justify="center",
         )
         self.example.pack(pady=(4, 0))
         speak_row = tk.Frame(box, bg=CARD)
@@ -501,14 +501,10 @@ class App(HomeMixin, QuizMixin, BookMixin):
     def _fit_window(self) -> None:
         """依內容實際所需尺寸撐開視窗，相容 100%／125%／150% 系統縮放。"""
         self.root.update_idletasks()
-        if getattr(sys, "frozen", False):
-            # 打包版：Windows 會把邏輯尺寸縮放約 0.815，
-            # 首頁內容約 940px 高，需 1180 邏輯才完整可見。
-            width = max(1120, self.root.winfo_reqwidth())
-            height = max(1140, self.root.winfo_reqheight())
-        else:
-            width = max(1000, self.root.winfo_reqwidth())
-            height = max(900, self.root.winfo_reqheight())
+        # 內容需求約 808×947 邏輯（scaling 1.668），
+        # 打包版再被 Windows 縮放約 0.81，視窗設 1200 才有足夠可見空間。
+        width = max(1200, self.root.winfo_reqwidth())
+        height = max(1280, self.root.winfo_reqheight())
         self.root.geometry(f"{width}x{height}")
 
     def _paint_modes(self) -> None:

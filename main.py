@@ -36,15 +36,11 @@ def main() -> None:
 
     root = tk.Tk()
     root.title("Kotoba Dojo — ことば道場")
-    root.geometry("1120x1140")
-    root.minsize(900, 820)
+    root.geometry("1200x1280")
+    root.minsize(1000, 1000)
     root.configure(bg="#f4f5f7")
-    # tk 在 Windows DPI-aware 下預設 scaling=fpixels/72（本機 1.668），
-    # 會把字型與控制項放大 1.67 倍導致裁切；固定為 1.0 讓版面可預期。
-    try:
-        root.tk.call("tk", "scaling", 1.0)
-    except Exception:
-        pass
+    # 保留 tk 原生 DPI scaling（本機 1.668）讓字型夠大；
+    # 視窗尺寸在 _fit_window 依內容需求設定，避免裁切。
 
     App(root)
     root.mainloop()

@@ -1,4 +1,9 @@
-"""首頁：級別切換、每日統計、練習入口。"""
+"""首頁：級別切換、每日統計、練習入口。
+
+響應式：寬視窗（橫向）4 欄、窄視窗（直向）2 欄；
+內容用 pack 填滿視窗（留固定邊距），不裁切也不過度留白。
+字體依視窗大小等比縮放。
+"""
 
 from __future__ import annotations
 
@@ -17,46 +22,71 @@ class HomeMixin:
     def _build_home(self) -> None:  # type: ignore[name-defined]
         self: "App"
         self.home = tk.Frame(self.root, bg=BG)
-        # 固定內容寬度置中；打包版 DPI 縮放最穩定，不會裁切
+        # grid 三欄：左右 weight=1 平分留白，中間固定寬度內容 —— 即時生效且居中。
+        self.home.grid_rowconfigure(0, weight=1)
+        self.home.grid_columnconfigure(0, weight=1)
+        self.home.grid_columnconfigure(1, weight=0)
+        self.home.grid_columnconfigure(2, weight=1)
         box = tk.Frame(self.home, bg=BG)
-        box.place(relx=0.5, rely=0.5, anchor="center", width=560)
+        self._home_box = box
+        box.grid(row=0, column=1, sticky="ew", pady=30)
+        self._home_layout = None
+        self._home_fonts: list[list] = []
+
+        def label(parent, text, size, bold=False, **kwargs):
+            font = (zh_family(), size, "bold" if bold else "normal")
+            opts = {"bg": BG, "fg": INK}
+            opts.update(kwargs)
+            widget = tk.Label(parent, text=text, font=font, **opts)
+            self._home_fonts.append([widget, size, bold])
+            return widget
+
+        def button(parent, text, size, bold=False, **kwargs):
+            font = (zh_family(), size, "bold" if bold else "normal")
+            opts = {"bg": CARD, "fg": INK}
+            opts.update(kwargs)
+            widget = tk.Button(parent, text=text, font=font, **opts)
+            self._home_fonts.append([widget, size, bold])
+            return widget
+
+        content = tk.Frame(box, bg=BG)
+        content.pack(fill="x")
+        self._home_content = content
 
         # ---- 標題列 ----
-        top = tk.Frame(box, bg=BG)
+        top = tk.Frame(content, bg=BG)
         top.pack(fill="x")
         self.level_button_parent = top
-        tk.Label(
-            top, text="ことば道場", font=(zh_family(), 30, "bold"), bg=BG, fg=INK
-        ).pack(side="left")
+        label(top, "ことば道場", 30, True).pack(side="left")
+
         self.level_buttons = {}
         for level in reversed(self.levels):
-            button = tk.Button(
-                top, text=level["name"], font=(zh_family(), 11, "bold"),
-                bg=CARD, fg=MUTED, activebackground="#eef2ff", activeforeground=INK,
-                relief="flat", bd=0, padx=12, pady=5, cursor="hand2",
+            btn = button(
+                top, level["name"], 12, True, padx=12, pady=5, cursor="hand2",
                 takefocus=0, highlightthickness=1, highlightbackground=LINE,
+                activebackground="#eef2ff", activeforeground=INK,
                 command=lambda lid=level["id"]: self.switch_level(lid),
             )
-            button.pack(side="right", padx=(5, 0))
-            self.level_buttons[level["id"]] = button
+            btn.pack(side="right", padx=(5, 0))
+            self.level_buttons[level["id"]] = btn
         self._paint_levels()
 
-        self.home_sub = tk.Label(box, text="", font=(zh_family(), 10), bg=BG, fg=MUTED)
+        self.home_sub = label(content, "", 10, False, fg=MUTED)
         self.home_sub.pack(anchor="w", pady=(4, 0))
 
         # ---- 統計卡片 ----
-        stats_row = tk.Frame(box, bg=BG)
-        stats_row.pack(fill="x", pady=(20, 0))
+        stats_row = tk.Frame(content, bg=BG)
+        stats_row.pack(fill="x", pady=(18, 0))
         for i, attr in enumerate(("home_today", "home_streak", "home_due")):
             stats_row.columnconfigure(i, weight=1, uniform="stat")
             cell = tk.Frame(stats_row, bg=CARD, highlightthickness=1,
                             highlightbackground=LINE)
-            cell.grid(row=0, column=i, sticky="ew", padx=(0, 8) if i < 2 else (0, 0))
+            cell.grid(row=0, column=i, sticky="nsew", padx=(0, 8) if i < 2 else (0, 0))
             pad = tk.Frame(cell, bg=CARD, padx=14, pady=14)
             pad.pack(fill="both")
-            value = tk.Label(pad, text="–", font=(zh_family(), 32, "bold"), bg=CARD, fg=INK)
+            value = label(pad, "–", 30, True)
             value.pack(anchor="w")
-            caption = tk.Label(pad, text="", font=(zh_family(), 11), bg=CARD, fg=MUTED)
+            caption = label(pad, "", 10, False, fg=MUTED)
             caption.pack(anchor="w")
             setattr(self, attr, value)
             setattr(self, attr + "_cap", caption)
@@ -65,21 +95,19 @@ class HomeMixin:
         self.home_today_cap.bind("<Button-1>", self.cycle_goal)
 
         # ---- 主操作 ----
-        self.home_primary = tk.Button(
-            box, text="開始練習", font=(zh_family(), 16, "bold"),
-            bg=ACCENT, fg="white", activebackground=ACCENT_DARK, activeforeground="white",
-            relief="flat", bd=0, pady=16, cursor="hand2", takefocus=0,
+        self.home_primary = button(
+            content, "開始練習", 16, True, bg=ACCENT, fg="white",
+            activebackground=ACCENT_DARK, activeforeground="white",
+            relief="flat", bd=0, pady=17, cursor="hand2", takefocus=0,
             command=self._start_primary,
         )
-        self.home_primary.pack(fill="x", pady=(20, 0))
+        self.home_primary.pack(fill="x", pady=(16, 0))
 
         # ---- 練習方式 ----
-        tk.Label(
-            box, text="選擇練習方式", font=(zh_family(), 10, "bold"), bg=BG, fg=MUTED
-        ).pack(anchor="w", pady=(16, 0))
+        label(content, "選擇練習方式", 10, True, fg=MUTED).pack(anchor="w", pady=(14, 0))
 
-        modes = tk.Frame(box, bg=BG)
-        modes.pack(fill="x", pady=(6, 0))
+        self._modes_frame = tk.Frame(content, bg=BG)
+        self._modes_frame.pack(fill="x", pady=(6, 0))
         entries = (
             ("混合練習", "mixed"), ("日 → 中", "jp2zh"),
             ("中 → 日", "zh2jp"), ("打字練習", "typing"),
@@ -87,22 +115,19 @@ class HomeMixin:
             ("填充選擇", "cloze_choice"), ("錯題重做", "wrong"),
         )
         self.mode_cards: dict[str, tk.Button] = {}
-        for i, (text, mode) in enumerate(entries):
-            row, col = divmod(i, 2)
-            modes.columnconfigure(col, weight=1, uniform="mode")
-            button = tk.Button(
-                modes, text=text, font=(zh_family(), 13, "bold"),
-                bg=CARD, fg=INK, activebackground="#eef2ff", activeforeground=INK,
-                relief="flat", bd=0, pady=12, cursor="hand2", takefocus=0,
+        for text, mode in entries:
+            btn = button(
+                self._modes_frame, text, 12, True, relief="flat", bd=0, pady=12,
+                cursor="hand2", takefocus=0,
                 highlightthickness=1, highlightbackground=LINE,
+                activebackground="#eef2ff", activeforeground=INK,
                 command=lambda m=mode: self.start_mode(m),
             )
-            button.grid(row=row, column=col, sticky="ew", padx=(0, 8), pady=(0, 7))
-            self.mode_cards[mode] = button
+            self.mode_cards[mode] = btn
 
-        # ---- 工具列（單行 4 個） ----
-        tools = tk.Frame(box, bg=BG)
-        tools.pack(fill="x", pady=(14, 0))
+        # ---- 工具列 ----
+        self._tools_frame = tk.Frame(content, bg=BG)
+        self._tools_frame.pack(fill="x", pady=(12, 0))
         tool_entries = (
             ("單字簿", self.show_wordbook, "book"),
             ("設定", self.open_settings_panel, "settings"),
@@ -111,17 +136,56 @@ class HomeMixin:
         )
         self.tool_buttons: dict[str, tk.Button] = {}
         for i, (text, command, key) in enumerate(tool_entries):
-            tools.columnconfigure(i, weight=1, uniform="tool")
-            button = tk.Button(
-                tools, text=text, font=(zh_family(), 11),
-                bg=CARD, fg=INK, activebackground="#eef2ff", activeforeground=INK,
-                relief="flat", bd=0, pady=9, cursor="hand2", takefocus=0,
-                highlightthickness=1, highlightbackground=LINE, command=command,
+            self._tools_frame.columnconfigure(i, weight=1, uniform="tool")
+            btn = button(
+                self._tools_frame, text, 11, False, relief="flat", bd=0, pady=9,
+                cursor="hand2", takefocus=0,
+                highlightthickness=1, highlightbackground=LINE,
+                activebackground="#eef2ff", activeforeground=INK, command=command,
             )
-            button.grid(row=0, column=i, sticky="ew", padx=(0, 7))
-            self.tool_buttons[key] = button
+            btn.grid(row=0, column=i, sticky="ew", padx=(0, 7))
+            self.tool_buttons[key] = btn
 
         self.home_wrong_link = self.mode_cards["wrong"]
+        self._apply_layout(4, 1.0)
+        self.home.bind("<Configure>", self._on_home_resize)
+
+    def _apply_layout(self, cols: int, scale: float) -> None:
+        for widget, base, bold in self._home_fonts:
+            try:
+                widget.configure(
+                    font=(zh_family(), max(8, round(base * scale)),
+                          "bold" if bold else "normal")
+                )
+            except tk.TclError:
+                pass
+        for i, btn in enumerate(self.mode_cards.values()):
+            row, col = divmod(i, cols)
+            btn.grid(row=row, column=col, sticky="ew", padx=(0, 7), pady=(0, 7))
+        for c in range(4):
+            active = c < cols
+            self._modes_frame.columnconfigure(c, weight=1 if active else 0)
+        # 內容寬度隨視窗縮放，限制 440–860（設定在 grid column 上才生效）
+        content_w = int(max(440, min(860, 640 * scale)))
+        self.home.grid_columnconfigure(1, minsize=content_w)
+
+    def _on_home_resize(self, event=None) -> None:
+        width = event.width if event is not None else self.home.winfo_width()
+        height = event.height if event is not None else self.home.winfo_height()
+        if width < 50 or height < 50:
+            return
+        wide = width >= height * 0.98
+        if wide:
+            cols = 4
+            scale = max(0.95, min(1.5, width / 1200))
+        else:
+            cols = 2
+            scale = max(0.9, min(1.35, width / 780))
+        key = (cols, round(scale, 2))
+        if key == self._home_layout:
+            return
+        self._home_layout = key
+        self._apply_layout(cols, scale)
 
     def _update_level_texts(self) -> None:
         name = self.level["name"]
@@ -132,7 +196,6 @@ class HomeMixin:
     def toggle_auto_read(self) -> None:
         self.prog["auto_read"] = not bool(self.prog.get("auto_read"))
         self._mark_dirty()
-        self._update_level_texts()
         self._update_auto_button()
 
     def show_home(self) -> None:
@@ -151,7 +214,7 @@ class HomeMixin:
         self.home_streak_cap.configure(text="連續天數")
         self.home_due.configure(text=str(due), fg=ACCENT if due else INK)
         self.home_due_cap.configure(text="待複習")
-        self.home_wrong_link.configure(text=f"錯題重做 {wrong}" if wrong else "錯題重做")
+        self.home_wrong_link.configure(text=f"錯題 {wrong}" if wrong else "錯題重做")
         self.home_primary.configure(text=f"開始複習（{due}）" if due else "開始練習")
         if hasattr(self, "book"):
             self.book.place_forget()
@@ -161,6 +224,7 @@ class HomeMixin:
             self._search_job = None
         self.home.place(x=0, y=0, relwidth=1, relheight=1)
         self.home.lift()
+        self.root.after_idle(lambda: self._on_home_resize())
 
     def _start_primary(self) -> None:
         self.start_mode("review" if self._review_ids() else "mixed")

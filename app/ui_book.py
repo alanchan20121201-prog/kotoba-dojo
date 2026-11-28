@@ -115,6 +115,9 @@ class BookMixin:
         self._search_job = None
         self._drawn_key = None
         self._filtered = []
+        # 行高依 DPI 縮放調整，避免放大後文字重疊
+        scaling = float(self.root.tk.call("tk", "scaling"))
+        self.ROW_H = max(72, int(46 * scaling))
         self._f_base = tkfont.Font(family=jp_family(), size=20)
         self._f_ruby = tkfont.Font(family=jp_family(), size=9)
         self._f_mean = tkfont.Font(family=zh_family(), size=12)
@@ -284,10 +287,11 @@ class BookMixin:
     def _draw_row(self, index: int, width: int) -> None:
         canvas = self.book_canvas
         word = self._filtered[index]
-        y = index * self.ROW_H
+        rh = self.ROW_H
+        y = index * rh
 
         canvas.create_rectangle(
-            6, y + 2, width - 6, y + self.ROW_H - 2,
+            6, y + 2, width - 6, y + rh - 2,
             fill=CARD, outline=LINE, tags="row",
         )
 
@@ -299,26 +303,26 @@ class BookMixin:
             center = x + token / 2
             if reading:
                 canvas.create_text(
-                    center, y + 8, text=reading, font=self._f_ruby,
+                    center, y + rh * 0.08, text=reading, font=self._f_ruby,
                     fill=MUTED, anchor="n", tags="row",
                 )
             canvas.create_text(
-                center, y + 20, text=text, font=self._f_base,
+                center, y + rh * 0.30, text=text, font=self._f_base,
                 fill=INK, anchor="n", tags="row",
             )
             x += token
 
         canvas.create_text(
-            176, y + 26, text=word.meaning, font=self._f_mean,
+            176, y + rh * 0.5, text=word.meaning, font=self._f_mean,
             fill=INK, anchor="w", tags="row",
         )
         wrap_width = max(width - 300, 160)
         canvas.create_text(
-            286, y + 12, text=word.ex_jp, font=self._f_jp,
+            286, y + rh * 0.14, text=word.ex_jp, font=self._f_jp,
             fill="#4b5563", anchor="nw", width=wrap_width, tags="row",
         )
         canvas.create_text(
-            286, y + 33, text=word.ex_zh, font=self._f_zh,
+            286, y + rh * 0.58, text=word.ex_zh, font=self._f_zh,
             fill=MUTED, anchor="nw", width=wrap_width, tags="row",
         )
 
@@ -331,7 +335,7 @@ class BookMixin:
         else:
             labels = colors = None
         canvas.create_text(
-            width - 16, y + 26,
+            width - 16, y + rh * 0.5,
             text=labels[box] if labels else "未學",
             font=self._f_zh,
             fill=colors[box] if colors else MUTED,
