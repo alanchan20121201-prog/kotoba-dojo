@@ -1,4 +1,4 @@
-"""Kotoba Dojo — 日語 N5 單字雙選題練習器。"""
+"""Kotoba Dojo — 日語單字練習器。"""
 
 import ctypes
 import tkinter as tk
@@ -36,13 +36,16 @@ def main() -> None:
 
     root = tk.Tk()
     root.title("Kotoba Dojo — ことば道場")
-    root.geometry("820x700")
-    root.minsize(720, 660)
+    root.geometry("1100x1000")
+    root.minsize(880, 780)
     root.configure(bg="#f4f5f7")
+    # tk 在 Windows DPI-aware 下預設 scaling=fpixels/72（本機 1.668），
+    # 會把字型與控制項放大 1.67 倍導致裁切；固定為 1.0 讓版面可預期。
     try:
-        root.tk.call("tk", "scaling", root.winfo_fpixels("1i") / 72.0)
+        root.tk.call("tk", "scaling", 1.0)
     except Exception:
         pass
+
     App(root)
     root.mainloop()
 

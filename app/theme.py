@@ -16,6 +16,7 @@ MODES = (
     ("mixed", "混合"),
     ("jp2zh", "日 → 中"),
     ("zh2jp", "中 → 日"),
+    ("cloze_choice", "填充選擇"),
     ("review", "複習"),
     ("wrong", "錯題"),
     ("dictation", "聽寫"),

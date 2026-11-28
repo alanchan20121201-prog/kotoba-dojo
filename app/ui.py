@@ -46,6 +46,8 @@ class App(HomeMixin, QuizMixin, BookMixin):
         self.progress_path = self._progress_path()
         self.prog = progress.load(self.progress_path)
         self.prog.setdefault("auto_read", False)
+        self.prog.setdefault("rate", 1.0)
+        self.prog.setdefault("auto_read_word", False)
 
         self._page = "home"
         self.mode = "mixed"
@@ -85,6 +87,8 @@ class App(HomeMixin, QuizMixin, BookMixin):
         self.progress_path = self._progress_path()
         self.prog = progress.load(self.progress_path)
         self.prog.setdefault("auto_read", False)
+        self.prog.setdefault("rate", 1.0)
+        self.prog.setdefault("auto_read_word", False)
         self.question = None
         self.locked = True
         self.index = 0
@@ -197,7 +201,7 @@ class App(HomeMixin, QuizMixin, BookMixin):
         )
 
         # 固定高度的揭示區：答題前後不改變版面，避免按鈕被擠出畫面
-        self.reveal = tk.Frame(inner, bg=CARD, height=124)
+        self.reveal = tk.Frame(inner, bg=CARD, height=140)
         self.reveal.pack(fill="x")
         self.reveal.pack_propagate(False)
         box = tk.Frame(self.reveal, bg=CARD)
@@ -213,12 +217,22 @@ class App(HomeMixin, QuizMixin, BookMixin):
             wraplength=660, justify="center",
         )
         self.example.pack(pady=(4, 0))
+        speak_row = tk.Frame(box, bg=CARD)
+        speak_row.pack(pady=(6, 0))
+        self.speak_word_button = tk.Button(
+            speak_row, text="🔊 讀生字", font=(zh_family(), 10, "bold"),
+            bg="#eef2ff", fg=ACCENT, activebackground="#dfe8ff", activeforeground=ACCENT,
+            relief="flat", bd=0, padx=16, pady=6, cursor="hand2", takefocus=0,
+            command=self.speak_word,
+        )
+        self.speak_word_button.pack(side="left", padx=(0, 8))
         self.speak_button = tk.Button(
-            box, text="朗讀例句", font=(zh_family(), 9), bg=CARD, fg=ACCENT,
-            relief="flat", bd=0, cursor="hand2", takefocus=0,
-            activebackground=CARD, activeforeground=ACCENT,
+            speak_row, text="🔊 讀例句", font=(zh_family(), 10, "bold"),
+            bg="#eef2ff", fg=ACCENT, activebackground="#dfe8ff", activeforeground=ACCENT,
+            relief="flat", bd=0, padx=16, pady=6, cursor="hand2", takefocus=0,
             command=self.speak_example,
         )
+        self.speak_button.pack(side="left")
 
         self.options_frame = tk.Frame(outer, bg=BG)
         self.options_frame.pack(fill="x", pady=(10, 0))
@@ -252,70 +266,188 @@ class App(HomeMixin, QuizMixin, BookMixin):
         )
         self.answer_entry.pack(side="left", fill="x", expand=True, ipady=10)
         self.answer_entry.bind("<Return>", self._on_entry_return)
-        tk.Button(
+        self.confirm_button = tk.Button(
             self.input_frame, text="確認  Enter", font=(zh_family(), 11, "bold"),
             bg=ACCENT, fg="white", activebackground=ACCENT_DARK, activeforeground="white",
             relief="flat", bd=0, padx=18, pady=9, cursor="hand2", takefocus=0,
-            command=self.submit_typed,
-        ).pack(side="left", padx=(10, 0))
+            command=self._on_confirm,
+        )
+        self.confirm_button.pack(side="left", padx=(10, 0))
 
         self.feedback = tk.Label(
             outer, text="", font=(zh_family(), 12, "bold"), bg=BG, fg=MUTED, anchor="w"
         )
         self.feedback.pack(fill="x", pady=(6, 0))
 
-        foot = tk.Frame(outer, bg=BG)
-        foot.pack(fill="x", pady=(6, 0))
+        # 底部：主要動作單獨一列，次要動作收進「更多」選單
+        primary_row = tk.Frame(outer, bg=BG)
+        primary_row.pack(fill="x", pady=(8, 0))
         self.stats = tk.Label(
-            foot, text="", font=(zh_family(), 10), bg=BG, fg=MUTED, anchor="w"
+            primary_row, text="", font=(zh_family(), 10), bg=BG, fg=MUTED, anchor="w"
         )
         self.stats.pack(side="left")
-
         self.next_button = tk.Button(
-            foot, text="下一題  Enter", font=(zh_family(), 11, "bold"),
+            primary_row, text="下一題  Enter", font=(zh_family(), 12, "bold"),
             bg=ACCENT, fg="white", activebackground=ACCENT_DARK, activeforeground="white",
-            relief="flat", bd=0, padx=20, pady=7, cursor="hand2", takefocus=0,
+            relief="flat", bd=0, padx=24, pady=9, cursor="hand2", takefocus=0,
             command=self.next_question,
         )
         self.next_button.pack(side="right")
 
-        def foot_button(text, command):
-            return tk.Button(
-                foot, text=text, font=(zh_family(), 10), bg=BG, fg=MUTED,
-                relief="flat", bd=0, cursor="hand2", takefocus=0,
-                activebackground=BG, activeforeground=INK, command=command,
-            ).pack(side="right", padx=(10, 0))
+        tools_row = tk.Frame(outer, bg=BG)
+        tools_row.pack(fill="x", pady=(6, 0))
 
-        foot_button("重置", self.reset_stats)
-        foot_button("資料", self.open_data_menu)
-        foot_button("有問題", self.report_issue)
-        foot_button("首頁", self.show_home)
+        def tool(text, command):
+            tk.Button(
+                tools_row, text=text, font=(zh_family(), 10), bg=CARD, fg=INK,
+                activebackground="#eef2ff", activeforeground=INK,
+                relief="flat", bd=0, padx=12, pady=6, cursor="hand2", takefocus=0,
+                highlightthickness=1, highlightbackground=LINE, command=command,
+            ).pack(side="left", padx=(0, 6))
+
+        tool("不認識／跳過", self.skip_current)
+        tool("首頁  Esc", self.show_home)
         self.auto_button = tk.Button(
-            foot, text="", font=(zh_family(), 10), bg=BG, fg=MUTED,
-            relief="flat", bd=0, cursor="hand2", takefocus=0,
-            activebackground=BG, activeforeground=INK, command=self.toggle_auto_read,
+            tools_row, text="", font=(zh_family(), 10), bg=CARD, fg=INK,
+            activebackground="#eef2ff", activeforeground=INK,
+            relief="flat", bd=0, padx=12, pady=6, cursor="hand2", takefocus=0,
+            highlightthickness=1, highlightbackground=LINE,
+            command=self.toggle_auto_read,
         )
-        self.auto_button.pack(side="right", padx=(10, 0))
+        self.auto_button.pack(side="left", padx=(0, 6))
+        self.auto_word_button = tk.Button(
+            tools_row, text="", font=(zh_family(), 10), bg=CARD, fg=INK,
+            activebackground="#eef2ff", activeforeground=INK,
+            relief="flat", bd=0, padx=12, pady=6, cursor="hand2", takefocus=0,
+            highlightthickness=1, highlightbackground=LINE,
+            command=self.toggle_auto_word,
+        )
+        self.auto_word_button.pack(side="left", padx=(0, 6))
+        self.speed_button = tk.Button(
+            tools_row, text="", font=(zh_family(), 10), bg=CARD, fg=INK,
+            activebackground="#eef2ff", activeforeground=INK,
+            relief="flat", bd=0, padx=12, pady=6, cursor="hand2", takefocus=0,
+            highlightthickness=1, highlightbackground=LINE,
+            command=self.open_speed_panel,
+        )
+        self.speed_button.pack(side="left", padx=(0, 6))
+        tool("更多", self.open_more_menu)
         self._update_auto_button()
+        self._update_speed_button()
 
         self._update_stats()
         self._build_home()
         # 單字簿改為首次開啟時才建立，加快啟動
 
+    def _on_confirm(self) -> None:
+        """確認鍵：未作答就送出，已作答就換下一題。"""
+        if self.locked:
+            self.next_question()
+        else:
+            self.submit_typed()
+
     def _update_auto_button(self) -> None:
         if hasattr(self, "auto_button"):
             self.auto_button.configure(
-                text="例句朗讀：開" if self.prog.get("auto_read") else "例句朗讀：關"
+                text="自動讀例句：開" if self.prog.get("auto_read") else "自動讀例句：關"
             )
+        if hasattr(self, "auto_word_button"):
+            self.auto_word_button.configure(
+                text="自動讀生字：開" if self.prog.get("auto_read_word") else "自動讀生字：關"
+            )
+
+    def toggle_auto_word(self) -> None:
+        self.prog["auto_read_word"] = not bool(self.prog.get("auto_read_word"))
+        self._mark_dirty()
+        self._update_auto_button()
+
+    def _update_speed_button(self) -> None:
+        if hasattr(self, "speed_button"):
+            rate = float(self.prog.get("rate", 1.0))
+            self.speed_button.configure(text=f"語速 {rate:.2f}x")
+
+    def open_speed_panel(self) -> None:
+        """彈出語速滑桿面板，0.5x–1.5x 連續可調並可試聽。"""
+        rate = float(self.prog.get("rate", 1.0))
+        win = tk.Toplevel(self.root)
+        win.title("語速設定")
+        win.transient(self.root)
+        win.resizable(False, False)
+        win.configure(bg=BG)
+        frame = tk.Frame(win, bg=BG, padx=24, pady=18)
+        frame.pack()
+
+        value = tk.DoubleVar(value=rate)
+        label = tk.Label(
+            frame, text=f"{rate:.2f}x", font=(zh_family(), 14, "bold"),
+            bg=BG, fg=ACCENT,
+        )
+        label.pack()
+
+        def on_change(_event=None) -> None:
+            value.set(round(float(value.get()), 2))
+            label.configure(text=f"{value.get():.2f}x")
+
+        slider = tk.Scale(
+            frame, from_=0.5, to=1.5, resolution=0.05, orient="horizontal",
+            variable=value, command=on_change, length=280,
+            bg=BG, fg=INK, activebackground=ACCENT, highlightthickness=0,
+            font=(zh_family(), 10),
+        )
+        slider.pack(pady=(8, 0))
+
+        def apply(_close: bool = False) -> None:
+            self.prog["rate"] = round(float(value.get()), 2)
+            self._mark_dirty()
+            self._update_speed_button()
+            if _close:
+                win.destroy()
+
+        btn_frame = tk.Frame(frame, bg=BG)
+        btn_frame.pack(fill="x", pady=(14, 0))
+        tk.Button(
+            btn_frame, text="試聽", font=(zh_family(), 10), bg=CARD, fg=INK,
+            relief="flat", bd=0, padx=14, pady=6, cursor="hand2",
+            highlightthickness=1, highlightbackground=LINE,
+            command=lambda: self.preview_sound(float(value.get())),
+        ).pack(side="left")
+        tk.Button(
+            btn_frame, text="套用並關閉", font=(zh_family(), 10, "bold"),
+            bg=ACCENT, fg="white", relief="flat", bd=0, padx=14, pady=6,
+            cursor="hand2", command=lambda: apply(True),
+        ).pack(side="right")
+
+    def preview_sound(self, rate: float) -> None:
+        """用目前詞或任意測試音檔試聽語速。"""
+        word = None
+        if getattr(self, "question", None) is not None:
+            word = self.question.word
+        if word is None and self.words:
+            word = self.words[0]
+        target = self._audio_path(word, False) if word else None
+        if target is None:
+            messagebox.showinfo("試聽", "沒有可用的語音檔", parent=self.root)
+            return
+        from . import audio
+
+        audio.play(target, rate=rate)
+
+    def open_more_menu(self) -> None:
+        menu = tk.Menu(self.root, tearoff=0, font=(zh_family(), 10))
+        menu.add_command(label="資料管理", command=self.open_data_menu)
+        menu.add_command(label="問題回報", command=self.report_issue)
+        menu.add_separator()
+        menu.add_command(label="重置統計", command=self.reset_stats)
+        menu.tk_popup(self.root.winfo_pointerx(), self.root.winfo_pointery())
 
     def _fit_window(self) -> None:
         """依內容實際所需尺寸撐開視窗，相容 100%／125%／150% 系統縮放。"""
         self.root.update_idletasks()
         if getattr(sys, "frozen", False):
-            # 打包版在部分 Windows DPI 設定下，tk 的邏輯座標會被縮放，
-            # 給足緩衝才不會把右側按鈕裁掉。
-            width = max(1200, self.root.winfo_reqwidth())
-            height = max(900, self.root.winfo_reqheight())
+            # 打包版：Windows 會把邏輯尺寸縮放約 0.815，需設大一點
+            # 才能讓 556×766 的內容完整顯示（1100×1000 → 約 897×815 可見）。
+            width = max(1100, self.root.winfo_reqwidth())
+            height = max(1000, self.root.winfo_reqheight())
         else:
             width = max(960, self.root.winfo_reqwidth())
             height = max(760, self.root.winfo_reqheight())
@@ -458,6 +590,8 @@ class App(HomeMixin, QuizMixin, BookMixin):
 
         self.prog = progress.load(self.progress_path)
         self.prog.setdefault("auto_read", False)
+        self.prog.setdefault("rate", 1.0)
+        self.prog.setdefault("auto_read_word", False)
         self._paint_modes()
         self._update_stats()
         self._update_auto_button()
@@ -471,7 +605,10 @@ class App(HomeMixin, QuizMixin, BookMixin):
             return
         self.prog = {
             "answered": 0, "correct": 0, "words": {}, "wrong": [],
-            "daily": {}, "goal": 30, "auto_read": self.prog.get("auto_read", False),
+            "daily": {}, "goal": 30,
+            "auto_read": self.prog.get("auto_read", False),
+            "auto_read_word": self.prog.get("auto_read_word", False),
+            "rate": self.prog.get("rate", 1.0),
         }
         progress.save(self.progress_path, self.prog)
         self._dirty = False
@@ -532,10 +669,10 @@ class App(HomeMixin, QuizMixin, BookMixin):
 
     def _on_key(self, event: tk.Event) -> str | None:
         key = event.keysym
+        if key == "Escape" and self._page in ("book", "quiz"):
+            self.show_home()
+            return "break"
         if self._page == "book":
-            if key == "Escape":
-                self.show_home()
-                return "break"
             return None
         if self._page != "quiz":
             return None

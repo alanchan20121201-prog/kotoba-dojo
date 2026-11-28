@@ -53,7 +53,7 @@ class BookMixin:
         )
         entry.pack(fill="x", ipady=8)
         tk.Label(
-            search_row, text="輸入漢字、假名或中文即時篩選　·　Esc 回首頁",
+            search_row, text="輸入漢字、假名或中文即時篩選　·　點左側讀生字、右側讀例句　·　Esc 回首頁",
             font=(zh_family(), 9), bg=BG, fg=MUTED,
         ).pack(anchor="w", pady=(6, 0))
         self.search_entry = entry
@@ -80,6 +80,25 @@ class BookMixin:
         self.wrong_only_btn.pack(side="right")
         self.filter_pos = ""
         self.wrong_only = False
+
+        # 熟練度分級（依 Leitner box）
+        level_row = tk.Frame(self.book, bg=BG, padx=30)
+        level_row.pack(fill="x", pady=(4, 0))
+        tk.Label(
+            level_row, text="熟練度", font=(zh_family(), 10), bg=BG, fg=MUTED
+        ).pack(side="left", padx=(0, 6))
+        self.prof_buttons: dict[str, tk.Button] = {}
+        for text, key in (("全部", ""), ("未學", "new"), ("生疏", "weak"),
+                          ("熟悉", "ok"), ("精通", "master")):
+            button = tk.Button(
+                level_row, text=text, font=(zh_family(), 10), bg=BG, fg=MUTED,
+                activebackground=LINE, activeforeground=INK, relief="flat", bd=0,
+                padx=10, pady=3, cursor="hand2", takefocus=0, highlightthickness=0,
+                command=lambda k=key: self._set_level_filter(k),
+            )
+            button.pack(side="left", padx=(0, 4))
+            self.prof_buttons[key] = button
+        self.level_filter = ""
         self._paint_filters()
 
         wrap = tk.Frame(self.book, bg=BG)
@@ -111,6 +130,14 @@ class BookMixin:
                 activebackground=ACCENT if active else LINE,
                 activeforeground="white" if active else INK,
             )
+        for key, button in getattr(self, "prof_buttons", {}).items():
+            active = key == self.level_filter
+            button.configure(
+                bg=ACCENT if active else BG,
+                fg="white" if active else MUTED,
+                activebackground=ACCENT if active else LINE,
+                activeforeground="white" if active else INK,
+            )
         self.wrong_only_btn.configure(
             bg=ACCENT if self.wrong_only else BG,
             fg="white" if self.wrong_only else MUTED,
@@ -120,6 +147,11 @@ class BookMixin:
 
     def _set_filter(self, key: str) -> None:
         self.filter_pos = key
+        self._paint_filters()
+        self._render_book(self.search_var.get())
+
+    def _set_level_filter(self, key: str) -> None:
+        self.level_filter = key
         self._paint_filters()
         self._render_book(self.search_var.get())
 
@@ -144,9 +176,17 @@ class BookMixin:
         index = int(self.book_canvas.canvasy(event.y) // self.ROW_H)
         if 0 <= index < len(self._filtered):
             word = self._filtered[index]
-            target = self._audio_path(word, False) or self._audio_path(word, True)
+            # 點左側讀生字，點右側例句區讀句子
+            example_x = 286
+            target = (
+                self._audio_path(word, True)
+                if self.book_canvas.canvasx(event.x) >= example_x
+                else self._audio_path(word, False)
+            )
+            if target is None:
+                target = self._audio_path(word, False)
             if target is not None:
-                audio.play(target)
+                audio.play(target, rate=self.prog.get("rate", 1.0))
 
     def _schedule_search(self) -> None:
         if self._search_job is not None:
@@ -158,6 +198,9 @@ class BookMixin:
         self._draw_visible()
 
     def _on_wheel(self, event: tk.Event) -> None:
+        if self._page == "home" and hasattr(self, "_home_canvas"):
+            self._home_canvas.yview_scroll(int(-event.delta / 120), "units")
+            return
         if self._page != "book":
             return
         self.book_canvas.yview_scroll(int(-event.delta / 120), "units")
@@ -183,6 +226,21 @@ class BookMixin:
         if self.wrong_only:
             wrong_ids = set(self.prog.get("wrong", []))
             matched = [w for w in matched if w.id in wrong_ids]
+
+        if self.level_filter:
+            records = self.prog.get("words", {})
+            ranges = {"new": None, "weak": (0, 1), "ok": (2, 3), "master": (4, 5)}
+
+            def in_level(word) -> bool:
+                record = records.get(word.id)
+                box = record.get("box", 0) if isinstance(record, dict) else None
+                key = self.level_filter
+                if key == "new":
+                    return box is None
+                low, high = ranges[key]
+                return box is not None and low <= box <= high
+
+            matched = [w for w in matched if in_level(w)]
 
         matched.sort(key=lambda w: w.kana)
         self._filtered = matched
@@ -262,4 +320,20 @@ class BookMixin:
         canvas.create_text(
             286, y + 33, text=word.ex_zh, font=self._f_zh,
             fill=MUTED, anchor="nw", width=wrap_width, tags="row",
+        )
+
+        # 右側熟練度標記
+        record = self.prog.get("words", {}).get(word.id)
+        if isinstance(record, dict):
+            box = int(record.get("box", 0))
+            labels = ("生疏", "生疏", "熟悉", "熟悉", "精通", "精通")
+            colors = ("#cf222e", "#cf222e", "#bf8700", "#bf8700", "#1a7f37", "#1a7f37")
+        else:
+            labels = colors = None
+        canvas.create_text(
+            width - 16, y + 26,
+            text=labels[box] if labels else "未學",
+            font=self._f_zh,
+            fill=colors[box] if colors else MUTED,
+            anchor="e", tags="row",
         )
