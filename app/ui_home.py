@@ -52,7 +52,7 @@ class HomeMixin:
             cell = tk.Frame(stats_row, bg=CARD, highlightthickness=1,
                             highlightbackground=LINE)
             cell.grid(row=0, column=i, sticky="ew", padx=(0, 8) if i < 2 else (0, 0))
-            pad = tk.Frame(cell, bg=CARD, padx=14, pady=10)
+            pad = tk.Frame(cell, bg=CARD, padx=14, pady=14)
             pad.pack(fill="both")
             value = tk.Label(pad, text="–", font=(zh_family(), 32, "bold"), bg=CARD, fg=INK)
             value.pack(anchor="w")
@@ -100,38 +100,34 @@ class HomeMixin:
             button.grid(row=row, column=col, sticky="ew", padx=(0, 8), pady=(0, 7))
             self.mode_cards[mode] = button
 
-        # ---- 工具列 ----
+        # ---- 工具列（單行 4 個） ----
         tools = tk.Frame(box, bg=BG)
-        tools.pack(fill="x", pady=(10, 0))
+        tools.pack(fill="x", pady=(14, 0))
         tool_entries = (
             ("單字簿", self.show_wordbook, "book"),
-            ("自動讀句", self.toggle_auto_read, "auto"),
-            ("語速設定", self.open_speed_panel, "speed"),
-            ("資料管理", self.open_data_menu, "data"),
+            ("設定", self.open_settings_panel, "settings"),
+            ("文法題庫", self.start_grammar, "grammar"),
+            ("資料", self.open_data_menu, "data"),
         )
         self.tool_buttons: dict[str, tk.Button] = {}
         for i, (text, command, key) in enumerate(tool_entries):
             tools.columnconfigure(i, weight=1, uniform="tool")
             button = tk.Button(
-                tools, text=text, font=(zh_family(), 10),
-                bg=BG, fg=MUTED, activebackground="#eef2ff", activeforeground=INK,
-                relief="flat", bd=0, pady=6, cursor="hand2", takefocus=0,
-                highlightthickness=0, command=command,
+                tools, text=text, font=(zh_family(), 11),
+                bg=CARD, fg=INK, activebackground="#eef2ff", activeforeground=INK,
+                relief="flat", bd=0, pady=9, cursor="hand2", takefocus=0,
+                highlightthickness=1, highlightbackground=LINE, command=command,
             )
-            button.grid(row=0, column=i, sticky="ew", padx=(0, 4))
+            button.grid(row=0, column=i, sticky="ew", padx=(0, 7))
             self.tool_buttons[key] = button
 
         self.home_wrong_link = self.mode_cards["wrong"]
-        self.home_auto_link = self.tool_buttons["auto"]
 
     def _update_level_texts(self) -> None:
         name = self.level["name"]
         count = len(self.words)
         self.level_badge.configure(text=f"{name} 單字")
         self.home_sub.configure(text=f"{name} 單字 · {count} 詞 · 漢字上方標假名")
-        self.home_auto_link.configure(
-            text="自動讀句：開" if self.prog.get("auto_read") else "自動讀句：關"
-        )
 
     def toggle_auto_read(self) -> None:
         self.prog["auto_read"] = not bool(self.prog.get("auto_read"))

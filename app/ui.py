@@ -10,6 +10,7 @@ from pathlib import Path
 from tkinter import filedialog, messagebox
 
 from . import backup, importer, progress, srs, stats
+from .grammar import GrammarQuiz, load_bank
 from .quiz import QuestionFactory
 from .ruby import RubyCanvas, jp_family, zh_family
 from .theme import (
@@ -43,6 +44,7 @@ class App(HomeMixin, QuizMixin, BookMixin):
             raise SystemExit(1)
 
         self.factory = QuestionFactory(self.words)
+        self.grammar_quiz = self._load_grammar()
         self.progress_path = self._progress_path()
         self.prog = progress.load(self.progress_path)
         self.prog.setdefault("auto_read", False)
@@ -66,6 +68,27 @@ class App(HomeMixin, QuizMixin, BookMixin):
 
     # ---------- 路徑與級別 ----------
 
+    def _load_grammar(self):
+        """載入目前級別的文法題庫；找不到就回傳 None。"""
+        path = self.data_dir / "grammar" / f"{self.level['id']}.json"
+        if not path.exists():
+            return None
+        try:
+            return GrammarQuiz(load_bank(path))
+        except (OSError, ValueError):
+            return None
+
+    def start_grammar(self) -> None:
+        """進入文法題庫練習。"""
+        if self.grammar_quiz is None:
+            messagebox.showinfo(
+                "文法題庫",
+                "這個級別還沒有文法題庫。\n目前提供 N5。",
+                parent=self.root,
+            )
+            return
+        self.start_mode("grammar")
+
     def _words_path(self) -> Path:
         return self.data_dir / self.level["dir"] / "words.json"
 
@@ -84,6 +107,7 @@ class App(HomeMixin, QuizMixin, BookMixin):
             messagebox.showerror("詞表載入失敗", str(exc), parent=self.root)
             return
         self.factory = QuestionFactory(self.words)
+        self.grammar_quiz = self._load_grammar()
         self.progress_path = self._progress_path()
         self.prog = progress.load(self.progress_path)
         self.prog.setdefault("auto_read", False)
@@ -328,7 +352,7 @@ class App(HomeMixin, QuizMixin, BookMixin):
             activebackground="#eef2ff", activeforeground=INK,
             relief="flat", bd=0, padx=12, pady=6, cursor="hand2", takefocus=0,
             highlightthickness=1, highlightbackground=LINE,
-            command=self.open_speed_panel,
+            command=self.open_settings_panel,
         )
         self.speed_button.pack(side="left", padx=(0, 6))
         tool("更多", self.open_more_menu)
@@ -366,23 +390,57 @@ class App(HomeMixin, QuizMixin, BookMixin):
             rate = float(self.prog.get("rate", 1.0))
             self.speed_button.configure(text=f"語速 {rate:.2f}x")
 
-    def open_speed_panel(self) -> None:
-        """彈出語速滑桿面板，0.5x–1.5x 連續可調並可試聽。"""
+    def open_settings_panel(self) -> None:
+        """設定面板：朗讀生字／例句開關、語速滑桿、試聽。"""
         rate = float(self.prog.get("rate", 1.0))
         win = tk.Toplevel(self.root)
-        win.title("語速設定")
+        win.title("設定")
         win.transient(self.root)
         win.resizable(False, False)
         win.configure(bg=BG)
-        frame = tk.Frame(win, bg=BG, padx=24, pady=18)
+        frame = tk.Frame(win, bg=BG, padx=26, pady=20)
         frame.pack()
+
+        tk.Label(
+            frame, text="語音設定", font=(zh_family(), 15, "bold"), bg=BG, fg=INK
+        ).pack(anchor="w")
+
+        # ---- 朗讀開關 ----
+        word_var = tk.BooleanVar(value=bool(self.prog.get("auto_read_word")))
+        ex_var = tk.BooleanVar(value=bool(self.prog.get("auto_read")))
+
+        def make_check(text: str, var: tk.BooleanVar, key: str):
+            def toggle() -> None:
+                self.prog[key] = bool(var.get())
+                self._mark_dirty()
+                self._update_auto_button()
+                self._update_level_texts()
+
+            return tk.Checkbutton(
+                frame, text=text, variable=var, command=toggle,
+                font=(zh_family(), 11), bg=BG, fg=INK, activebackground=BG,
+                activeforeground=INK, selectcolor=CARD, anchor="w",
+                highlightthickness=0, bd=0, cursor="hand2",
+            )
+
+        make_check("答完自動朗讀生字", word_var, "auto_read_word").pack(
+            fill="x", pady=(10, 0)
+        )
+        make_check("答完自動朗讀例句", ex_var, "auto_read").pack(fill="x", pady=(4, 0))
+
+        tk.Frame(frame, bg=LINE, height=1).pack(fill="x", pady=(14, 0))
+
+        # ---- 語速 ----
+        tk.Label(
+            frame, text="語速", font=(zh_family(), 11, "bold"), bg=BG, fg=MUTED
+        ).pack(anchor="w", pady=(12, 0))
 
         value = tk.DoubleVar(value=rate)
         label = tk.Label(
             frame, text=f"{rate:.2f}x", font=(zh_family(), 14, "bold"),
             bg=BG, fg=ACCENT,
         )
-        label.pack()
+        label.pack(anchor="w")
 
         def on_change(_event=None) -> None:
             value.set(round(float(value.get()), 2))
@@ -396,11 +454,11 @@ class App(HomeMixin, QuizMixin, BookMixin):
         )
         slider.pack(pady=(8, 0))
 
-        def apply(_close: bool = False) -> None:
+        def apply(close: bool = False) -> None:
             self.prog["rate"] = round(float(value.get()), 2)
             self._mark_dirty()
             self._update_speed_button()
-            if _close:
+            if close:
                 win.destroy()
 
         btn_frame = tk.Frame(frame, bg=BG)
@@ -412,8 +470,8 @@ class App(HomeMixin, QuizMixin, BookMixin):
             command=lambda: self.preview_sound(float(value.get())),
         ).pack(side="left")
         tk.Button(
-            btn_frame, text="套用並關閉", font=(zh_family(), 10, "bold"),
-            bg=ACCENT, fg="white", relief="flat", bd=0, padx=14, pady=6,
+            btn_frame, text="完成", font=(zh_family(), 10, "bold"),
+            bg=ACCENT, fg="white", relief="flat", bd=0, padx=20, pady=6,
             cursor="hand2", command=lambda: apply(True),
         ).pack(side="right")
 
@@ -444,13 +502,13 @@ class App(HomeMixin, QuizMixin, BookMixin):
         """依內容實際所需尺寸撐開視窗，相容 100%／125%／150% 系統縮放。"""
         self.root.update_idletasks()
         if getattr(sys, "frozen", False):
-            # 打包版：Windows 會把邏輯尺寸縮放約 0.815，需設大一點
-            # 才能讓 556×766 的內容完整顯示（1100×1000 → 約 897×815 可見）。
-            width = max(1100, self.root.winfo_reqwidth())
-            height = max(1000, self.root.winfo_reqheight())
+            # 打包版：Windows 會把邏輯尺寸縮放約 0.815，
+            # 首頁內容約 940px 高，需 1180 邏輯才完整可見。
+            width = max(1120, self.root.winfo_reqwidth())
+            height = max(1140, self.root.winfo_reqheight())
         else:
-            width = max(960, self.root.winfo_reqwidth())
-            height = max(760, self.root.winfo_reqheight())
+            width = max(1000, self.root.winfo_reqwidth())
+            height = max(900, self.root.winfo_reqheight())
         self.root.geometry(f"{width}x{height}")
 
     def _paint_modes(self) -> None:
@@ -641,6 +699,11 @@ class App(HomeMixin, QuizMixin, BookMixin):
         return srs.interval_label(entry) if (correct and self.mode == "review") else None
 
     def _update_stats(self) -> None:
+        if self.mode == "grammar" and self.grammar_quiz is not None:
+            total = len(self.grammar_quiz.questions)
+            self.stats.configure(text=f"文法　第 {self.index} 題　·　題庫 {total} 題")
+            self._update_daily()
+            return
         answered = self.prog["answered"]
         correct = self.prog["correct"]
         rate = f"{round(correct / answered * 100)}%" if answered else "—"

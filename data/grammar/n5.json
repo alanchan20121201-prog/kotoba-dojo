@@ -1,0 +1,406 @@
+{
+  "level": "n5",
+  "source": "JLPT N5 常見語法點整理（自建題庫，非官方試題）",
+  "points": [
+    {
+      "id": "n5-g01", "pattern": "〜は〜です", "meaning": "～是～",
+      "explanation": "「は」提示主題，讀作 wa；「です」是禮貌判斷句。",
+      "questions": [
+        {"sentence": "わたし＿学生です。", "options": ["は", "が", "を", "に"], "answer": 0, "note": "主題用 は"},
+        {"sentence": "これは本＿。", "options": ["です", "ます", "でした", "だ"], "answer": 0, "note": "名詞肯定用 です"}
+      ]
+    },
+    {
+      "id": "n5-g02", "pattern": "〜は〜ではありません", "meaning": "～不是～",
+      "explanation": "名詞否定用「ではありません」（口語「じゃありません」）。",
+      "questions": [
+        {"sentence": "わたしは先生＿。", "options": ["ではありません", "ではありませんでした", "です", "ます"], "answer": 0, "note": "現在否定"},
+        {"sentence": "ここは駅＿。", "options": ["じゃありません", "じゃありませんか", "です", "でした"], "answer": 0, "note": "口語否定"}
+      ]
+    },
+    {
+      "id": "n5-g03", "pattern": "〜は〜でした", "meaning": "～是～（過去）",
+      "explanation": "名詞過去肯定用「でした」。",
+      "questions": [
+        {"sentence": "きのうは日曜日＿。", "options": ["でした", "です", "ます", "ません"], "answer": 0, "note": "過去式"},
+        {"sentence": "子どものとき、ここは公園＿。", "options": ["でした", "です", "でしたか", "だ"], "answer": 0, "note": "過去式"}
+      ]
+    },
+    {
+      "id": "n5-g04", "pattern": "〜が", "meaning": "主語助詞",
+      "explanation": "「が」標示主語，常與「あります／います／すき／わかります」連用。",
+      "questions": [
+        {"sentence": "机の上に本＿あります。", "options": ["が", "は", "を", "で"], "answer": 0, "note": "存在句主語用 が"},
+        {"sentence": "わたしは日本語＿わかります。", "options": ["が", "を", "に", "で"], "answer": 0, "note": "わかる 前用 が"}
+      ]
+    },
+    {
+      "id": "n5-g05", "pattern": "〜を", "meaning": "賓語助詞",
+      "explanation": "「を」標示動作的直接對象。",
+      "questions": [
+        {"sentence": "毎朝、パン＿食べます。", "options": ["を", "が", "は", "に"], "answer": 0, "note": "吃的對象用 を"},
+        {"sentence": "日曜日に映画＿見ました。", "options": ["を", "が", "で", "へ"], "answer": 0, "note": "看的對象用 を"}
+      ]
+    },
+    {
+      "id": "n5-g06", "pattern": "〜に", "meaning": "時間／方向／對象",
+      "explanation": "「に」表示具體時間點、動作方向或存在的場所。",
+      "questions": [
+        {"sentence": "七時＿起きます。", "options": ["に", "で", "を", "が"], "answer": 0, "note": "時間點用 に"},
+        {"sentence": "友達＿手紙を書きます。", "options": ["に", "を", "で", "が"], "answer": 0, "note": "對象用 に"}
+      ]
+    },
+    {
+      "id": "n5-g07", "pattern": "〜で", "meaning": "場所／手段",
+      "explanation": "「で」表示動作發生的場所或使用的手段、工具。",
+      "questions": [
+        {"sentence": "図書館＿勉強します。", "options": ["で", "に", "を", "へ"], "answer": 0, "note": "動作場所用 で"},
+        {"sentence": "バス＿学校へ行きます。", "options": ["で", "に", "を", "が"], "answer": 0, "note": "手段用 で"}
+      ]
+    },
+    {
+      "id": "n5-g08", "pattern": "〜へ", "meaning": "移動方向",
+      "explanation": "「へ」表示移動的方向，讀作 e。",
+      "questions": [
+        {"sentence": "あした、日本＿行きます。", "options": ["へ", "で", "を", "が"], "answer": 0, "note": "方向用 へ"},
+        {"sentence": "うち＿帰ります。", "options": ["へ", "で", "に", "を"], "answer": 0, "note": "方向用 へ"}
+      ]
+    },
+    {
+      "id": "n5-g09", "pattern": "〜も", "meaning": "也",
+      "explanation": "「も」表示「也」，取代「は／が／を」。",
+      "questions": [
+        {"sentence": "わたしは学生です。田中さん＿学生です。", "options": ["も", "は", "が", "の"], "answer": 0, "note": "同樣情況用 も"},
+        {"sentence": "コーヒー＿飲みますか。", "options": ["も", "を", "が", "に"], "answer": 0, "note": "也喝用 も"}
+      ]
+    },
+    {
+      "id": "n5-g10", "pattern": "〜の", "meaning": "所屬／修飾",
+      "explanation": "「の」連接名詞，表示所屬或修飾。",
+      "questions": [
+        {"sentence": "これはわたし＿本です。", "options": ["の", "が", "は", "を"], "answer": 0, "note": "所屬用 の"},
+        {"sentence": "日本語＿先生は田中さんです。", "options": ["の", "が", "を", "に"], "answer": 0, "note": "修飾名詞"}
+      ]
+    },
+    {
+      "id": "n5-g11", "pattern": "〜と", "meaning": "和／引用",
+      "explanation": "「と」連接名詞表示「和」，或引用說話內容。",
+      "questions": [
+        {"sentence": "わたしは友達＿映画を見ました。", "options": ["と", "に", "で", "を"], "answer": 0, "note": "一起用 と"},
+        {"sentence": "「おはよう」＿言いました。", "options": ["と", "を", "が", "に"], "answer": 0, "note": "引用用 と"}
+      ]
+    },
+    {
+      "id": "n5-g12", "pattern": "〜や〜など", "meaning": "～和～等等",
+      "explanation": "「や」列舉名詞，暗示還有其他；「など」表示等等。",
+      "questions": [
+        {"sentence": "かばんの中に本＿ノートがあります。", "options": ["や", "と", "も", "の"], "answer": 0, "note": "列舉用 や"},
+        {"sentence": "果物＿バナナやリンゴを買いました。", "options": ["は", "の", "を", "に"], "answer": 0, "note": "主題用 は"}
+      ]
+    },
+    {
+      "id": "n5-g13", "pattern": "〜から", "meaning": "從／因為",
+      "explanation": "「から」表示起點（時間、場所）或原因。",
+      "questions": [
+        {"sentence": "授業は九時＿始まります。", "options": ["から", "まで", "に", "で"], "answer": 0, "note": "起點用 から"},
+        {"sentence": "寒いです＿、まどを閉めてください。", "options": ["から", "まで", "より", "ほど"], "answer": 0, "note": "原因用 から"}
+      ]
+    },
+    {
+      "id": "n5-g14", "pattern": "〜まで", "meaning": "到",
+      "explanation": "「まで」表示終點（時間、場所）。",
+      "questions": [
+        {"sentence": "五時＿働きます。", "options": ["まで", "から", "に", "で"], "answer": 0, "note": "終點用 まで"},
+        {"sentence": "駅＿歩きます。", "options": ["まで", "から", "を", "が"], "answer": 0, "note": "終點用 まで"}
+      ]
+    },
+    {
+      "id": "n5-g15", "pattern": "〜ます／〜ました／〜ません", "meaning": "動詞敬體",
+      "explanation": "動詞敬體：肯定 ます、過去 ました、否定 ません。",
+      "questions": [
+        {"sentence": "毎日、日本語を勉強し＿。", "options": ["ます", "ました", "ません", "でした"], "answer": 0, "note": "現在肯定"},
+        {"sentence": "きのうは勉強し＿。", "options": ["ました", "ます", "ません", "です"], "answer": 0, "note": "過去肯定"}
+      ]
+    },
+    {
+      "id": "n5-g16", "pattern": "〜ませんでした", "meaning": "沒有～（過去否定）",
+      "explanation": "動詞過去否定用「ませんでした」。",
+      "questions": [
+        {"sentence": "きのうは映画を見＿。", "options": ["ませんでした", "ません", "ました", "ます"], "answer": 0, "note": "過去否定"},
+        {"sentence": "朝ご飯を食べ＿。", "options": ["ませんでした", "ません", "ました", "です"], "answer": 0, "note": "過去否定"}
+      ]
+    },
+    {
+      "id": "n5-g17", "pattern": "〜てください", "meaning": "請～",
+      "explanation": "動詞て形 + ください，表示請求。",
+      "questions": [
+        {"sentence": "ここに名前を書い＿。", "options": ["てください", "てくださいました", "ています", "てあります"], "answer": 0, "note": "請求用 てください"},
+        {"sentence": "少し待っ＿。", "options": ["てください", "ています", "てから", "てもいい"], "answer": 0, "note": "請求用 てください"}
+      ]
+    },
+    {
+      "id": "n5-g18", "pattern": "〜ています", "meaning": "正在～／狀態",
+      "explanation": "動詞て形 + います，表示進行或狀態。",
+      "questions": [
+        {"sentence": "今、本を読ん＿。", "options": ["でいます", "でください", "でから", "でもいい"], "answer": 0, "note": "進行用 ています"},
+        {"sentence": "田中さんは東京に住ん＿。", "options": ["でいます", "でください", "でいました", "でいません"], "answer": 0, "note": "狀態用 ています"}
+      ]
+    },
+    {
+      "id": "n5-g19", "pattern": "〜たい", "meaning": "想要～",
+      "explanation": "動詞ます形去ます + たい，表示第一人稱願望。",
+      "questions": [
+        {"sentence": "水が飲み＿です。", "options": ["たい", "たく", "たかった", "たくない"], "answer": 0, "note": "現在願望"},
+        {"sentence": "日本へ行き＿です。", "options": ["たい", "ます", "ました", "ません"], "answer": 0, "note": "願望用 たい"}
+      ]
+    },
+    {
+      "id": "n5-g20", "pattern": "〜ないでください", "meaning": "請不要～",
+      "explanation": "動詞ない形 + でください，表示禁止請求。",
+      "questions": [
+        {"sentence": "ここで写真を撮ら＿。", "options": ["ないでください", "ないください", "なくてください", "ないでいます"], "answer": 0, "note": "請勿用 ないでください"},
+        {"sentence": "窓を開け＿。", "options": ["ないでください", "ないください", "てください", "ないでいます"], "answer": 0, "note": "請勿用 ないでください"}
+      ]
+    },
+    {
+      "id": "n5-g21", "pattern": "〜てもいいです", "meaning": "可以～",
+      "explanation": "動詞て形 + もいいです，表示許可。",
+      "questions": [
+        {"sentence": "ここに座っ＿か。", "options": ["てもいいです", "てはいけません", "ています", "てください"], "answer": 0, "note": "許可用 てもいい"},
+        {"sentence": "この本を借り＿。", "options": ["てもいいです", "てはいけません", "てください", "ています"], "answer": 0, "note": "許可用 てもいい"}
+      ]
+    },
+    {
+      "id": "n5-g22", "pattern": "〜てはいけません", "meaning": "不可以～",
+      "explanation": "動詞て形 + はいけません，表示禁止。",
+      "questions": [
+        {"sentence": "ここに入っ＿。", "options": ["てはいけません", "てもいいです", "てください", "ています"], "answer": 0, "note": "禁止用 てはいけません"},
+        {"sentence": "授業中に話し＿。", "options": ["てはいけません", "てもいいです", "てください", "ています"], "answer": 0, "note": "禁止用 てはいけません"}
+      ]
+    },
+    {
+      "id": "n5-g23", "pattern": "〜たことがある", "meaning": "曾經～",
+      "explanation": "動詞た形 + ことがある，表示經驗。",
+      "questions": [
+        {"sentence": "富士山に登っ＿。", "options": ["たことがあります", "ることがあります", "たことがいました", "たことがありません"], "answer": 0, "note": "經驗用 たことがある"},
+        {"sentence": "すしを食べ＿。", "options": ["たことがあります", "ることがあります", "たことがいました", "たことがありません"], "answer": 0, "note": "經驗用 たことがある"}
+      ]
+    },
+    {
+      "id": "n5-g24", "pattern": "〜まえに", "meaning": "～之前",
+      "explanation": "動詞辭書形 + まえに，表示在做某事之前。",
+      "questions": [
+        {"sentence": "寝る＿、歯を磨きます。", "options": ["まえに", "あとで", "ながら", "から"], "answer": 0, "note": "之前用 まえに"},
+        {"sentence": "食べる＿、手を洗います。", "options": ["まえに", "あとで", "ながら", "まで"], "answer": 0, "note": "之前用 まえに"}
+      ]
+    },
+    {
+      "id": "n5-g25", "pattern": "〜あとで", "meaning": "～之後",
+      "explanation": "動詞た形 + あとで，表示在做某事之後。",
+      "questions": [
+        {"sentence": "ご飯を食べた＿、散歩します。", "options": ["あとで", "まえに", "ながら", "から"], "answer": 0, "note": "之後用 あとで"},
+        {"sentence": "仕事が終わった＿、電話します。", "options": ["あとで", "まえに", "ながら", "まで"], "answer": 0, "note": "之後用 あとで"}
+      ]
+    },
+    {
+      "id": "n5-g26", "pattern": "〜ながら", "meaning": "一邊～一邊～",
+      "explanation": "動詞ます形去ます + ながら，表示同時進行。",
+      "questions": [
+        {"sentence": "音楽を聞き＿勉強します。", "options": ["ながら", "まえに", "あとで", "から"], "answer": 0, "note": "同時用 ながら"},
+        {"sentence": "コーヒーを飲み＿話します。", "options": ["ながら", "まえに", "あとで", "まで"], "answer": 0, "note": "同時用 ながら"}
+      ]
+    },
+    {
+      "id": "n5-g27", "pattern": "〜ほうがいい", "meaning": "最好～",
+      "explanation": "動詞た形／ない形 + ほうがいい，表示建議。",
+      "questions": [
+        {"sentence": "早く寝た＿ですよ。", "options": ["ほうがいい", "ことがある", "つもりだ", "でしょう"], "answer": 0, "note": "建議用 ほうがいい"},
+        {"sentence": "お酒を飲まない＿ですよ。", "options": ["ほうがいい", "ことがある", "つもりだ", "でしょう"], "answer": 0, "note": "建議用 ほうがいい"}
+      ]
+    },
+    {
+      "id": "n5-g28", "pattern": "〜すぎる", "meaning": "太過～",
+      "explanation": "形容詞／動詞ます形去ます + すぎる，表示過度。",
+      "questions": [
+        {"sentence": "この料理は辛＿です。", "options": ["すぎます", "すぎました", "すぎません", "すぎて"], "answer": 0, "note": "過度用 すぎる"},
+        {"sentence": "昨日は飲み＿ました。", "options": ["すぎ", "すぎる", "すぎて", "すぎない"], "answer": 0, "note": "過度用 すぎる"}
+      ]
+    },
+    {
+      "id": "n5-g29", "pattern": "〜んです", "meaning": "（說明原因）",
+      "explanation": "「んです」用於說明情況或尋求解釋，常接在普通形後。",
+      "questions": [
+        {"sentence": "どうして遅れた＿か。", "options": ["んですか", "ですか", "ますか", "でしたか"], "answer": 0, "note": "詢問原因用 んですか"},
+        {"sentence": "実は、頭が痛い＿。", "options": ["んです", "です", "ます", "でした"], "answer": 0, "note": "說明用 んです"}
+      ]
+    },
+    {
+      "id": "n5-g30", "pattern": "〜ので", "meaning": "因為～",
+      "explanation": "「ので」表示原因，比「から」客氣。",
+      "questions": [
+        {"sentence": "雨が降っている＿、出かけません。", "options": ["ので", "から", "まで", "より"], "answer": 0, "note": "原因用 ので"},
+        {"sentence": "忙しい＿、行けません。", "options": ["ので", "のに", "まで", "ほど"], "answer": 0, "note": "原因用 ので"}
+      ]
+    },
+    {
+      "id": "n5-g31", "pattern": "〜のがすき／じょうず", "meaning": "喜歡／擅長做～",
+      "explanation": "動詞辭書形 + のがすき／じょうず／へた。",
+      "questions": [
+        {"sentence": "わたしは歌う＿すきです。", "options": ["のが", "のを", "のに", "のは"], "answer": 0, "note": "好き的對象用 のが"},
+        {"sentence": "田中さんは料理を作る＿じょうずです。", "options": ["のが", "のを", "のに", "のへ"], "answer": 0, "note": "擅長用 のが"}
+      ]
+    },
+    {
+      "id": "n5-g32", "pattern": "〜より〜のほうが", "meaning": "～比～更～",
+      "explanation": "A より B のほうが + 形容詞，表示比較。",
+      "questions": [
+        {"sentence": "夏＿冬のほうがすきです。", "options": ["より", "ほど", "だけ", "しか"], "answer": 0, "note": "比較用 より"},
+        {"sentence": "バス＿電車のほうが速いです。", "options": ["より", "ほど", "まで", "から"], "answer": 0, "note": "比較用 より"}
+      ]
+    },
+    {
+      "id": "n5-g33", "pattern": "〜のなかで〜がいちばん", "meaning": "在～之中最～",
+      "explanation": "範圍 + のなかで + 最上級。",
+      "questions": [
+        {"sentence": "果物＿なかで、りんごがいちばんすきです。", "options": ["の", "が", "を", "に"], "answer": 0, "note": "のなかで"},
+        {"sentence": "クラス＿田中さんがいちばん背が高いです。", "options": ["で", "に", "を", "が"], "answer": 0, "note": "範圍用 で"}
+      ]
+    },
+    {
+      "id": "n5-g34", "pattern": "〜にいく", "meaning": "去做～",
+      "explanation": "動詞ます形去ます + にいく，表示去的目的。",
+      "questions": [
+        {"sentence": "映画を見＿行きます。", "options": ["に", "を", "が", "で"], "answer": 0, "note": "目的用 に"},
+        {"sentence": "昼ご飯を食べ＿行きます。", "options": ["に", "を", "へ", "が"], "answer": 0, "note": "目的用 に"}
+      ]
+    },
+    {
+      "id": "n5-g35", "pattern": "〜がいます／あります", "meaning": "有（人／物）",
+      "explanation": "有生命用 います，無生命用 あります。",
+      "questions": [
+        {"sentence": "教室に学生＿います。", "options": ["が", "は", "を", "に"], "answer": 0, "note": "存在主語用 が"},
+        {"sentence": "机の上に本＿あります。", "options": ["が", "は", "を", "で"], "answer": 0, "note": "存在主語用 が"}
+      ]
+    },
+    {
+      "id": "n5-g36", "pattern": "〜たり〜たりします", "meaning": "又是～又是～",
+      "explanation": "動詞た形 + り + 動詞た形 + りします，列舉動作。",
+      "questions": [
+        {"sentence": "日曜日は本を読ん＿、音楽を聞いたりします。", "options": ["だり", "たり", "なり", "かり"], "answer": 0, "note": "列舉用 たり"},
+        {"sentence": "休みの日は掃除し＿、洗濯したりします。", "options": ["たり", "だり", "なり", "かり"], "answer": 0, "note": "列舉用 たり"}
+      ]
+    },
+    {
+      "id": "n5-g37", "pattern": "〜でしょう", "meaning": "大概～吧",
+      "explanation": "普通形 + でしょう，表示推測。",
+      "questions": [
+        {"sentence": "あしたは雨＿。", "options": ["でしょう", "ですか", "ました", "ません"], "answer": 0, "note": "推測用 でしょう"},
+        {"sentence": "彼はもう帰った＿。", "options": ["でしょう", "ですか", "ました", "ません"], "answer": 0, "note": "推測用 でしょう"}
+      ]
+    },
+    {
+      "id": "n5-g38", "pattern": "〜ませんか", "meaning": "要不要～？",
+      "explanation": "動詞ます形 + ませんか，表示邀請。",
+      "questions": [
+        {"sentence": "一緒に映画を見＿か。", "options": ["ません", "ます", "ました", "ましょう"], "answer": 0, "note": "邀請用 ませんか"},
+        {"sentence": "お茶を飲み＿か。", "options": ["ません", "ます", "ました", "ましょう"], "answer": 0, "note": "邀請用 ませんか"}
+      ]
+    },
+    {
+      "id": "n5-g39", "pattern": "〜ましょう", "meaning": "一起～吧",
+      "explanation": "動詞ます形去ます + ましょう，表示提議一起做。",
+      "questions": [
+        {"sentence": "そろそろ帰り＿。", "options": ["ましょう", "ませんか", "ますか", "ました"], "answer": 0, "note": "提議用 ましょう"},
+        {"sentence": "一緒に昼ご飯を食べ＿。", "options": ["ましょう", "ませんか", "ますか", "ました"], "answer": 0, "note": "提議用 ましょう"}
+      ]
+    },
+    {
+      "id": "n5-g40", "pattern": "〜まだ〜ていません", "meaning": "還沒～",
+      "explanation": "まだ + て形 + いません，表示尚未完成。",
+      "questions": [
+        {"sentence": "まだ宿題をし＿。", "options": ["ていません", "ています", "てください", "てもいい"], "answer": 0, "note": "尚未用 ていません"},
+        {"sentence": "まだ昼ご飯を食べ＿。", "options": ["ていません", "ています", "てください", "ました"], "answer": 0, "note": "尚未用 ていません"}
+      ]
+    },
+    {
+      "id": "n5-g41", "pattern": "〜だけ", "meaning": "只有～",
+      "explanation": "名詞／數量 + だけ，表示限定。",
+      "questions": [
+        {"sentence": "りんごを一つ＿買いました。", "options": ["だけ", "しか", "ほど", "より"], "answer": 0, "note": "限定用 だけ"},
+        {"sentence": "日曜日＿休みです。", "options": ["だけ", "しか", "ほど", "まで"], "answer": 0, "note": "限定用 だけ"}
+      ]
+    },
+    {
+      "id": "n5-g42", "pattern": "〜しか〜ない", "meaning": "只有～（否定呼應）",
+      "explanation": "名詞 + しか + 否定，表示「只有」。",
+      "questions": [
+        {"sentence": "水＿ありません。", "options": ["しか", "だけ", "ほど", "より"], "answer": 0, "note": "しか 配否定"},
+        {"sentence": "千円＿持っていません。", "options": ["しか", "だけ", "ほど", "まで"], "answer": 0, "note": "しか 配否定"}
+      ]
+    },
+    {
+      "id": "n5-g43", "pattern": "〜くらい", "meaning": "大約～",
+      "explanation": "數量 + くらい／ぐらい，表示大約。",
+      "questions": [
+        {"sentence": "駅まで十分＿かかります。", "options": ["くらい", "しか", "だけ", "ほど"], "answer": 0, "note": "大約用 くらい"},
+        {"sentence": "三十人＿来ました。", "options": ["ぐらい", "しか", "だけ", "より"], "answer": 0, "note": "大約用 ぐらい"}
+      ]
+    },
+    {
+      "id": "n5-g44", "pattern": "〜なる", "meaning": "變成～",
+      "explanation": "い形容詞去い + く／な形容詞 + に + なる，表示變化。",
+      "questions": [
+        {"sentence": "寒く＿ました。", "options": ["なり", "なります", "なって", "なる"], "answer": 0, "note": "い形容詞變化用 く+なる"},
+        {"sentence": "先生＿なりたいです。", "options": ["に", "を", "が", "で"], "answer": 0, "note": "名詞變化用 に+なる"}
+      ]
+    },
+    {
+      "id": "n5-g45", "pattern": "〜にする", "meaning": "決定～",
+      "explanation": "名詞 + にする，表示選擇或決定。",
+      "questions": [
+        {"sentence": "飲み物はコーヒー＿します。", "options": ["に", "を", "が", "で"], "answer": 0, "note": "決定用 に+する"},
+        {"sentence": "この本＿します。", "options": ["に", "を", "が", "へ"], "answer": 0, "note": "決定用 に+する"}
+      ]
+    },
+    {
+      "id": "n5-g46", "pattern": "〜てから", "meaning": "～之後才",
+      "explanation": "動詞て形 + から，表示先做某事再做另一件。",
+      "questions": [
+        {"sentence": "手を洗っ＿、ご飯を食べます。", "options": ["てから", "まえに", "ながら", "ても"], "answer": 0, "note": "先後用 てから"},
+        {"sentence": "宿題をし＿、遊びに行きます。", "options": ["てから", "まえに", "ながら", "ても"], "answer": 0, "note": "先後用 てから"}
+      ]
+    },
+    {
+      "id": "n5-g47", "pattern": "〜つもり", "meaning": "打算～",
+      "explanation": "動詞辭書形 + つもりです，表示打算。",
+      "questions": [
+        {"sentence": "来年、日本へ行く＿です。", "options": ["つもり", "はず", "こと", "もの"], "answer": 0, "note": "打算用 つもり"},
+        {"sentence": "毎日、日本語を勉強する＿です。", "options": ["つもり", "はず", "こと", "もの"], "answer": 0, "note": "打算用 つもり"}
+      ]
+    },
+    {
+      "id": "n5-g48", "pattern": "〜か〜", "meaning": "～或～",
+      "explanation": "名詞 + か + 名詞，表示選擇其一。",
+      "questions": [
+        {"sentence": "コーヒー＿お茶を飲みますか。", "options": ["か", "と", "や", "も"], "answer": 0, "note": "選擇用 か"},
+        {"sentence": "電車＿バスで行きます。", "options": ["か", "と", "や", "も"], "answer": 0, "note": "選擇用 か"}
+      ]
+    },
+    {
+      "id": "n5-g49", "pattern": "〜が〜", "meaning": "但是～",
+      "explanation": "接續助詞「が」連接兩個對比子句。",
+      "questions": [
+        {"sentence": "日本語は難しいですが、面白い＿。", "options": ["です", "ます", "でした", "ません"], "answer": 0, "note": "が 表轉折"},
+        {"sentence": "雨が降っています＿、出かけます。", "options": ["が", "から", "ので", "まで"], "answer": 0, "note": "が 表轉折"}
+      ]
+    },
+    {
+      "id": "n5-g50", "pattern": "〜てあります", "meaning": "已經～著（狀態）",
+      "explanation": "他動詞て形 + あります，表示某人做過後留下的狀態。",
+      "questions": [
+        {"sentence": "窓が開け＿。", "options": ["てあります", "ています", "てください", "てしまいます"], "answer": 0, "note": "状態用 てあります"},
+        {"sentence": "壁に絵が掛け＿。", "options": ["てあります", "ています", "てください", "てしまいます"], "answer": 0, "note": "状態用 てあります"}
+      ]
+    }
+  ]
+}

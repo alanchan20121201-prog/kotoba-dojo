@@ -47,6 +47,21 @@ class QuizMixin:
             self.question = self.factory.next(None, only_ids=set(due[:40]))
         elif self.mode == "cloze_choice":
             self.question = self.factory.next("cloze_choice")
+        elif self.mode == "grammar":
+            item = self.grammar_quiz.next()
+            if item is None:
+                self._show_empty("grammar")
+                return
+            options, answer_index = self.grammar_quiz.shuffle_options(item)
+            word = SimpleNamespace(
+                id="", segments=(), kana=item.pattern, meaning=item.meaning,
+                ex_jp=item.explanation, ex_zh="",
+            )
+            self.question = SimpleNamespace(
+                direction="grammar", word=word, options=options,
+                answer_index=answer_index, answer_text=options[answer_index],
+                prompt=item.sentence, grammar=item,
+            )
         else:
             self.question = self.factory.next(None if self.mode == "mixed" else self.mode)
 
@@ -55,7 +70,12 @@ class QuizMixin:
 
         q = self.question
         self.zh_text.configure(font=(zh_family(), 32))
-        if q.direction == "cloze_choice":
+        if q.direction == "grammar":
+            self.hint.configure(text="選擇正確的詞填入（JLPT 文法）")
+            self.ruby_big.pack_forget()
+            self.zh_text.configure(text=q.prompt, font=(jp_family(), 22))
+            self.zh_text.pack(fill="both", expand=True)
+        elif q.direction == "cloze_choice":
             self.hint.configure(text="选出填入空格的词（JLPT 文法填空）")
             self.ruby_big.pack_forget()
             self.zh_text.configure(text=q.prompt, font=(jp_family(), 22))
@@ -96,6 +116,9 @@ class QuizMixin:
         if mode == "review":
             self.hint.configure(text="間隔複習")
             title, note = "目前沒有到期的複習", "排定的複習時間還沒到，先去練新詞吧"
+        elif mode == "grammar":
+            self.hint.configure(text="文法題庫")
+            title, note = "這個級別沒有文法題目", "目前提供 N5 文法題庫"
         else:
             self.hint.configure(text="錯題本")
             title, note = "目前沒有錯題", "先去做幾題，答錯的題目會自動收進來"
@@ -259,6 +282,23 @@ class QuizMixin:
     def _finish(self, correct: bool, answer_text: str) -> None:
         self.locked = True
         q = self.question
+
+        # 文法題：只顯示語法點與解說，不記單字進度
+        if getattr(q, "grammar", None) is not None:
+            item = q.grammar
+            self.ruby_small.pack_forget()
+            self.meta.configure(text=f"{item.pattern}　·　{item.meaning}")
+            self.example.configure(text=item.explanation)
+            self.speak_button.pack_forget()
+            self.speak_word_button.pack_forget()
+            self.replay_button.pack_forget()
+            if correct:
+                self.feedback.configure(text=f"正確　{item.pattern}", fg=OK_FG)
+            else:
+                self.feedback.configure(
+                    text=f"錯了，正確答案是「{answer_text}」", fg=NG_FG
+                )
+            return
 
         self.ruby_small.show(q.word.segments)
         self.meta.configure(text=f"{q.word.kana}   ·   {q.word.meaning}")
