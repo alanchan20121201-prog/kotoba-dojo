@@ -20,11 +20,9 @@
 
 ## 桌面版
 
-```
-release/KotobaDojo/KotobaDojo.exe
-```
+下載：https://github.com/alanchan20121201-prog/kotoba-dojo/releases/latest
 
-Windows 10/11，免安裝。**必須保留整個資料夾**（`_internal` 不見就開不起來）。
+解壓後執行 `KotobaDojo/KotobaDojo.exe`。Windows 10/11，免安裝。**必須保留整個資料夾**（`_internal` 不見就開不起來）。zip 已內嵌完整 N5 語音包（1720 個 MP3）。
 
 ## 手機版
 

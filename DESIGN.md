@@ -381,6 +381,7 @@ data/
 - GitHub：`https://github.com/alanchan20121201-prog/kotoba-dojo`
 - 手機版（GitHub Pages）：`https://alanchan20121201-prog.github.io/kotoba-dojo/`
 - Release（Windows zip）：`https://github.com/alanchan20121201-prog/kotoba-dojo/releases/tag/v1.5.0`
+- v1.7.0（語音包與介面重構）：`https://github.com/alanchan20121201-prog/kotoba-dojo/releases/tag/v1.7.0`
 
 ---
 
