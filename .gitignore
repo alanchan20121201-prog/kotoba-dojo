@@ -12,6 +12,9 @@ dist/
 # 發佈產物（走 GitHub Releases）
 release/
 
+# 音檔（體積大，走 Release）
+data/*/audio/
+
 # 使用者資料
 data/*/progress.json
 data/*/reports.log

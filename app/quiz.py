@@ -69,19 +69,31 @@ class QuestionFactory:
         candidates = [w for w in source if w.id not in self.recent] or source
         target = self.rng.choice(candidates)
 
-        # 同义词绝不能当干扰项，否则会出现两个正确答案
+        # 同义词绝不能当干扰项，否则会出现两个正确答案；
+        # 共享例句的詞也排掉，避免「看例句就知道答案」的錯覺。
         pool = [
             w
             for w in self.words
-            if w.id != target.id and not (w.meaning_keys & target.meaning_keys)
+            if w.id != target.id
+            and not (w.meaning_keys & target.meaning_keys)
+            and not (w.ex_jp and w.ex_jp == target.ex_jp)
         ]
         if direction == "zh2jp":
             pool = [w for w in pool if w.written != target.written]
         if len(pool) < 3:
             return None
 
+        # 干擾項品質：同詞性優先，其次長度接近，
+        # 才不會出現一看就不可能的選項。
         same_pos = [w for w in pool if w.pos == target.pos]
-        picks = self.rng.sample(same_pos, 3) if len(same_pos) >= 3 else self.rng.sample(pool, 3)
+        near = [w for w in same_pos if abs(len(w.kana) - len(target.kana)) <= 2]
+        if len(near) >= 3:
+            picks = self.rng.sample(near, 3)
+        elif len(same_pos) >= 3:
+            picks = self.rng.sample(same_pos, 3)
+        else:
+            near_pool = [w for w in pool if abs(len(w.kana) - len(target.kana)) <= 2]
+            picks = self.rng.sample(near_pool if len(near_pool) >= 3 else pool, 3)
 
         text = (lambda w: w.meaning) if direction == "jp2zh" else (lambda w: w.written)
         options = [text(target)] + [text(w) for w in picks]

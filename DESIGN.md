@@ -381,3 +381,44 @@ data/
 - GitHub：`https://github.com/alanchan20121201-prog/kotoba-dojo`
 - 手機版（GitHub Pages）：`https://alanchan20121201-prog.github.io/kotoba-dojo/`
 - Release（Windows zip）：`https://github.com/alanchan20121201-prog/kotoba-dojo/releases/tag/v1.5.0`
+
+---
+
+## 18. 語音包與介面重構（v1.7）
+
+### 新增
+
+| 功能 | 實作 |
+|---|---|
+| 本機 MP3 朗讀 | `app/audio.py` 用 Windows MCI（`winmm`），每次獨立 alias，背景播放不阻塞 UI；完全不需要第三方套件 |
+| 語音包產生 | `tools/build_audio.py`：VOICEVOX Engine（No.7 / アナウンス，speaker 30）→ EQ（350 Hz −2 dB、3500 Hz +3 dB、8000 Hz +2 dB）→ 兩段式 loudnorm −16 LUFS → 64 kbps / 24 kHz MP3；manifest hash 可中斷續跑 |
+| 聽寫模式 | 從有單字音檔的詞抽題，播放單字後打字作答；「重聽」按鈕可再聽一次；漢字或假名都接受 |
+| 答完自動朗讀 | `progress.json` 加 `auto_read` 開關；答對答錯都自動播一次例句音檔，首頁與頁尾都能切換 |
+| 自訂詞表匯入 | `app/importer.py` 支援 JSON / CSV（有無表頭皆可）/ 純文字；寫入 `data/custom/` 並自動在 `levels.json` 註冊 |
+| 單字簿篩選 | 詞性（全部／名詞／動詞／い／な／副詞／其他）與「只看錯題」；與即時搜尋可疊加 |
+| 進度備份還原 | `app/backup.py`：把所有級別的 `progress.json` 裝進 zip；還原前先完整驗證，避免寫到一半失敗 |
+
+### 刪除
+
+- 即時系統朗讀：`app/tts.py` 與所有 SAPI 探測／播放呼叫
+- `data/_parts/`、`tools/build_words.py`、`data/_audit.txt`、`data/n4/_src.json`
+- 「匯出學習記錄 CSV」與「單字簿 HTML 匯出」
+
+### 優化
+
+- `ui.py` 從 1168 行拆成 `ui.py` + `ui_home.py` + `ui_quiz.py` + `ui_book.py`，共用的樣式常數移到 `theme.py`
+- 進度寫檔改 debounce：答題先標 dirty，500 ms 後或切頁／關窗時才寫，不再每一題都重寫 JSON
+- 單字簿改懶建立：首次開啟才建立 Canvas 與字型，縮短啟動時間
+- 干擾項品質：排除共享例句的詞，同詞性優先，其次假名長度接近（差 ≤ 2）
+- 單字簿搜尋：`_drawn_key` 加入列表 identity，避免 lucent 重繪；仍只畫可視範圍
+
+### 本輪修的 bug
+
+| 現象 | 原因 | 修法 |
+|---|---|---|
+| 語音檔生成到第 50 條被 safe-delete 擋住 | 每條都 `unlink(_tmp.wav)` | 共用同一個暫存檔反复覆寫，最後才刪 |
+| w0089 / w0093 / w0094 編碼失敗 | VOICEVOX 對特定詞產生靜音，`measured_I=-inf` 超出 loudnorm 範圍 | 改為數值有效性檢查，無效時退回單段 loudnorm |
+| 聽寫模式「重聽」按鈕跑到輸入框右邊 | `pack()` 順序在 entry 之後 | 改用 `before=self.answer_entry` |
+| 匯入 CSV 沒有表頭時第一列被吃掉 | `DictReader` 永遠把首列當表頭 | 改用手動偵測，並依欄數／假名判斷欄位 |
+| 缺少 `levels.json` 時匯入失敗 | `install()` 直接讀檔 | 補一個預設 manifest |
+| 懶建立單字簿後 `show_home()` 找不到 `_search_job` | 屬性還沒建立 | `__init__` 先給初始值 `None` |
