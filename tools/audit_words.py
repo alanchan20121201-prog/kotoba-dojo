@@ -1,8 +1,9 @@
-"""詞表審核：自動檢查可疑條目，並輸出完整清單供人工過目。
+"""詞表審核：自動檢查可疑條目。
 
 用法：
-    python tools/audit_words.py            # 只印問題
-    python tools/audit_words.py --dump     # 另存 data/_audit.txt 全表
+    python tools/audit_words.py                    # 檢查 N5
+    python tools/audit_words.py --level n4         # 檢查 N4
+    python tools/audit_words.py --full             # 同時列出完整詞表
 """
 
 from __future__ import annotations
@@ -30,7 +31,12 @@ POS_OK = {"名詞", "動詞", "い形容詞", "な形容詞", "副詞", "接續�
 
 
 def main() -> None:
-    data = json.loads((ROOT / "data" / "words_n5.json").read_text(encoding="utf-8"))
+    level = "n5"
+    if "--level" in sys.argv:
+        index = sys.argv.index("--level")
+        if index + 1 < len(sys.argv):
+            level = sys.argv[index + 1]
+    data = json.loads((ROOT / "data" / level / "words.json").read_text(encoding="utf-8"))
     words = data["words"]
 
     problems: list[str] = []
@@ -81,12 +87,13 @@ def main() -> None:
     for p in problems:
         print("  -", p)
 
-    if "--dump" in sys.argv:
-        out = []
+    if "--full" in sys.argv:
+        print("\n完整詞表：")
         for w in words:
-            out.append(f"{w['id']} | {w['display']:<18} | {w['kana']:<14} | {w['meaning']:<10} | {w['pos']}")
-        (ROOT / "data" / "_audit.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
-        print(f"\n全表已寫入 data/_audit.txt（{len(out)} 行）")
+            print(
+                f"{w['id']} | {w['display']:<18} | {w['kana']:<14} "
+                f"| {w['meaning']:<10} | {w['pos']}"
+            )
 
 
 if __name__ == "__main__":
